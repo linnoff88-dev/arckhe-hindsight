@@ -1,4 +1,4 @@
-﻿# Hindsight â€” memÃ³ria para agentes que aprende
+# Hindsight â€” memÃ³ria para agentes que aprende
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,7 +6,7 @@
 </div>
 
 
-[![Hindsight â€” memÃ³ria que aprende](guia/assets/banner.jpg)](https://inematds.github.io/hindsight/guia/)
+[![Hindsight â€” memÃ³ria que aprende](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
@@ -16,11 +16,11 @@ O Hindsight Ã© um sistema de memÃ³ria de longo prazo para agentes de IA, cri
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/hindsight/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ## Sobre este repositÃ³rio
 
-Este Ã© um **espelho** de [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) (commit `d5b1d42`, 14/10/2026, versÃ£o 1.0.0), mantido pelo INEMA com um guia em portuguÃªs, inglÃªs e espanhol. Todo o cÃ³digo e o crÃ©dito sÃ£o da **Vectorize AI, Inc.** ([LICENSE](LICENSE), MIT).
+Este Ã© um **espelho** de [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) (commit `d5b1d42`, 14/10/2026, versÃ£o 1.0.0), mantido pelo ARCKHÉ com um guia em portuguÃªs, inglÃªs e espanhol. Todo o cÃ³digo e o crÃ©dito sÃ£o da **Vectorize AI, Inc.** ([LICENSE](LICENSE), MIT).
 
 - O README original, em inglÃªs, estÃ¡ em [README.upstream.md](README.upstream.md).
 - Os workflows de CI do projeto original foram retirados do espelho (sÃ³ fica o deploy do guia).
@@ -42,7 +42,7 @@ O provedor `claude-code` usa a sua assinatura Claude Pro/Max (uso pessoal e loca
 
 ---
 
-[INEMA.CLUB](https://inema.club) Â· conteÃºdo aberto e gratuito sobre IA na prÃ¡tica
+[ARCKHÉ AI](https://ARCKHÉ AI) Â· conteÃºdo aberto e gratuito sobre IA na prÃ¡tica
 
 ---
 
