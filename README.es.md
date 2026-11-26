@@ -1,6 +1,6 @@
 # Hindsight — memoria para agentes que aprende
 
-[![Hindsight — memoria que aprende](guia/assets/banner-es.jpg)](https://inematds.github.io/hindsight/guia/es/)
+[![Hindsight — memoria que aprende](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,11 +10,11 @@ Hindsight es un sistema de memoria de largo plazo para agentes de IA, creado por
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/hindsight/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 ## Sobre este repositorio
 
-Este es un **espejo** de [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) (commit `d5b1d42`, 14/10/2026, versión 1.0.0), mantenido por INEMA con una guía en portugués, inglés y español. Todo el código y el crédito son de **Vectorize AI, Inc.** ([LICENSE](LICENSE), MIT).
+Este es un **espejo** de [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) (commit `d5b1d42`, 14/10/2026, versión 1.0.0), mantenido por ARCKHÉ con una guía en portugués, inglés y español. Todo el código y el crédito son de **Vectorize AI, Inc.** ([LICENSE](LICENSE), MIT).
 
 - El README original, en inglés, está en [README.upstream.md](README.upstream.md).
 - Los workflows de CI del proyecto original se quitaron del espejo (solo queda el deploy de la guía).
@@ -36,4 +36,4 @@ El proveedor `claude-code` usa tu suscripción Claude Pro/Max (uso personal y lo
 
 ---
 
-[INEMA.CLUB](https://inema.club) · contenido abierto y gratuito sobre IA en la práctica
+[ARCKHÉ AI](https://ARCKHÉ AI) · contenido abierto y gratuito sobre IA en la práctica
