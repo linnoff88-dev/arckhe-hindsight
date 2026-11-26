@@ -147,17 +147,17 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>O Hindsight é um sistema de memória de longo prazo para agentes de IA, criado pela Vectorize e aberto sob licença MIT. Ele serve para quem monta agentes, bots ou assistentes que precisam lembrar de conversas e decisões de uma sessão para outra. Em vez de só guardar o histórico, ele extrai fatos, junta os repetidos e forma crenças com prova, e assim o agente aprende com o tempo. Para usar, você precisa de Python 3.11 ou Docker e de um modelo de linguagem, que pode ser a sua assinatura do Claude, do Codex ou um modelo local.</p>
+  <p>O Hindsight é um sistema de memória de longo prazo para agentes de IA, criado pela Vectorize e aberto sob licença MIT. Ele serve para quem monta agentes, bots ou assistentes que precisam lembrar de conversas e decisões de uma sessêo para outra. Em vez de só guardar o histórico, ele extrai fatos, junta os repetidos e forma crenças com prova, e assim o agente aprende com o tempo. Para usar, você precisa de Python 3.11 ou Docker e de um modelo de linguagem, que pode ser a sua assinatura do Claude, do Codex ou um modelo local.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
   <span class="chip">O que é</span>
   <h2>Três operações e uma memória que se organiza sozinha</h2>
-  <p class="sub">Você só chama três coisas: guardar, buscar e refletir. O resto (fatos, entidades, datas, consolidação) acontece por baixo.</p>
+  <p class="sub">Você só chama três coisas: guardar, buscar e refletir. O resto (fatos, entidades, datas, consolidaçêo) acontece por baixo.</p>
   <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Banner: as seis peças do Hindsight" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>📥 Guardar, buscar, refletir</h3><p><code>retain</code> extrai fatos com um modelo de linguagem; <code>recall</code> busca por sentido, palavra exata, grafo de entidades e período; <code>reflect</code> analisa o que está guardado e responde perguntas que pedem raciocínio.</p></div>
-    <div class="card"><h3>🔁 Observações e modelos mentais</h3><p>Fatos parecidos viram observações, com citação da prova e contagem de confirmações. Modelos mentais são respostas fixas ("quais as preferências do usuário?") que ele reescreve sozinho conforme aprende.</p></div>
+    <div class="card"><h3>🔁 Observações e modelos mentais</h3><p>Fatos parecidos viram observações, com citaçêo da prova e contagem de confirmações. Modelos mentais sêo respostas fixas ("quais as preferências do usuário?") que ele reescreve sozinho conforme aprende.</p></div>
     <div class="card"><h3>🗂️ Um banco por agente</h3><p>Cada banco é uma memória isolada: um por usuário, cliente, agente ou projeto, sem vazamento entre eles. Opcionalmente bloqueia chaves e dados pessoais antes de guardar.</p></div>
   </div>
 </div></section>
@@ -170,27 +170,27 @@
     <span>Conversa ou documento</span><span class="arr">→</span>
     <span>retain: fatos, entidades, datas</span><span class="arr">→</span>
     <span>Fatos do mundo e experiências</span><span class="arr">→</span>
-    <span>Observações (consolidação)</span><span class="arr">→</span>
+    <span>Observações (consolidaçêo)</span><span class="arr">→</span>
     <span>Modelos mentais</span>
   </div>
   <div class="grid g4" style="margin-top:26px">
-    <div class="card"><h3>Fatos do mundo</h3><p>"O fogão esquenta." O que é verdade sobre o mundo do agente.</p></div>
-    <div class="card"><h3>Experiências</h3><p>"Encostei no fogão e queimei." O que o próprio agente viveu.</p></div>
-    <div class="card"><h3>Observações</h3><p>Crenças consolidadas a partir de muitos fatos, refinadas (não sobrescritas) quando chega prova nova.</p></div>
+    <div class="card"><h3>Fatos do mundo</h3><p>"O fogêo esquenta." O que é verdade sobre o mundo do agente.</p></div>
+    <div class="card"><h3>Experiências</h3><p>"Encostei no fogêo e queimei." O que o próprio agente viveu.</p></div>
+    <div class="card"><h3>Observações</h3><p>Crenças consolidadas a partir de muitos fatos, refinadas (nêo sobrescritas) quando chega prova nova.</p></div>
     <div class="card"><h3>Modelos mentais</h3><p>Páginas de conhecimento que o banco escreve sobre si e mantém atualizadas. Ler uma é só uma consulta ao banco de dados, sem chamar o modelo.</p></div>
   </div>
-  <p class="note"><strong>Busca em quatro frentes.</strong> O <code>recall</code> roda ao mesmo tempo busca semântica (vetores), por palavra exata (BM25), por grafo (entidades, tempo, causa) e por período, junta tudo e reordena com um modelo de reordenação antes de caber no limite de tokens.</p>
+  <p class="note"><strong>Busca em quatro frentes.</strong> O <code>recall</code> roda ao mesmo tempo busca semântica (vetores), por palavra exata (BM25), por grafo (entidades, tempo, causa) e por período, junta tudo e reordena com um modelo de reordenaçêo antes de caber no limite de tokens.</p>
 </div></section>
 
 <section id="pre"><div class="wrap">
   <span class="chip">Pré-requisitos</span>
   <h2>O que precisa estar na máquina</h2>
-  <p class="sub">O banco de dados vem embutido (PostgreSQL pg0) e os vetores são calculados localmente. O único recurso externo é o modelo de linguagem.</p>
+  <p class="sub">O banco de dados vem embutido (PostgreSQL pg0) e os vetores sêo calculados localmente. O único recurso externo é o modelo de linguagem.</p>
   <div class="grid g3">
     <div class="card"><h3>Python 3.11+ ou Docker</h3><p>O modo embutido instala pelo pip ou roda sem instalar com <code>uvx</code>.</p><pre><span class="k">python3</span> --version
 <span class="k">uvx</span> hindsight-embed --help</pre></div>
     <div class="card"><h3>Um modelo de linguagem</h3><p>Sem chave de API: <code>claude-code</code> (assinatura Claude Pro/Max), <code>openai-codex</code> (ChatGPT Plus/Pro) ou <code>ollama</code> local. Também aceita mais de 25 provedores por chave.</p><pre><span class="k">claude</span> auth status   <span class="c"># já logado?</span></pre></div>
-    <div class="card"><h3>Memória e disco</h3><p>Na primeira execução ele baixa os modelos de vetores e de reordenação (1 a 3 minutos). Em servidor compartilhado, rode com teto de memória.</p><pre><span class="k">systemd-run</span> --user --scope -p MemoryMax=8G \
+    <div class="card"><h3>Memória e disco</h3><p>Na primeira execuçêo ele baixa os modelos de vetores e de reordenaçêo (1 a 3 minutos). Em servidor compartilhado, rode com teto de memória.</p><pre><span class="k">systemd-run</span> --user --scope -p MemoryMax=8G \
   hindsight-embed daemon start</pre></div>
   </div>
 </div></section>
@@ -198,7 +198,7 @@
 <section id="guia"><div class="wrap">
   <span class="chip">Guia de uso · passo a passo</span>
   <h2>Do zero à primeira memória</h2>
-  <p class="sub">Caminho local, sem servidor e sem chave de API, usando a assinatura do Claude. Comandos tirados do README do <code>hindsight-embed</code> e da documentação de modelos.</p>
+  <p class="sub">Caminho local, sem servidor e sem chave de API, usando a assinatura do Claude. Comandos tirados do README do <code>hindsight-embed</code> e da documentaçêo de modelos.</p>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Instale o modo embutido</h3>
@@ -208,7 +208,7 @@
 
   <div class="step"><div class="b">2</div><div>
     <h3>Configure o modelo e os vetores multilíngues</h3>
-    <p>O modelo de vetores padrão (<code>bge-small-en</code>) é só em inglês. Para português e espanhol, a própria documentação recomenda o <code>BAAI/bge-m3</code>.</p>
+    <p>O modelo de vetores padrêo (<code>bge-small-en</code>) é só em inglês. Para português e espanhol, a própria documentaçêo recomenda o <code>BAAI/bge-m3</code>.</p>
 <pre><span class="k">hindsight-embed configure</span> \
   --env HINDSIGHT_API_LLM_PROVIDER=<span class="s">claude-code</span> \
   --env HINDSIGHT_API_EMBEDDINGS_LOCAL_MODEL=<span class="s">BAAI/bge-m3</span></pre>
@@ -222,8 +222,8 @@
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
-    <h3>Peça uma reflexão</h3>
-    <p>Para perguntas que pedem análise, não só busca.</p>
+    <h3>Peça uma reflexêo</h3>
+    <p>Para perguntas que pedem análise, nêo só busca.</p>
 <pre><span class="k">hindsight-embed memory reflect</span> default <span class="s">"Que padrões aparecem nas preferências do usuário?"</span>
 <span class="k">hindsight-embed bank list</span>          <span class="c"># bancos existentes</span>
 <span class="k">hindsight-embed daemon logs</span> -n 100   <span class="c"># o que o processo fez</span></pre>
@@ -254,31 +254,31 @@ client.recall(bank_id=<span class="s">"cliente-42"</span>, query=<span class="s"
 client.reflect(bank_id=<span class="s">"cliente-42"</span>, query=<span class="s">"Qual o próximo passo com ele?"</span>)</pre>
   </div></div>
 
-  <p class="note"><strong>Antes de ligar em tudo.</strong> Cada <code>retain</code> é uma chamada ao modelo: guardar toda resposta de toda sessão consome a cota da assinatura. A documentação avisa que o provedor <code>claude-code</code> é para uso pessoal e local (ele usa o Claude Agent SDK oficial com o seu login); para equipe ou produção, eles recomendam chave de API.</p>
+  <p class="note"><strong>Antes de ligar em tudo.</strong> Cada <code>retain</code> é uma chamada ao modelo: guardar toda resposta de toda sessêo consome a cota da assinatura. A documentaçêo avisa que o provedor <code>claude-code</code> é para uso pessoal e local (ele usa o Claude Agent SDK oficial com o seu login); para equipe ou produçêo, eles recomendam chave de API.</p>
 </div></section>
 
 <section id="ARCKHÉ"><div class="wrap">
   <span class="chip">No ecossistema ARCKHÉ</span>
   <h2>O que ele agrega ao que já temos</h2>
-  <p class="sub">Análise feita em 15/10/2026 lendo o código. Nada disso foi instalado ainda: é o mapa da adaptação.</p>
+  <p class="sub">Análise feita em 15/10/2026 lendo o código. Nada disso foi instalado ainda: é o mapa da adaptaçêo.</p>
   <div class="tblwrap"><table class="tbl">
     <thead><tr><th>Hoje</th><th>Limite atual</th><th>O que o Hindsight acrescenta</th></tr></thead>
     <tbody>
       <tr><td>Memória em arquivos (MEMORY.md + um arquivo por fato)</td><td>Manual; o índice cresce, fatos repetidos e velhos se acumulam</td><td>Consolida sozinho, refina crenças com prova nova, entende datas</td></tr>
-      <tr><td>Lições, FALHAS.md e LIMITES.md</td><td>Só crescem; ninguém tira o padrão</td><td><code>reflect</code> extrai o padrão dos erros repetidos</td></tr>
+      <tr><td>Lições, FALHAS.md e LIMITES.md</td><td>Só crescem; ninguém tira o padrêo</td><td><code>reflect</code> extrai o padrêo dos erros repetidos</td></tr>
       <tr><td>Busca no histórico das sessões</td><td>Só palavra exata</td><td>Busca por sentido, entidade e período</td></tr>
-      <tr><td>Plugin de memória atual do Claude Code</td><td>Falha de conexão às vezes</td><td>Plugin pronto para Claude Code e para Codex</td></tr>
+      <tr><td>Plugin de memória atual do Claude Code</td><td>Falha de conexêo às vezes</td><td>Plugin pronto para Claude Code e para Codex</td></tr>
       <tr><td>Bots e kits de atendimento</td><td>Sem memória por cliente</td><td>Um banco isolado por cliente, com bloqueio de dados sensíveis</td></tr>
-      <tr><td>Assunto "segundo cérebro"</td><td>Conceitual</td><td>Base real para guia, curso e demonstração</td></tr>
+      <tr><td>Assunto "segundo cérebro"</td><td>Conceitual</td><td>Base real para guia, curso e demonstraçêo</td></tr>
     </tbody>
   </table></div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
   <span class="chip">Próximos passos</span>
-  <h2>Plano de adaptação</h2>
+  <h2>Plano de adaptaçêo</h2>
   <p class="sub">Em ordem, cada etapa só começa se a anterior provar valor.</p>
-  <div class="phase"><div class="tag">Piloto</div><div class="d"><strong>Um banco com o que já escrevemos</strong><span>Subir o modo embutido local (assinatura Claude, vetores bge-m3, teto de memória) e alimentar com lições, falhas, limites e passagens de sessão.</span></div></div>
+  <div class="phase"><div class="tag">Piloto</div><div class="d"><strong>Um banco com o que já escrevemos</strong><span>Subir o modo embutido local (assinatura Claude, vetores bge-m3, teto de memória) e alimentar com lições, falhas, limites e passagens de sessêo.</span></div></div>
   <div class="phase"><div class="tag">Medir</div><div class="d"><strong>Perguntas reais</strong><span>Comparar <code>recall</code>/<code>reflect</code> com a busca atual em perguntas como "que erros repito em vídeo?". Medir consumo da cota por retain.</span></div></div>
   <div class="phase"><div class="tag">Sessões</div><div class="d"><strong>Plugin no Claude Code e no Codex</strong><span>Se o piloto for bem, testar o plugin no lugar do atual, com retain a cada N turnos para poupar cota.</span></div></div>
   <div class="phase"><div class="tag">Clientes</div><div class="d"><strong>Memória por cliente nos bots</strong><span>Um banco por cliente nos kits de atendimento, com a defesa de dados sensíveis ligada.</span></div></div>

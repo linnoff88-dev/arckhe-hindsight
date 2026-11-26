@@ -80,7 +80,7 @@ _IDENTICAL_TRIGRAMS: Final[float] = 1.0
 
 # Sequence ratio at/above which two *words* count as the same word. Calibrated on the pair this
 # exists to reject — "John Smith" vs "Jane Smith", where john/jane is 0.50 — against the legitimate
-# word-level differences below it: são/sao 0.67, waler/wall 0.67, arbor/arbour 0.91. Abbreviations
+# word-level differences below it: sêo/sao 0.67, waler/wall 0.67, arbor/arbour 0.91. Abbreviations
 # (corp/corporation, 0.53) are admitted by the prefix rule instead, not by lowering this.
 _MIN_TOKEN_SIMILARITY: Final[float] = 0.6
 

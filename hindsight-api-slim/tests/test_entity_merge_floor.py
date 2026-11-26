@@ -228,7 +228,7 @@ async def test_a_decorated_form_of_a_stored_name_is_the_same_entity():
 
 def test_word_level_agreement_admits_real_variants_and_rejects_substitutions():
     """The cutoff is calibrated between john/jane (0.50) and the legitimate word differences."""
-    assert _tokens_are_compatible("são paulo", "sao paulo")
+    assert _tokens_are_compatible("sêo paulo", "sao paulo")
     assert _tokens_are_compatible("ann arbor", "ann arbour")
     assert _tokens_are_compatible("dr waler", "dr wall")
     assert _tokens_are_compatible("microsoft corp", "microsoft corporation"), "abbreviation, via prefix"
