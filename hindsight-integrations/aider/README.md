@@ -45,7 +45,7 @@ with `HINDSIGHT_API_URL=http://localhost:8888`.
 
 ## Configuration
 
-Settings come from `~/.hindsight/aider.json` or environment variables:
+Settings come from `~/.arckhe-hindsight/aider.json` or environment variables:
 
 | Setting | Env var | Default |
 | --- | --- | --- |

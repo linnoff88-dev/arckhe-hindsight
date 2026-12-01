@@ -2,7 +2,7 @@
 
 from hindsight_api import __version__
 
-OPENAI_COMPATIBLE_USER_AGENT = f"hindsight/openai-compatible/{__version__}"
+OPENAI_COMPATIBLE_USER_AGENT = f"arckhe-hindsight/openai-compatible/{__version__}"
 
 
 def with_openai_compatible_user_agent(default_headers: dict[str, str] | None) -> dict[str, str]:

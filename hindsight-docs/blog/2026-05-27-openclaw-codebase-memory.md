@@ -81,7 +81,7 @@ Config lives in `~/.openclaw/openclaw.json`. The defaults work for most coding w
 
 Both `autoRecall` and `autoRetain` default to `true`, which means memory works out of the box with no agent-side changes. OpenClaw doesn't need to know memory exists — it just has context. Memories are injected into the system prompt before each turn, and conversations are retained in the background after each response.
 
-For deployment: if you work across machines or share memory with a team, use cloud. If you want everything local with no external dependencies, the embedded daemon runs a local PostgreSQL instance in the background. First startup takes about a minute; subsequent starts are fast. Startup logs land at `~/.hindsight/profiles/openclaw.log`.
+For deployment: if you work across machines or share memory with a team, use cloud. If you want everything local with no external dependencies, the embedded daemon runs a local PostgreSQL instance in the background. First startup takes about a minute; subsequent starts are fast. Startup logs land at `~/.arckhe-hindsight/profiles/openclaw.log`.
 
 > **Migrating from 0.5.x?** The 0.6.0 plugin removes all process-environment reads. Configuration that previously came from shell env vars (`OPENAI_API_KEY`, `HINDSIGHT_API_LLM_PROVIDER`, etc.) must now go through `openclaw config set` with SecretRef for credentials. Run `openclaw config validate` after migrating. Full mapping in the [integration docs](https://hindsight.vectorize.io/integrations/openclaw).
 

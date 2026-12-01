@@ -36,7 +36,7 @@ hindsight-continue = "hindsight_continue.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/vectorize-io/hindsight"
-Documentation = "https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/continue"
+Documentation = "https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/continue"
 Repository = "https://github.com/vectorize-io/hindsight"
 
 [build-system]

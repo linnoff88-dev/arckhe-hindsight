@@ -52,7 +52,7 @@ async def api_client_without_base_path(memory):
 @pytest.mark.asyncio
 async def test_base_path_health_endpoint(api_client_with_base_path):
     """Test that health endpoint works with base path."""
-    # With base path set to /hindsight, health should be at /hindsight/health
+    # With base path set to /hindsight, health should be at /arckhe-hindsight/health
     # But since our client base_url is already http://test/hindsight, we request /health
     response = await api_client_with_base_path.get("/health")
     assert response.status_code == 200

@@ -7,7 +7,7 @@ Without a guard, downstream string operations such as ``_strip_code_fences``
 crash with ``TypeError: 'NoneType' object is not subscriptable``, and every
 retry hits the same unhandled error so the entire retry budget is wasted.
 
-See https://github.com/vectorize-io/hindsight/issues/1334.
+See https://github.com/vectorize-io/arckhe-hindsight/issues/1334.
 """
 
 from unittest.mock import AsyncMock, MagicMock, patch

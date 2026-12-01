@@ -143,7 +143,7 @@ hindsight-embed daemon logs -n 100  # View last 100 lines
 
 ### Interactive Setup
 
-Run `hindsight-embed configure` for a guided setup that saves to `~/.hindsight/embed`.
+Run `hindsight-embed configure` for a guided setup that saves to `~/.arckhe-hindsight/embed`.
 
 ### Environment Variables
 
@@ -192,7 +192,7 @@ Profiles let you maintain multiple independent configurations (e.g., different A
 
 **The Default Profile:**
 
-When you run `hindsight-embed configure` without specifying a profile, it configures the "default" profile. This uses the backward-compatible configuration at `~/.hindsight/embed` and runs on port 8888.
+When you run `hindsight-embed configure` without specifying a profile, it configures the "default" profile. This uses the backward-compatible configuration at `~/.arckhe-hindsight/embed` and runs on port 8888.
 
 **Creating Named Profiles:**
 
@@ -240,7 +240,7 @@ hindsight-embed profile delete my-app
 **Profile Resolution Priority:**
 1. `HINDSIGHT_EMBED_PROFILE` environment variable (highest)
 2. `--profile` CLI flag
-3. Active profile from `~/.hindsight/active_profile` file
+3. Active profile from `~/.arckhe-hindsight/active_profile` file
 4. Default profile (lowest)
 
 **Note:** If a profile is specified but doesn't exist, the command will fail with an error. Profiles must be explicitly created using `hindsight-embed configure --profile <name>`.
@@ -250,18 +250,18 @@ hindsight-embed profile delete my-app
 **Default Profile:**
 | Path | Description |
 |------|-------------|
-| `~/.hindsight/embed` | Configuration file for default profile |
-| `~/.hindsight/daemon.log` | Daemon logs for default profile |
-| `~/.hindsight/daemon.lock` | Daemon lock file (PID) for default profile |
+| `~/.arckhe-hindsight/embed` | Configuration file for default profile |
+| `~/.arckhe-hindsight/daemon.log` | Daemon logs for default profile |
+| `~/.arckhe-hindsight/daemon.lock` | Daemon lock file (PID) for default profile |
 
 **Named Profiles:**
 | Path | Description |
 |------|-------------|
-| `~/.hindsight/profiles/<name>.env` | Configuration file for profile |
-| `~/.hindsight/profiles/<name>.log` | Daemon logs for profile |
-| `~/.hindsight/profiles/<name>.lock` | Daemon lock file (PID) for profile |
-| `~/.hindsight/profiles/metadata.json` | Profile metadata (ports, timestamps) |
-| `~/.hindsight/active_profile` | Active profile name (when set with `profile set-active`) |
+| `~/.arckhe-hindsight/profiles/<name>.env` | Configuration file for profile |
+| `~/.arckhe-hindsight/profiles/<name>.log` | Daemon logs for profile |
+| `~/.arckhe-hindsight/profiles/<name>.lock` | Daemon lock file (PID) for profile |
+| `~/.arckhe-hindsight/profiles/metadata.json` | Profile metadata (ports, timestamps) |
+| `~/.arckhe-hindsight/active_profile` | Active profile name (when set with `profile set-active`) |
 
 ## Use with AI Coding Assistants
 

@@ -135,7 +135,7 @@ class TestResolveProjectName:
     @patch("lib.bank.subprocess.run")
     def test_worktree_different_location(self, mock_run):
         # Worktree at /tmp/worktrees/feature-x, main repo at /home/user/hindsight
-        mock_run.return_value = self._mock_git("/home/user/hindsight/.git\n")
+        mock_run.return_value = self._mock_git("/home/user/arckhe-hindsight/.git\n")
         assert _resolve_project_name("/tmp/worktrees/feature-x", _cfg()) == "hindsight"
 
     @patch("lib.bank.subprocess.run")

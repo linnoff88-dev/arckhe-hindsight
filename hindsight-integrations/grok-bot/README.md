@@ -30,7 +30,7 @@ Copy this directory into Cursor's local plugin folder, then reload:
 ```bash
 git clone https://github.com/vectorize-io/hindsight
 mkdir -p ~/.cursor/plugins/local
-cp -r hindsight/hindsight-integrations/grok-bot ~/.cursor/plugins/local/hindsight
+cp -r arckhe-hindsight/hindsight-integrations/grok-bot ~/.cursor/plugins/local/hindsight
 ```
 
 Restart Cursor, or run **Developer: Reload Window**. Cursor then loads the plugin's MCP

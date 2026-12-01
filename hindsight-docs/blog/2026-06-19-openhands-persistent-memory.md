@@ -122,4 +122,4 @@ Each repo gets its own isolated memory — decisions and conventions for `acme-a
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
 - **Integration docs:** [OpenHands + Hindsight](/sdks/integrations/openhands)
-- **Source:** [vectorize-io/hindsight/hindsight-integrations/openhands](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/openhands)
+- **Source:** [vectorize-io/arckhe-hindsight/hindsight-integrations/openhands](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/openhands)

@@ -30,7 +30,7 @@ Before you migrate, make sure:
 
 - You have a Hindsight Cloud account and API token.
 - Hermes already works locally, so you know what behavior you are trying to preserve.
-- You can edit `~/.hermes/hindsight/config.json`.
+- You can edit `~/.hermes/arckhe-hindsight/config.json`.
 
 Reference material: [Hindsight Cloud](https://hindsight.vectorize.io), [Hermes integration docs](https://hindsight.vectorize.io/sdks/integrations/hermes), [quickstart guide](https://hindsight.vectorize.io/docs/quickstart), and [Retain API reference](https://hindsight.vectorize.io/docs/api/retain).
 

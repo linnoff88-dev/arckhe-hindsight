@@ -559,7 +559,7 @@ async def test_none_event_date_with_empty_facts_no_crash():
     When event_date is None and the LLM returns an empty facts list,
     the debug log should not crash with AttributeError on .isoformat().
 
-    Regression test for https://github.com/vectorize-io/hindsight/issues/874
+    Regression test for https://github.com/vectorize-io/arckhe-hindsight/issues/874
     """
     from hindsight_api.engine.retain.fact_extraction import _extract_facts_from_chunk
 

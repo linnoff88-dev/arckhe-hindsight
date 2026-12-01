@@ -35,7 +35,7 @@ Before you change modes, make sure:
 - You know where your Hermes Hindsight config file lives.
 - You understand that memory mode affects recall behavior, not whether your bank exists.
 
-Hermes stores the native Hindsight config at `~/.hermes/hindsight/config.json` by default. You can print it with:
+Hermes stores the native Hindsight config at `~/.hermes/arckhe-hindsight/config.json` by default. You can print it with:
 
 ```bash
 python - <<'PY'
@@ -282,7 +282,7 @@ It is slower by design because it synthesizes context instead of injecting raw r
 
 ### Problem: nothing changes after editing the config file
 
-Make sure you edited the correct file under `~/.hermes/hindsight/config.json`, then restart Hermes so the new config is loaded.
+Make sure you edited the correct file under `~/.hermes/arckhe-hindsight/config.json`, then restart Hermes so the new config is loaded.
 
 ### Problem: memory appears stale or incomplete right after a user shares a new fact
 

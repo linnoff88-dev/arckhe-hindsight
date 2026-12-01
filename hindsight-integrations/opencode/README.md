@@ -88,7 +88,7 @@ Pass options directly in `opencode.json`:
 
 ### Config File
 
-Create `~/.hindsight/opencode.json` for persistent configuration:
+Create `~/.arckhe-hindsight/opencode.json` for persistent configuration:
 
 ```json
 {
@@ -120,7 +120,7 @@ Create `~/.hindsight/opencode.json` for persistent configuration:
 | `HINDSIGHT_BANK_MISSION`      | Bank mission/context                                     | (none)                                |
 
 > **Debug logging** is a config-only option (`"debug": true` in `opencode.json`
-> plugin options or `~/.hindsight/opencode.json`) — there is intentionally no
+> plugin options or `~/.arckhe-hindsight/opencode.json`) — there is intentionally no
 > `HINDSIGHT_DEBUG` env var, because environment variables are unreliable to set
 > for OpenCode's plugin runtime (notably on Windows). Errors and the resolved
 > API URL/bank are logged regardless of this setting; `debug` only adds verbose
@@ -132,7 +132,7 @@ Create `~/.hindsight/opencode.json` for persistent configuration:
 Settings are loaded in this order (later wins):
 
 1. Built-in defaults
-2. `~/.hindsight/opencode.json`
+2. `~/.arckhe-hindsight/opencode.json`
 3. Plugin options from `opencode.json`
 4. Environment variables
 

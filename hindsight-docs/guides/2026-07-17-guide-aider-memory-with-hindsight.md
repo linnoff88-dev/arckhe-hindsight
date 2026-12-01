@@ -83,7 +83,7 @@ The bank defaults to the **git repo name**, so a project's memory is isolated fr
 
 That means if you also use Hindsight with another editor or coding agent on the same repository, they draw from the same project memory. A convention learned in one tool is available in the others.
 
-If you want a different bank strategy — for example a shared bank across several related repos — see the [package README](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/aider) for the full configuration options.
+If you want a different bank strategy — for example a shared bank across several related repos — see the [package README](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/aider) for the full configuration options.
 
 ## Verify that memory is working
 

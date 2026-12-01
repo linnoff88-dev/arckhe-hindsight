@@ -34,7 +34,7 @@ Nous Research is moving every memory provider out of the `hermes-agent` core tre
 
 > Memory providers are moving out of the Hermes tree into their maintainers' own repositories, published through the plugin catalog — Hindsight is the first.
 
-The change landed upstream on 23 September, in a PR titled "hindsight moves to the plugin catalog (auto-migrated on first start / hermes update)." The bundled `plugins/memory/hindsight/` directory is gone from Hermes, and the plugin now lives in the Hindsight repository under `hindsight-integrations/hermes/`, maintained by us.
+The change landed upstream on 23 September, in a PR titled "hindsight moves to the plugin catalog (auto-migrated on first start / hermes update)." The bundled `plugins/memory/arckhe-hindsight/` directory is gone from Hermes, and the plugin now lives in the Hindsight repository under `hindsight-integrations/hermes/`, maintained by us.
 
 This is a good outcome for everyone. A memory provider bundled in someone else's tree moves at the speed of that tree's release cycle, and a bug in Hindsight's provider had to be fixed by people whose project is an agent, not a memory system. Now the people who wrote the memory system ship the fixes.
 
@@ -42,7 +42,7 @@ This is a good outcome for everyone. A memory provider bundled in someone else's
 
 Worth repeating, because "we moved your integration" is a sentence that normally comes with a weekend of work attached.
 
-Your `memory.hindsight` settings stay valid. Your bank keeps its id and its contents. Your API key stays in `~/.hermes/.env`. Your `~/.hermes/hindsight/config.json` is untouched. The three tools keep their names: `hindsight_retain`, `hindsight_recall` and `hindsight_reflect`.
+Your `memory.hindsight` settings stay valid. Your bank keeps its id and its contents. Your API key stays in `~/.hermes/.env`. Your `~/.hermes/arckhe-hindsight/config.json` is untouched. The three tools keep their names: `hindsight_retain`, `hindsight_recall` and `hindsight_reflect`.
 
 The migration is automatic. Run `hermes update`, or just start an agent with a Hindsight provider configured, and Hermes resolves the provider name against the catalog and installs the plugin for you. You will see a line like this:
 
@@ -51,7 +51,7 @@ The migration is automatic. Run `hermes update`, or just start an agent with a H
   catalog (your memory.hindsight settings and data are unchanged).
 ```
 
-Afterwards the plugin sits in `~/.hermes/plugins/hindsight/` and your `config.yaml` picks up `plugins.enabled: [hindsight]`. That is the whole migration.
+Afterwards the plugin sits in `~/.hermes/plugins/arckhe-hindsight/` and your `config.yaml` picks up `plugins.enabled: [hindsight]`. That is the whole migration.
 
 We ran it on a machine still on the bundled provider to check. Two things are worth knowing before you do. The update is **interactive**: it asks whether to prepare the plugin's Python dependencies, and answers nothing on its own, so an unattended run will sit at the prompt rather than finish. And if you have local modifications in the Hermes tree, it stashes them before updating and asks whether to restore them, printing a `git stash apply <sha>` you will want to keep.
 
@@ -121,18 +121,18 @@ Two consequences of the pin worth internalising. A change we merge does not reac
 For a version you choose and freeze:
 
 ```bash
-hermes plugins install vectorize-io/hindsight/hindsight-integrations/hermes \
+hermes plugins install vectorize-io/arckhe-hindsight/hindsight-integrations/hermes \
   --force --ref <40-character-commit-sha>
 ```
 
-Two things about `--ref`. It takes a full commit SHA and **rejects tag names**, so take the SHA from the [release notes](https://github.com/vectorize-io/hindsight/releases) rather than typing `v1.0.1`. And a `--ref` install is marked pinned, so `hermes plugins update hindsight` will deliberately refuse to move it. That is the point — you asked to be frozen. Install again with a new `--ref` when you want a different version.
+Two things about `--ref`. It takes a full commit SHA and **rejects tag names**, so take the SHA from the [release notes](https://github.com/vectorize-io/arckhe-hindsight/releases) rather than typing `v1.0.1`. And a `--ref` install is marked pinned, so `hermes plugins update hindsight` will deliberately refuse to move it. That is the point — you asked to be frozen. Install again with a new `--ref` when you want a different version.
 
 ### Track the latest development code
 
 For fixes before they reach the catalog. Install from the source path rather than the catalog name:
 
 ```bash
-hermes plugins install vectorize-io/hindsight/hindsight-integrations/hermes
+hermes plugins install vectorize-io/arckhe-hindsight/hindsight-integrations/hermes
 hermes plugins update hindsight    # now a git pull of our main branch
 ```
 
@@ -148,7 +148,7 @@ Recall now returns **observations only** by default, where it previously returne
 
 Observations are Hindsight's consolidated layer: deduplicated beliefs grounded in evidence, carrying proof counts and freshness signals, refined as new facts arrive. Raw `world` and `experience` facts are the individual evidence underneath them. For per-turn context injection, observations are denser per token and stop the model being handed five raw facts that one observation already summarises.
 
-If you want the old behaviour, set `"recall_types": "observation,world,experience"` in `~/.hermes/hindsight/config.json`. Note that this setting governs both auto-recall and the `hindsight_recall` tool, since the tool schema has no per-call types argument. Narrowing the default narrowed both.
+If you want the old behaviour, set `"recall_types": "observation,world,experience"` in `~/.hermes/arckhe-hindsight/config.json`. Note that this setting governs both auto-recall and the `hindsight_recall` tool, since the tool schema has no per-call types argument. Narrowing the default narrowed both.
 
 ## How it behaves per turn
 
@@ -179,13 +179,13 @@ No. Run `hermes update` when you would have anyway, or just keep using Hermes. T
 No. Nothing about your bank is touched. The plugin is the code that talks to Hindsight, not the place your memories live. Whether your bank is on Hindsight Cloud, a local embedded daemon or an instance you run yourself, the data sits where it has always sat and the migration does not read or write it.
 
 **Can I stay on the bundled provider?**
-Not for long. The bundled `plugins/memory/hindsight/` directory has been removed from `hermes-agent`, so once you update past that point the catalog plugin is the only copy. While both existed, the bundled one won: provider lookup goes bundled, then `~/.hermes/plugins/`, then project, then entry point, first hit wins. That is why installing the plugin early was inert rather than harmful.
+Not for long. The bundled `plugins/memory/arckhe-hindsight/` directory has been removed from `hermes-agent`, so once you update past that point the catalog plugin is the only copy. While both existed, the bundled one won: provider lookup goes bundled, then `~/.hermes/plugins/`, then project, then entry point, first hit wins. That is why installing the plugin early was inert rather than harmful.
 
 **Does this change anything about Hindsight Cloud or self-hosting?**
 No. Modes, endpoints, API keys and bank behaviour are all unchanged. This is a change in how the Hermes-side connector is distributed, and it stops at the connector.
 
 **How do I check what I am running?**
-`hermes plugins list` shows the installed plugin and its version, which should be 1.0.1 or newer. Your active provider is `memory.provider` in `config.yaml`, and your Hindsight-specific settings are in `~/.hermes/hindsight/config.json`. If embedded mode is misbehaving, the startup log is `~/.hermes/logs/hindsight-embed.log` and the daemon's own log is `~/.hindsight/profiles/<profile>.log`.
+`hermes plugins list` shows the installed plugin and its version, which should be 1.0.1 or newer. Your active provider is `memory.provider` in `config.yaml`, and your Hindsight-specific settings are in `~/.hermes/arckhe-hindsight/config.json`. If embedded mode is misbehaving, the startup log is `~/.hermes/logs/hindsight-embed.log` and the daemon's own log is `~/.arckhe-hindsight/profiles/<profile>.log`.
 
 **Where do I report a bug now?**
 The Hindsight repository, not `hermes-agent`. That is the practical upside of the move: issues and fixes land with the team that maintains the memory system, and ship on the next catalog pin bump rather than waiting on an unrelated release cycle.

@@ -5,7 +5,7 @@ that ran longer than the timeout was SIGTERM'd mid-flight.  The whole mechanism
 was removed; ``--idle-timeout`` stays parseable (older launchers still pass it)
 but is inert.
 
-See: https://github.com/vectorize-io/hindsight/issues/3903
+See: https://github.com/vectorize-io/arckhe-hindsight/issues/3903
 """
 
 import hindsight_api.daemon as daemon_module

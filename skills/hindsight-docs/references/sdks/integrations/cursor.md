@@ -42,7 +42,7 @@ export OPENAI_API_KEY=your-key
 docker run --rm -it --pull always -p 8888:8888 \
   -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
   -e HINDSIGHT_API_LLM_MODEL=gpt-4o-mini \
-  -v $HOME/.hindsight-docker:/home/hindsight/.pg0 \
+  -v $HOME/.hindsight-docker:/home/arckhe-hindsight/.pg0 \
   ghcr.io/vectorize-io/hindsight:latest
 ```
 
@@ -50,7 +50,7 @@ docker run --rm -it --pull always -p 8888:8888 \
 
 - Copies plugin files into `.cursor-plugin/hindsight-memory/`
 - Writes/merges project `.cursor/hooks.json` so Cursor registers the hooks. Cursor only loads hooks from `.cursor/hooks.json` (workspace) or `~/.cursor/hooks.json` (user) — files under `.cursor-plugin/` are not enough on their own. Hooks you already had are preserved, and re-running `init` replaces only Hindsight's own entries.
-- Creates `~/.hindsight/cursor.json` with your connection settings (if the file does not already exist)
+- Creates `~/.arckhe-hindsight/cursor.json` with your connection settings (if the file does not already exist)
 - Writes `.cursor/mcp.json` with the Hindsight MCP endpoint for on-demand tools
 - Use `--force` to overwrite an existing installation
 - Use `--no-mcp` to skip the MCP configuration
@@ -122,12 +122,12 @@ If you already have `hindsight-embed` running, leave `hindsightApiUrl` empty and
 
 ## Configuration
 
-All settings live in `~/.hindsight/cursor.json`. Every setting can also be overridden via environment variables. The plugin ships with sensible defaults — you only need to configure what you want to change.
+All settings live in `~/.arckhe-hindsight/cursor.json`. Every setting can also be overridden via environment variables. The plugin ships with sensible defaults — you only need to configure what you want to change.
 
 **Loading order** (later entries win):
 1. Built-in defaults (hardcoded in the plugin)
 2. Plugin `settings.json` (ships with the plugin, at `CURSOR_PLUGIN_ROOT/settings.json`)
-3. User config (`~/.hindsight/cursor.json` — recommended for your overrides)
+3. User config (`~/.arckhe-hindsight/cursor.json` — recommended for your overrides)
 4. Environment variables
 
 ---
@@ -212,8 +212,8 @@ The plugin writes a status file on every hook invocation — even when no memori
 
 ```bash
 # Default location when CURSOR_PLUGIN_DATA is not set:
-cat ~/.hindsight/cursor-state/state/last_recall.json
-cat ~/.hindsight/cursor-state/state/last_retain.json
+cat ~/.arckhe-hindsight/cursor-state/state/last_recall.json
+cat ~/.arckhe-hindsight/cursor-state/state/last_retain.json
 ```
 
 Each file contains:
@@ -228,12 +228,12 @@ If `saved_at` updates when you use Cursor, the hooks are firing. Check `status` 
 
 ## Troubleshooting
 
-**Plugin not activating**: Check that `.cursor-plugin/plugin.json` exists in the plugin directory. Enable `"debug": true` in `~/.hindsight/cursor.json` and check stderr output.
+**Plugin not activating**: Check that `.cursor-plugin/plugin.json` exists in the plugin directory. Enable `"debug": true` in `~/.arckhe-hindsight/cursor.json` and check stderr output.
 
 **Seeing "Ran Recall in hindsight" in the Agent Window?** That is MCP, not the plugin. Plugin-based recall is silent — it injects context via `additionalContext` without a visible tool call. If you see explicit Hindsight tool calls, you have MCP configured in `.cursor/mcp.json`. Both can work together.
 
 **Recall returning no memories**: Verify the Hindsight server is reachable (`curl http://localhost:9077/health`). Memories need at least one retain cycle.
 
-**Daemon not starting**: Ensure an LLM API key is set. Review daemon logs at `~/.hindsight/profiles/cursor.log`.
+**Daemon not starting**: Ensure an LLM API key is set. Review daemon logs at `~/.arckhe-hindsight/profiles/cursor.log`.
 
 **High latency on session start**: The session recall hook has a 15-second timeout. Use `recallBudget: "low"` or reduce `recallMaxTokens`.

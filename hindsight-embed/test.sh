@@ -23,8 +23,8 @@ API_DIR="$(cd "$SCRIPT_DIR/../hindsight-api" && pwd)"
 echo "=== Hindsight Embed Smoke Test (Daemon Mode) ==="
 
 # Check required environment (load from config if not set)
-if [ -f ~/.hindsight/config.env ]; then
-    source ~/.hindsight/config.env
+if [ -f ~/.arckhe-hindsight/config.env ]; then
+    source ~/.arckhe-hindsight/config.env
 fi
 
 # vertexai uses GCP service account credentials instead of an API key
@@ -74,16 +74,16 @@ if [ $EXIT_CODE -ne 0 ]; then
     echo "FAIL: Command exited with code $EXIT_CODE"
     echo ""
     echo "Checking daemon logs..."
-    if [ -f ~/.hindsight/daemon.log ]; then
+    if [ -f ~/.arckhe-hindsight/daemon.log ]; then
         echo "=== daemon.log ==="
-        tail -50 ~/.hindsight/daemon.log
+        tail -50 ~/.arckhe-hindsight/daemon.log
     else
         echo "No daemon.log found"
     fi
-    if [ -f ~/.hindsight/daemon.stderr ]; then
+    if [ -f ~/.arckhe-hindsight/daemon.stderr ]; then
         echo ""
         echo "=== daemon.stderr ==="
-        cat ~/.hindsight/daemon.stderr
+        cat ~/.arckhe-hindsight/daemon.stderr
     else
         echo "No daemon.stderr found"
     fi

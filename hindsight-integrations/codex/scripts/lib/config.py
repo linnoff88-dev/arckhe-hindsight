@@ -112,11 +112,11 @@ def load_config() -> dict:
 
     Loading order (later entries win):
       1. Built-in defaults
-      2. Plugin install settings.json  (~/.hindsight/codex/settings.json)
-      3. User config                   (~/.hindsight/codex.json)
+      2. Plugin install settings.json  (~/.arckhe-hindsight/codex/settings.json)
+      3. User config                   (~/.arckhe-hindsight/codex.json)
       4. Environment variable overrides
 
-    ~/.hindsight/codex.json is the recommended place to configure the
+    ~/.arckhe-hindsight/codex.json is the recommended place to configure the
     plugin — stable across updates.
     """
     config = dict(DEFAULTS)

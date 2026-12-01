@@ -127,7 +127,7 @@ def load_config() -> dict:
     Loading order (later entries win):
       1. Built-in defaults
       2. Plugin default settings.json  (CURSOR_PLUGIN_ROOT/settings.json)
-      3. User config                   (~/.hindsight/cursor.json)
+      3. User config                   (~/.arckhe-hindsight/cursor.json)
       4. Environment variable overrides
     """
     config = dict(DEFAULTS)

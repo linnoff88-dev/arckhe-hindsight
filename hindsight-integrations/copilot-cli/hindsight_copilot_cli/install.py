@@ -7,7 +7,7 @@ Reproduces the installed layout the hook scripts expect at runtime:
         settings.json       — default config (version stamped at install time)
     ~/.copilot/hooks/hindsight-copilot-cli.json   — Copilot CLI hook registration (user scope)
     .github/hooks/hindsight-copilot-cli.json      — Copilot CLI hook registration (repo scope)
-    ~/.hindsight/copilot-cli.json     — user config (seeded empty, never overwritten)
+    ~/.arckhe-hindsight/copilot-cli.json     — user config (seeded empty, never overwritten)
 
 Unlike Cursor CLI (a single shared ``~/.cursor/hooks.json`` requiring
 merge/strip logic to coexist with other tools), Copilot CLI loads **every**
@@ -109,7 +109,7 @@ def _write_registry(registry_path: Path, hooks_block: dict) -> None:
 
 
 def seed_user_config(api_url: str | None, api_token: str | None) -> Path:
-    """Seed ``~/.hindsight/copilot-cli.json`` if absent. Never overwrites."""
+    """Seed ``~/.arckhe-hindsight/copilot-cli.json`` if absent. Never overwrites."""
     user_config = Path.home() / ".hindsight" / "copilot-cli.json"
     if user_config.exists():
         print(f"User config already exists at {user_config} — leaving it alone")
@@ -178,7 +178,7 @@ def run_install(
 
     print()
     print("Done. Restart Copilot CLI to load the new hooks.")
-    print("Logs (with debug=true): tail -F ~/.hindsight/copilot-cli/state/*.log")
+    print("Logs (with debug=true): tail -F ~/.arckhe-hindsight/copilot-cli/state/*.log")
 
 
 def run_uninstall(scope: str = "user") -> None:
@@ -204,7 +204,7 @@ def run_uninstall(scope: str = "user") -> None:
 
     print()
     print("Done. Restart Copilot CLI to unload the hooks.")
-    print("User config at ~/.hindsight/copilot-cli.json was preserved.")
+    print("User config at ~/.arckhe-hindsight/copilot-cli.json was preserved.")
 
 
 if __name__ == "__main__":

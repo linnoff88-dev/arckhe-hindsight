@@ -202,7 +202,7 @@ cat ~/.hermes/logs/hindsight-embed.log
 For runtime issues in Hindsight itself, inspect the active profile logs:
 
 ```bash
-tail -f ~/.hindsight/profiles/*.log
+tail -f ~/.arckhe-hindsight/profiles/*.log
 ```
 
 If you want more verbosity from the provider, enable debug mode in the config file:

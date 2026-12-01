@@ -33,7 +33,7 @@ def _run_hook(
     (tmp_path / "plugin_root").mkdir(exist_ok=True)
     (tmp_path / "plugin_data").mkdir(exist_ok=True)
 
-    # Strip real HINDSIGHT_* env vars and neutralize user config (~/.hindsight/claude-code.json)
+    # Strip real HINDSIGHT_* env vars and neutralize user config (~/.arckhe-hindsight/claude-code.json)
     for k in list(os.environ):
         if k.startswith("HINDSIGHT_"):
             monkeypatch.delenv(k, raising=False)

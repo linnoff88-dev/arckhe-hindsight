@@ -35,7 +35,7 @@ hindsight-copilot-cli install --api-url https://api.hindsight.vectorize.io --api
 # Restart Copilot CLI — memory is live
 ```
 
-The installer copies the hook scripts to `~/.copilot/hindsight-copilot-cli/`, writes a standalone `~/.copilot/hooks/hindsight-copilot-cli.json` (Copilot CLI loads every `*.json` file in its hooks directory, so this never needs to merge with other tools' hook files), and creates `~/.hindsight/copilot-cli.json` for your personal config.
+The installer copies the hook scripts to `~/.copilot/hindsight-copilot-cli/`, writes a standalone `~/.copilot/hooks/hindsight-copilot-cli.json` (Copilot CLI loads every `*.json` file in its hooks directory, so this never needs to merge with other tools' hook files), and creates `~/.arckhe-hindsight/copilot-cli.json` for your personal config.
 
 **Self-hosting alternative** — connect to a local `hindsight-embed` daemon by omitting the flags:
 
@@ -102,7 +102,7 @@ Unlike some other integrations, Copilot CLI's `userPromptSubmitted` and `preTool
 
 ### 1. External API (recommended)
 
-Connect to a running Hindsight server (cloud or self-hosted) via `~/.hindsight/copilot-cli.json`:
+Connect to a running Hindsight server (cloud or self-hosted) via `~/.arckhe-hindsight/copilot-cli.json`:
 
 ```json
 {
@@ -123,13 +123,13 @@ Then leave `hindsightApiUrl` empty in your config and the plugin connects to `ht
 
 ## Configuration
 
-Default config ships in `~/.copilot/hindsight-copilot-cli/settings.json`. For personal overrides that survive updates, create `~/.hindsight/copilot-cli.json`. Most settings can also be overridden via environment variable.
+Default config ships in `~/.copilot/hindsight-copilot-cli/settings.json`. For personal overrides that survive updates, create `~/.arckhe-hindsight/copilot-cli.json`. Most settings can also be overridden via environment variable.
 
 **Loading order** (later entries win):
 
 1. Built-in defaults
 2. Plugin `settings.json` (at `~/.copilot/hindsight-copilot-cli/settings.json`)
-3. User config (`~/.hindsight/copilot-cli.json`)
+3. User config (`~/.arckhe-hindsight/copilot-cli.json`)
 4. Environment variables
 
 ---
@@ -205,6 +205,6 @@ With this config, running Copilot CLI in `~/projects/api` and `~/projects/fronte
 
 **No memories recalled**: Recall returns results only after something has been retained. Complete one Copilot CLI session first, then start a new one.
 
-**Memory not being stored**: `retainEveryNTurns` defaults to `10` — the `agentStop` hook only fires a retain every 10 turns. While testing, add `"retainEveryNTurns": 1` to `~/.hindsight/copilot-cli.json`. The `sessionEnd` hook also forces a final retain when the session terminates.
+**Memory not being stored**: `retainEveryNTurns` defaults to `10` — the `agentStop` hook only fires a retain every 10 turns. While testing, add `"retainEveryNTurns": 1` to `~/.arckhe-hindsight/copilot-cli.json`. The `sessionEnd` hook also forces a final retain when the session terminates.
 
-**Debug mode**: Add `"debug": true` to `~/.hindsight/copilot-cli.json` to see what Hindsight is doing on each turn.
+**Debug mode**: Add `"debug": true` to `~/.arckhe-hindsight/copilot-cli.json` to see what Hindsight is doing on each turn.

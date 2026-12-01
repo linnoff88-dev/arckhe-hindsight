@@ -31,7 +31,7 @@ Linux ARM64 支持很重要，因为许多自托管 Hindsight 部署恰好登陆
 直接使用已发布的发布资产：
 
 ```bash
-curl -L   -o hindsight   https://github.com/vectorize-io/hindsight/releases/latest/download/hindsight-linux-arm64
+curl -L   -o hindsight   https://github.com/vectorize-io/arckhe-hindsight/releases/latest/download/hindsight-linux-arm64
 
 chmod +x hindsight
 sudo mv hindsight /usr/local/bin/hindsight

@@ -430,4 +430,4 @@ Yes — by giving the consuming LLM better-grounded context to reason from. Thre
 
 ## Still have questions?
 
-Join our [Slack community](https://vectorize.io/slack) or report issues on [GitHub](https://github.com/vectorize-io/hindsight/issues).
+Join our [Slack community](https://vectorize.io/slack) or report issues on [GitHub](https://github.com/vectorize-io/arckhe-hindsight/issues).

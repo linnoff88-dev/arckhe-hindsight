@@ -20,7 +20,7 @@ hindsight-zcode install --api-url https://api.hindsight.vectorize.io --api-token
 # Restart ZCode — memory is live
 ```
 
-The installer copies the hook scripts to `~/.zcode/hooks/hindsight/`, registers them in `~/.zcode/cli/config.json` (merged with any existing hooks), and creates `~/.hindsight/zcode.json` for your personal config. It never touches your Claude Code config at `~/.claude/settings.json`.
+The installer copies the hook scripts to `~/.zcode/hooks/arckhe-hindsight/`, registers them in `~/.zcode/cli/config.json` (merged with any existing hooks), and creates `~/.arckhe-hindsight/zcode.json` for your personal config. It never touches your Claude Code config at `~/.claude/settings.json`.
 
 **Self-hosting alternative** — connect to a local `hindsight-embed` daemon by omitting the flags:
 
@@ -44,7 +44,7 @@ zcode plugins add-marketplace vectorize-io/hindsight
 zcode plugins install hindsight-zcode
 ```
 
-When installed this way, ZCode registers the hooks automatically (no config-file edit). Provide your Hindsight credentials via environment variables (`HINDSIGHT_API_URL`, `HINDSIGHT_API_TOKEN`) or by creating `~/.hindsight/zcode.json`:
+When installed this way, ZCode registers the hooks automatically (no config-file edit). Provide your Hindsight credentials via environment variables (`HINDSIGHT_API_URL`, `HINDSIGHT_API_TOKEN`) or by creating `~/.arckhe-hindsight/zcode.json`:
 
 ```json
 {
@@ -90,7 +90,7 @@ On `Stop`, the hook pairs the user prompt (captured at `UserPromptSubmit`) with 
 
 ### 1. External API (recommended)
 
-Connect to a running Hindsight server (cloud or self-hosted) via `~/.hindsight/zcode.json`:
+Connect to a running Hindsight server (cloud or self-hosted) via `~/.arckhe-hindsight/zcode.json`:
 
 ```json
 {
@@ -111,13 +111,13 @@ Then leave `hindsightApiUrl` empty in your config and the plugin connects to `ht
 
 ## Configuration
 
-Default config ships in `~/.zcode/hooks/hindsight/settings.json`. For personal overrides that survive updates, create `~/.hindsight/zcode.json`. Most settings can also be overridden via environment variable.
+Default config ships in `~/.zcode/hooks/arckhe-hindsight/settings.json`. For personal overrides that survive updates, create `~/.arckhe-hindsight/zcode.json`. Most settings can also be overridden via environment variable.
 
 **Loading order** (later entries win):
 
 1. Built-in defaults
-2. Plugin `settings.json` (at `~/.zcode/hooks/hindsight/settings.json`)
-3. User config (`~/.hindsight/zcode.json`)
+2. Plugin `settings.json` (at `~/.zcode/hooks/arckhe-hindsight/settings.json`)
+3. User config (`~/.arckhe-hindsight/zcode.json`)
 4. Environment variables
 
 ---

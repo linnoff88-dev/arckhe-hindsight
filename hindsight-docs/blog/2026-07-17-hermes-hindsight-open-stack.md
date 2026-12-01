@@ -73,7 +73,7 @@ Start a server with Docker:
 ```bash
 docker run -it --pull always --name hindsight --restart unless-stopped \
   -p 8888:8888 -p 9999:9999 \
-  -v hindsight-data:/home/hindsight/.pg0 \
+  -v hindsight-data:/home/arckhe-hindsight/.pg0 \
   ghcr.io/vectorize-io/hindsight:latest
 ```
 

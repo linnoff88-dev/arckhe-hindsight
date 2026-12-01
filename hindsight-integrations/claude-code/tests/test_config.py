@@ -133,7 +133,7 @@ class TestLoadConfig:
 
         # Plugin default ships with "low"
         (plugin_root / "settings.json").write_text(json.dumps({"recallBudget": "low"}))
-        # User overrides to "high" via ~/.hindsight/claude-code.json
+        # User overrides to "high" via ~/.arckhe-hindsight/claude-code.json
         user_cfg = tmp_path / ".hindsight" / "claude-code.json"
         user_cfg.parent.mkdir()
         user_cfg.write_text(json.dumps({"recallBudget": "high"}))
@@ -145,7 +145,7 @@ class TestLoadConfig:
 
     def test_user_config_missing_falls_back_gracefully(self, tmp_path, monkeypatch):
         monkeypatch.setenv("CLAUDE_PLUGIN_ROOT", str(tmp_path))
-        # HOME points to tmp_path where no .hindsight/claude-code.json exists
+        # HOME points to tmp_path where no .arckhe-hindsight/claude-code.json exists
         monkeypatch.setenv("HOME", str(tmp_path))
         cfg = load_config()
         assert cfg["recallBudget"] == "mid"  # default

@@ -1,7 +1,7 @@
 """File-based state persistence.
 
 Cursor CLI hooks are ephemeral processes — state must be persisted to files.
-Uses ~/.hindsight/cursor-cli/state/ as the storage directory.
+Uses ~/.arckhe-hindsight/cursor-cli/state/ as the storage directory.
 """
 
 import json

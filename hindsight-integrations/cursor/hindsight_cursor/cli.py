@@ -80,7 +80,7 @@ def _copy_plugin(dest: Path) -> None:
 
 
 def _scaffold_config(api_url: str | None, api_token: str | None, bank_id: str) -> None:
-    """Create ~/.hindsight/cursor.json if it does not already exist."""
+    """Create ~/.arckhe-hindsight/cursor.json if it does not already exist."""
     if _USER_CONFIG_FILE.exists():
         print(f"  Config already exists at {_USER_CONFIG_FILE}, skipping.")
         return

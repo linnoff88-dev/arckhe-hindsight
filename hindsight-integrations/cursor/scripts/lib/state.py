@@ -1,7 +1,7 @@
 """File-based state persistence for Cursor plugin.
 
 Cursor hooks are ephemeral processes -- state must be persisted to files.
-Uses $CURSOR_PLUGIN_DATA/state/ or ~/.hindsight/cursor-state/ as storage.
+Uses $CURSOR_PLUGIN_DATA/state/ or ~/.arckhe-hindsight/cursor-state/ as storage.
 """
 
 import json

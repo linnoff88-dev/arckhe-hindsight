@@ -28,7 +28,7 @@ The Hindsight Cloud UI is now fully internationalized. Use the **language picker
 - **Per-browser preference** — your selected language persists across sessions.
 - **Documentation in Simplified Chinese** — the docs site also has a language picker in its header for switching into 简体中文.
 
-If you spot a translation that reads wrong in context, please [open an issue](https://github.com/vectorize-io/hindsight/issues/new) — getting the *technical* tone right (vs. literal-but-awkward) is where machine translation routinely loses, and we'd rather hear about it than ship through it.
+If you spot a translation that reads wrong in context, please [open an issue](https://github.com/vectorize-io/arckhe-hindsight/issues/new) — getting the *technical* tone right (vs. literal-but-awkward) is where machine translation routinely loses, and we'd rather hear about it than ship through it.
 
 ## Alipay at checkout
 

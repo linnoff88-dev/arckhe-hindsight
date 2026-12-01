@@ -249,7 +249,7 @@ Search is read-only and answers only callers allowed to see the whole bank: an o
 
 For full documentation, configuration options, troubleshooting, and development guide, see:
 
-**[OpenClaw Integration Documentation](https://vectorize.io/hindsight/sdks/integrations/openclaw)**
+**[OpenClaw Integration Documentation](https://vectorize.io/arckhe-hindsight/sdks/integrations/openclaw)**
 
 ## Development
 
@@ -281,7 +281,7 @@ To test local changes to the Hindsight package before publishing:
 uvx hindsight-embed@latest -p openclaw daemon status
 
 # View logs
-tail -f ~/.hindsight/profiles/openclaw.log
+tail -f ~/.arckhe-hindsight/profiles/openclaw.log
 
 # List profiles
 uvx hindsight-embed@latest profile list

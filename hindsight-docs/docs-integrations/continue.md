@@ -49,7 +49,7 @@ Use a [Hindsight Cloud](https://hindsight.vectorize.io) key, or point at a self-
 
 ## Automatic recall (optional)
 
-For hands-off recall and retain in agent mode, wire the Hindsight MCP server into Continue and add a "recall first" rule. See the [`examples/.continue/`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/continue/examples/.continue) assets in the integration directory.
+For hands-off recall and retain in agent mode, wire the Hindsight MCP server into Continue and add a "recall first" rule. See the [`examples/.continue/`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/continue/examples/.continue) assets in the integration directory.
 
 ## Limitation
 

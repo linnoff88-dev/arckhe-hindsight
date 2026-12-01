@@ -44,7 +44,7 @@ zcode plugins add-marketplace vectorize-io/hindsight
 zcode plugins install hindsight-zcode
 ```
 
-Installed this way, ZCode registers the hooks automatically. Provide your credentials with environment variables (`HINDSIGHT_API_URL`, `HINDSIGHT_API_TOKEN`) or a small config file at `~/.hindsight/zcode.json`:
+Installed this way, ZCode registers the hooks automatically. Provide your credentials with environment variables (`HINDSIGHT_API_URL`, `HINDSIGHT_API_TOKEN`) or a small config file at `~/.arckhe-hindsight/zcode.json`:
 
 ```json
 {
@@ -60,7 +60,7 @@ pip install hindsight-zcode
 hindsight-zcode install --api-url https://api.hindsight.vectorize.io --api-token your-api-key
 ```
 
-The installer copies the hook scripts to `~/.zcode/hooks/hindsight/`, merges its entries into `~/.zcode/cli/config.json` (preserving any hooks you already have) and flips `hooks.enabled` to `true`, and seeds `~/.hindsight/zcode.json` for your personal config. It never touches your real Claude Code config at `~/.claude/settings.json`. Restart ZCode and memory is live. To back it all out, `hindsight-zcode uninstall` strips only Hindsight's entries and leaves everything else in place.
+The installer copies the hook scripts to `~/.zcode/hooks/arckhe-hindsight/`, merges its entries into `~/.zcode/cli/config.json` (preserving any hooks you already have) and flips `hooks.enabled` to `true`, and seeds `~/.arckhe-hindsight/zcode.json` for your personal config. It never touches your real Claude Code config at `~/.claude/settings.json`. Restart ZCode and memory is live. To back it all out, `hindsight-zcode uninstall` strips only Hindsight's entries and leaves everything else in place.
 
 ## How it works
 
@@ -108,7 +108,7 @@ With that set, Hindsight derives a distinct bank per working directory, so one r
 
 ## Cloud or self-hosted
 
-The recommended path is Hindsight Cloud: drop your API URL and token in `~/.hindsight/zcode.json` and you are done. If you would rather keep everything local, run the `hindsight-embed` daemon and leave `hindsightApiUrl` empty. The `session_start.py` hook detects it on port `9077`:
+The recommended path is Hindsight Cloud: drop your API URL and token in `~/.arckhe-hindsight/zcode.json` and you are done. If you would rather keep everything local, run the `hindsight-embed` daemon and leave `hindsightApiUrl` empty. The `session_start.py` hook detects it on port `9077`:
 
 ```bash
 uvx hindsight-embed

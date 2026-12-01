@@ -98,7 +98,7 @@ This generates:
 ## Project Structure
 
 ```
-hindsight/
+arckhe-hindsight/
 ├── hindsight-api/          # Main API server
 │   ├── hindsight_api/
 │   │   ├── api/           # HTTP endpoints

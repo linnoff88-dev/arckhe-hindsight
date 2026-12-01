@@ -1,7 +1,7 @@
 """Hindsight memory plugin — MemoryProvider with knowledge graph, entity resolution
 and multi-strategy retrieval; cloud (API key), local_external, or local_embedded.
 
-Config: $HERMES_HOME/hindsight/config.json (profile-scoped), else ~/.hindsight/
+Config: $HERMES_HOME/arckhe-hindsight/config.json (profile-scoped), else ~/.arckhe-hindsight/
 config.json (legacy, shared), else env: HINDSIGHT_API_KEY / BANK_ID / BUDGET /
 API_URL / MODE / TIMEOUT / IDLE_TIMEOUT / RETAIN_TAGS / RETAIN_OBSERVATION_SCOPES /
 RETAIN_SOURCE / RETAIN_STRATEGY / RETAIN_USER_PREFIX / RETAIN_ASSISTANT_PREFIX, and
@@ -377,7 +377,7 @@ def _bank_not_written_yet(exc: Exception) -> bool:
 
 
 def _load_config() -> dict:
-    """$HERMES_HOME/hindsight/config.json (profile-scoped), else ~/.hindsight/config.json
+    """$HERMES_HOME/arckhe-hindsight/config.json (profile-scoped), else ~/.arckhe-hindsight/config.json
     (legacy, shared), else environment variables."""
     for path in (get_hermes_home() / "hindsight" / "config.json", Path.home() / ".hindsight" / "config.json"):
         # A corrupt (or empty) file falls through to the next source, as before the dedup.
@@ -581,7 +581,7 @@ class HindsightMemoryProvider(MemoryProvider):
         return "" if status.available else _local_runtime_hint(status.reason).strip()
 
     def save_config(self, values, hermes_home):
-        """Merge *values* into $HERMES_HOME/hindsight/config.json."""
+        """Merge *values* into $HERMES_HOME/arckhe-hindsight/config.json."""
         from utils import atomic_json_write
 
         config_path = Path(hermes_home) / "hindsight" / "config.json"
@@ -1308,7 +1308,7 @@ class HindsightMemoryProvider(MemoryProvider):
         self._static_bank_id = (
             get_secret("HINDSIGHT_BANK_ID", "") or cfg.get("bank_id") or banks.get("bankId") or "hermes"
         )
-        # Precedence: closest .hindsight/config.toml in a trusted repository → template → static bank_id.
+        # Precedence: closest .arckhe-hindsight/config.toml in a trusted repository → template → static bank_id.
         # The repository is only looked up when something needs it, and only once.
         trusted_dirs = _normalize_string_list(cfg.get("trusted_project_dirs"))
         uses_project = "project" in _template_fields(self._bank_id_template)

@@ -43,7 +43,7 @@ The clean default for Codex is one memory bank per repository. Hindsight support
 }
 ```
 
-Save that in `~/.hindsight/codex.json`. With `dynamicBankId` enabled, the bank ID is derived from the fields in `dynamicBankGranularity` — `"project"` is the working directory and `"agent"` is the agent name. Running Codex in `~/projects/api` and `~/projects/frontend` then stores and recalls memories separately, without cross-repo leakage.
+Save that in `~/.arckhe-hindsight/codex.json`. With `dynamicBankId` enabled, the bank ID is derived from the fields in `dynamicBankGranularity` — `"project"` is the working directory and `"agent"` is the agent name. Running Codex in `~/projects/api` and `~/projects/frontend` then stores and recalls memories separately, without cross-repo leakage.
 
 Bank isolation in Hindsight is strict — no data crosses between banks — so per-repo banks give each codebase a private memory that persists across sessions. Reopen the same repo tomorrow and Codex starts with what that project has already learned.
 

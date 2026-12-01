@@ -2735,7 +2735,7 @@ async def extract_facts_from_text(
     # the provider's inner loop.  Content-quality retries (malformed facts) are
     # handled by the middle loop in _extract_facts_from_chunk.  Adding a third
     # retry layer here would multiply wasted calls on deterministic failures
-    # (see https://github.com/vectorize-io/hindsight/issues/1412).
+    # (see https://github.com/vectorize-io/arckhe-hindsight/issues/1412).
     tasks = [
         _extract_facts_with_auto_split(
             chunk=chunk,

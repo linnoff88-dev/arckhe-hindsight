@@ -107,7 +107,7 @@ Start a session and you'll *see* memory is on — nothing is silent:
 - **Devin Local** — the reply opens with a status line like
   `🧠 Hindsight preloaded 3 memories for this session` (or `no memory yet`, or
   `⚠️ memory unavailable this session`). Every hook run is also logged to
-  `~/.hindsight/devin-hook.log`, so you can confirm the recall/retain hooks fired.
+  `~/.arckhe-hindsight/devin-hook.log`, so you can confirm the recall/retain hooks fired.
 - **Cascade** — each `recall`/`retain` shows as a tool card, and expanding the
   `post-tool hooks` line reveals the `🧠 Hindsight: <tool> used` banner.
 - `hindsight-devin-desktop status` lists every component as installed for both

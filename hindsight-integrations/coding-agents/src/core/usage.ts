@@ -1,7 +1,7 @@
 /**
  * Hindsight tool usage — is the agent calling our tools, and does it credit what they returned?
  *
- * One JSON line per finished user turn in `~/.hindsight/coding-agents-logs/usage.jsonl`:
+ * One JSON line per finished user turn in `~/.arckhe-hindsight/coding-agents-logs/usage.jsonl`:
  *
  *   {"ts","harness","session","bank","turn":7,"calls":["hindsight_reflect"],"credited":true}
  *

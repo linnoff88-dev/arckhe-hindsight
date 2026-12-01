@@ -284,5 +284,5 @@ The key insight: sandbox isolation and persistent memory are orthogonal concerns
 **Resources:**
 - [hindsight-nemoclaw on npm](https://www.npmjs.com/package/@vectorize-io/hindsight-nemoclaw)
 - [hindsight-openclaw on npm](https://www.npmjs.com/package/@vectorize-io/hindsight-openclaw)
-- [OpenClaw plugin documentation](https://vectorize.io/hindsight/sdks/integrations/openclaw)
+- [OpenClaw plugin documentation](https://vectorize.io/arckhe-hindsight/sdks/integrations/openclaw)
 - [Hindsight Cloud](https://ui.hindsight.vectorize.io)

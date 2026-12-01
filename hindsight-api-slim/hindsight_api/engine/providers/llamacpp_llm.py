@@ -6,7 +6,7 @@ from HuggingFace on first use, and delegates inference to the OpenAI-compatible 
 
 Usage:
     HINDSIGHT_API_LLM_PROVIDER=llamacpp
-    HINDSIGHT_API_LLAMACPP_MODEL_PATH=~/.hindsight/models/gemma-4-E2B-it-Q4_K_M.gguf
+    HINDSIGHT_API_LLAMACPP_MODEL_PATH=~/.arckhe-hindsight/models/gemma-4-E2B-it-Q4_K_M.gguf
     HINDSIGHT_API_LLAMACPP_GPU_LAYERS=-1  # -1 = all layers on GPU
     HINDSIGHT_API_LLAMACPP_CONTEXT_SIZE=8192
 """

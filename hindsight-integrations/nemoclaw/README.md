@@ -19,7 +19,7 @@ npx @vectorize-io/hindsight-nemoclaw setup \
 
 Full setup guide, pitfalls, and troubleshooting:
 
-**[NemoClaw Integration Documentation](https://vectorize.io/hindsight/sdks/integrations/nemoclaw)**
+**[NemoClaw Integration Documentation](https://vectorize.io/arckhe-hindsight/sdks/integrations/nemoclaw)**
 
 Or see [NEMOCLAW.md](./NEMOCLAW.md) in this directory for a step-by-step walkthrough.
 

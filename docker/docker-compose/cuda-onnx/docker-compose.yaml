@@ -28,8 +28,8 @@ services:
               count: all
               capabilities: [gpu]
     volumes:
-      - pg_data:/home/hindsight/.pg0
-      - model_cache:/home/hindsight/.cache/huggingface
+      - pg_data:/home/arckhe-hindsight/.pg0
+      - model_cache:/home/arckhe-hindsight/.cache/huggingface
 
 volumes:
   pg_data:

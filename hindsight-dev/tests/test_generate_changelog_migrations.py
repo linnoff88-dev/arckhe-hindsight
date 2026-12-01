@@ -130,10 +130,10 @@ def test_section_links_to_the_pr_and_falls_back_to_the_commit() -> None:
 
     assert "**Database Migrations**" in section
     assert "`aaa111` — First migration" in section
-    assert "https://github.com/vectorize-io/hindsight/pull/101" in section
+    assert "https://github.com/vectorize-io/arckhe-hindsight/pull/101" in section
     assert ">#101</a>" in section
     # No PR in the subject (e.g. a direct push): link the commit instead.
-    assert "https://github.com/vectorize-io/hindsight/commit/cafed00" in section
+    assert "https://github.com/vectorize-io/arckhe-hindsight/commit/cafed00" in section
 
 
 def test_migrations_only_release_is_not_reported_as_maintenance_only() -> None:
@@ -242,7 +242,7 @@ def test_integration_release_links_the_commits_page_for_pinning() -> None:
     )
 
     assert (
-        "[Commits in this release →](https://github.com/vectorize-io/hindsight/commits/integrations/hermes/v1.1.0)"
+        "[Commits in this release →](https://github.com/vectorize-io/arckhe-hindsight/commits/integrations/hermes/v1.1.0)"
         in markdown
     )
 
@@ -253,4 +253,4 @@ def test_core_release_has_no_commits_link() -> None:
     markdown = build_changelog_markdown("1.1.0", "v1.1.0", entries=[])
 
     assert "/commits/" not in markdown
-    assert "https://github.com/vectorize-io/hindsight/releases/tag/v1.1.0" in markdown
+    assert "https://github.com/vectorize-io/arckhe-hindsight/releases/tag/v1.1.0" in markdown

@@ -80,11 +80,11 @@ For lower-level behavior, read [Hindsight's recall API](https://hindsight.vector
 
 ## Configuration
 
-Defaults live in the installed `settings.json`. Put personal overrides in `~/.hindsight/cline.json` (stable across reinstalls), or use `HINDSIGHT_*` environment variables.
+Defaults live in the installed `settings.json`. Put personal overrides in `~/.arckhe-hindsight/cline.json` (stable across reinstalls), or use `HINDSIGHT_*` environment variables.
 
 Common keys include `hindsightApiUrl`, `hindsightApiToken`, `bankId`, `autoRecall`, `autoRetain`, `recallBudget`, `dynamicBankId`, and `debug`. For example, set `dynamicBankId` to `true` for a separate bank per project or session, or turn off `autoRetain` if you only want recall.
 
-For the full set of configuration options, see the [package README](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cline).
+For the full set of configuration options, see the [package README](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cline).
 
 ## Verify that memory is working
 

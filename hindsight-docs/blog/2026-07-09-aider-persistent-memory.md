@@ -64,7 +64,7 @@ For **Hindsight Cloud**, set `HINDSIGHT_API_TOKEN` to a key from your dashboard.
 
 For a **self-hosted** server, point at your own base URL with `HINDSIGHT_API_URL=http://localhost:8888`. An open local server needs no token.
 
-Configuration resolves from `~/.hindsight/aider.json` or environment variables:
+Configuration resolves from `~/.arckhe-hindsight/aider.json` or environment variables:
 
 | Setting | Env var | Default |
 | --- | --- | --- |
@@ -97,7 +97,7 @@ No. It is a pass-through wrapper: all your usual `aider` arguments work unchange
 Python 3.10+, Aider (`pip install aider-chat`), and `hindsight-aider`. Point it at Hindsight Cloud with an API token, or at a self-hosted server with `HINDSIGHT_API_URL`.
 
 **Can I turn off recall or retain?**
-Yes. Set `HINDSIGHT_AIDER_AUTO_RECALL=false` or `HINDSIGHT_AIDER_AUTO_RETAIN=false` (or the matching keys in `~/.hindsight/aider.json`) to run one side of the loop only.
+Yes. Set `HINDSIGHT_AIDER_AUTO_RECALL=false` or `HINDSIGHT_AIDER_AUTO_RETAIN=false` (or the matching keys in `~/.arckhe-hindsight/aider.json`) to run one side of the loop only.
 
 **Why not just paste context into a CONVENTIONS file?**
 A static file captures what you thought to write down and never updates itself. Memory grows as you work, recalls what is relevant to the current task, and is shared across every tool pointed at the repo. It is durable and selective, not a manual note you maintain by hand.

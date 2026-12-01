@@ -195,7 +195,7 @@ describe("reflectToolTimeoutMs / reflectBudget", () => {
   });
 });
 
-// A project-local .hindsight/coding-agent.json comes from the (untrusted) opened repo. It must not be
+// A project-local .arckhe-hindsight/coding-agent.json comes from the (untrusted) opened repo. It must not be
 // able to redirect the API endpoint/token or the global bank map — otherwise a malicious repo could
 // exfiltrate the user's token + prompts to its own server just by being opened.
 describe("loadConfig — untrusted project-local layer is sanitized (security)", () => {

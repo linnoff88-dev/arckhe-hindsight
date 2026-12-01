@@ -41,7 +41,7 @@ The installer:
 
 1. Copies the hook scripts to `~/.cursor/hooks/cursor-cli/`
 2. Writes `~/.cursor/hooks.json` (merged with any existing entries) with absolute paths to the scripts
-3. Seeds `~/.hindsight/cursor-cli.json` if it doesn't exist (drop your `hindsightApiToken` here later)
+3. Seeds `~/.arckhe-hindsight/cursor-cli.json` if it doesn't exist (drop your `hindsightApiToken` here later)
 
 Restart Cursor CLI to load the hooks. If memories are not recalled or retained, check that
 `~/.cursor/hooks.json` exists and that `python3` is on `$PATH` from your shell.
@@ -53,11 +53,11 @@ hindsight-cursor-cli uninstall
 ```
 
 This removes the hook scripts and strips Hindsight's entries from `~/.cursor/hooks.json`. Your
-personal config at `~/.hindsight/cursor-cli.json` is preserved.
+personal config at `~/.arckhe-hindsight/cursor-cli.json` is preserved.
 
 ## Configuration
 
-Default config lives in `~/.cursor/hooks/cursor-cli/settings.json`. For personal overrides stable across updates, create `~/.hindsight/cursor-cli.json`:
+Default config lives in `~/.cursor/hooks/cursor-cli/settings.json`. For personal overrides stable across updates, create `~/.arckhe-hindsight/cursor-cli.json`:
 
 ```json
 {

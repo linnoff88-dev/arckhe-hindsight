@@ -8,7 +8,7 @@ Deploy Hindsight API under `/hindsight` (or any custom path) using Nginx reverse
 docker-compose up
 ```
 
-- **API:** http://localhost:8080/hindsight/docs
+- **API:** http://localhost:8080/arckhe-hindsight/docs
 - **Control Plane:** http://localhost:9999 (direct access, not proxied)
 
 ## Full Stack with Custom Base Path (Requires Build)
@@ -67,13 +67,13 @@ http {
         listen 80;
 
         # API
-        location ~ ^/hindsight/(docs|openapi\.json|health|metrics|v1|mcp) {
+        location ~ ^/arckhe-hindsight/(docs|openapi\.json|health|metrics|v1|mcp) {
             proxy_pass http://hindsight_api;
             proxy_set_header Host $http_host;
         }
 
         # Control Plane static files
-        location ~ ^/hindsight/_next/ {
+        location ~ ^/arckhe-hindsight/_next/ {
             proxy_pass http://hindsight_cp;
             proxy_set_header Host $http_host;
         }

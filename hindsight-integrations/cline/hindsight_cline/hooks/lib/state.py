@@ -2,7 +2,7 @@
 
 Cline hooks are ephemeral processes, and Cline does not hand hooks a
 conversation transcript — so we persist the per-task transcript (and
-bank-mission bookkeeping) to files under ~/.hindsight/cline/state/ and read
+bank-mission bookkeeping) to files under ~/.arckhe-hindsight/cline/state/ and read
 it back at task end to retain.
 """
 

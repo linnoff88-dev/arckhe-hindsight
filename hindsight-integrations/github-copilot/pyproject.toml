@@ -24,7 +24,7 @@ hindsight-copilot = "hindsight_copilot.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/vectorize-io/hindsight"
-Documentation = "https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/github-copilot"
+Documentation = "https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/github-copilot"
 Repository = "https://github.com/vectorize-io/hindsight"
 
 [build-system]

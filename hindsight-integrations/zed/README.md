@@ -93,7 +93,7 @@ the start of each task and `retain` durable facts.
 | API token | `HINDSIGHT_API_TOKEN`   | _(none; required for Cloud)_         |
 | Bank id   | `HINDSIGHT_ZED_BANK_ID` | `zed`                                |
 
-These can also live in `~/.hindsight/zed.json` (written by `init`).
+These can also live in `~/.arckhe-hindsight/zed.json` (written by `init`).
 
 ## Development
 

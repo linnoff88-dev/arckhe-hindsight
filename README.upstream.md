@@ -4,7 +4,7 @@
 
 [Documentation](https://hindsight.vectorize.io) • [Integrations](https://hindsight.vectorize.io/integrations) • [Cookbook](https://hindsight.vectorize.io/cookbook) • [Benchmarks](https://benchmarks.hindsight.vectorize.io/) • [Paper](https://arxiv.org/abs/2512.12818) • [Hindsight Cloud](https://ui.hindsight.vectorize.io)
 
-[![Release](https://github.com/vectorize-io/hindsight/actions/workflows/release.yml/badge.svg)](https://github.com/vectorize-io/hindsight/actions/workflows/release.yml)
+[![Release](https://github.com/vectorize-io/arckhe-hindsight/actions/workflows/release.yml/badge.svg)](https://github.com/vectorize-io/arckhe-hindsight/actions/workflows/release.yml)
 [![Version](https://img.shields.io/pypi/v/hindsight-api?logo=python&logoColor=white&label=version&color=blue)](https://pypi.org/project/hindsight-api/)
 [![PyPI Downloads](https://img.shields.io/pypi/dm/hindsight-client?logo=pypi&logoColor=white&label=PyPI&color=blue)](https://pypi.org/project/hindsight-client/)
 [![NPM Downloads](https://img.shields.io/npm/dm/%40vectorize-io%2Fhindsight-client?logo=npm&logoColor=white&label=NPM&color=blue)](https://www.npmjs.com/package/@vectorize-io/hindsight-client)
@@ -72,7 +72,7 @@ export OPENAI_API_KEY=sk-xxx
 
 docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 \
   -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
-  -v hindsight-data:/home/hindsight/.pg0 \
+  -v hindsight-data:/home/arckhe-hindsight/.pg0 \
   ghcr.io/vectorize-io/hindsight:latest
 ```
 
@@ -123,7 +123,7 @@ All options, including Windows and air-gapped setups, are covered in the [instal
 ```bash
 pip install hindsight-client -U                                  # Python
 npm install @vectorize-io/hindsight-client                        # Node.js / TypeScript
-go get github.com/vectorize-io/hindsight/hindsight-clients/go     # Go
+go get github.com/vectorize-io/arckhe-hindsight/hindsight-clients/go     # Go
 curl -fsSL https://hindsight.vectorize.io/get-cli | bash          # CLI
 ```
 
@@ -417,7 +417,7 @@ More patterns in the [Cookbook](https://hindsight.vectorize.io/cookbook) and [Be
 
 **Community:**
 - [Slack](https://vectorize.io/slack)
-- [GitHub Issues](https://github.com/vectorize-io/hindsight/issues)
+- [GitHub Issues](https://github.com/vectorize-io/arckhe-hindsight/issues)
 
 ---
 

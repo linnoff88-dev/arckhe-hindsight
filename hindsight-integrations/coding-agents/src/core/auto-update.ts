@@ -1,7 +1,7 @@
 /**
  * Keep the STAGED runtime current on its own.
  *
- * `install` copies this package into ~/.hindsight/coding-agents and points every wired agent's
+ * `install` copies this package into ~/.arckhe-hindsight/coding-agents and points every wired agent's
  * hooks at that copy (installer.ts `stageRuntime`). Nothing ever refreshed it: the only update
  * path was the user remembering to re-run `install`, so a machine could sit several versions
  * behind indefinitely — bugs stayed fixed only for people who happened to re-install.
@@ -24,7 +24,7 @@
  *     day rather than failing a spawn each time.
  *   - it stages only. Rewiring hosts unattended would mean choosing which agents to install for,
  *     and that is the user's call (`install` spells it out for exactly this reason).
- *   - `autoUpdate: false` in ~/.hindsight/coding-agent.json (or HINDSIGHT_AUTO_UPDATE=false) turns
+ *   - `autoUpdate: false` in ~/.arckhe-hindsight/coding-agent.json (or HINDSIGHT_AUTO_UPDATE=false) turns
  *     it off entirely, for pinned or air-gapped setups.
  *
  * Known window: `stageRuntime` replaces dist/ wholesale, so a hook that happens to spawn during
@@ -354,7 +354,7 @@ export async function npmViewVersion(
 export interface AutoUpdateOptions {
   /** Package root to treat as "where this code runs from" (tests). */
   pkgRoot?: string;
-  /** The staged runtime directory this may update (tests); defaults to ~/.hindsight/coding-agents. */
+  /** The staged runtime directory this may update (tests); defaults to ~/.arckhe-hindsight/coding-agents. */
   runtimeDir?: string;
   /** Cross-process updater lock (tests); defaults to one in the OS temp dir. */
   lockFile?: string;

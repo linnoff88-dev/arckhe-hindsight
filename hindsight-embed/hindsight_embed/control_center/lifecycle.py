@@ -3,7 +3,7 @@
 The control center runs as its own detached, long-lived process (separate from
 the daemon, which it supervises via lock-files). Stopping/restarting it never
 affects a running daemon. Access is gated by a local token persisted to
-``~/.hindsight/control.token`` so a stray browser tab can't drive the daemon.
+``~/.arckhe-hindsight/control.token`` so a stray browser tab can't drive the daemon.
 """
 
 import os

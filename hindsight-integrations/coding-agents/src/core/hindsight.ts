@@ -455,7 +455,7 @@ export class HindsightClient {
   private authHint(status: number): string {
     if (status !== 401) return "";
     return this.token
-      ? " (the configured apiToken was rejected — check ~/.hindsight/coding-agent.json)"
+      ? " (the configured apiToken was rejected — check ~/.arckhe-hindsight/coding-agent.json)"
       : " (no apiToken is configured, so no Authorization header was sent)";
   }
 

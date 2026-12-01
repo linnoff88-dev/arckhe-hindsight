@@ -25,7 +25,7 @@ export OPENAI_API_KEY=your-key
 docker run --rm -it --pull always -p 8888:8888 \
   -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
   -e HINDSIGHT_API_LLM_MODEL=gpt-4o-mini \
-  -v $HOME/.hindsight-docker:/home/hindsight/.pg0 \
+  -v $HOME/.hindsight-docker:/home/arckhe-hindsight/.pg0 \
   ghcr.io/vectorize-io/hindsight:latest
 ```
 
@@ -43,7 +43,7 @@ hindsight-cursor init --api-url http://localhost:8888
 
 - Copies plugin files into `.cursor-plugin/hindsight-memory/`
 - Writes/merges project `.cursor/hooks.json` so Cursor registers `sessionStart` / `stop` / `sessionEnd` (workspace-relative commands — plugin-dir hooks alone are not loaded by the IDE). Hooks you already had are preserved, and re-running `init` replaces only Hindsight's own entries.
-- Creates `~/.hindsight/cursor.json` with your connection settings (if the file does not already exist)
+- Creates `~/.arckhe-hindsight/cursor.json` with your connection settings (if the file does not already exist)
 - Writes `.cursor/mcp.json` with the Hindsight MCP endpoint for on-demand recall/retain/reflect tools
 - Use `--force` to overwrite an existing installation
 - Use `--no-mcp` to skip the MCP configuration
@@ -152,12 +152,12 @@ If you already have `hindsight-embed` running, leave `hindsightApiUrl` empty and
 
 ## Configuration
 
-All settings live in `~/.hindsight/cursor.json`. Every setting can also be overridden via environment variables. The plugin ships with sensible defaults.
+All settings live in `~/.arckhe-hindsight/cursor.json`. Every setting can also be overridden via environment variables. The plugin ships with sensible defaults.
 
 **Loading order** (later entries win):
 1. Built-in defaults (hardcoded in the plugin)
 2. Plugin `settings.json` (ships with the plugin)
-3. User config (`~/.hindsight/cursor.json`)
+3. User config (`~/.arckhe-hindsight/cursor.json`)
 4. Environment variables
 
 ### Connection & Daemon

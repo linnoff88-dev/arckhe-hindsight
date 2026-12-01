@@ -106,7 +106,7 @@ Hindsight supports four PostgreSQL vector extensions:
 - Uses a single global vector index in `AUTO` mode (per-bank partial indexes are not used)
 - **Installation:** `CREATE EXTENSION vector; CREATE EXTENSION alloydb_scann CASCADE;`
 - **Index build is deferred** until a table reaches **10,000 populated embedding rows** — AlloyDB cannot build a ScaNN AUTO index on a near-empty table. Until that threshold is crossed, recall falls back to a sequential scan; the global index is built on the next API startup once enough rows exist.
-- A ready-to-use Docker Compose stack is provided at [`docker/docker-compose/alloydb/docker-compose.yaml`](https://github.com/vectorize-io/hindsight/blob/main/docker/docker-compose/alloydb/docker-compose.yaml) for running Hindsight against AlloyDB Omni locally.
+- A ready-to-use Docker Compose stack is provided at [`docker/docker-compose/alloydb/docker-compose.yaml`](https://github.com/vectorize-io/arckhe-hindsight/blob/main/docker/docker-compose/alloydb/docker-compose.yaml) for running Hindsight against AlloyDB Omni locally.
 
 **When to use pgvectorscale (DiskANN):**
 - Large datasets (10M+ vectors) ⭐
@@ -274,7 +274,7 @@ export HINDSIGHT_API_LLM_MODEL=gpt-5.4-mini
 # For long-running services, set CODEX_HOME to a dedicated auth directory so
 # Hindsight doesn't share (and lose) its refresh token with another Codex process.
 # See Models docs → "Isolating Codex auth for long-running services".
-# export CODEX_HOME=/var/lib/hindsight/codex
+# export CODEX_HOME=/var/lib/arckhe-hindsight/codex
 
 # Claude Code (Claude Pro/Max subscription - uses OAuth, no API key needed)
 export HINDSIGHT_API_LLM_PROVIDER=claude-code
@@ -444,7 +444,7 @@ export HINDSIGHT_API_LLM_PROVIDER=llamacpp
 # Custom model with tuning
 export HINDSIGHT_API_LLM_PROVIDER=llamacpp
 export HINDSIGHT_API_LLM_MAX_CONCURRENT=2
-export HINDSIGHT_API_LLAMACPP_MODEL_PATH=~/.hindsight/models/my-model.gguf
+export HINDSIGHT_API_LLAMACPP_MODEL_PATH=~/.arckhe-hindsight/models/my-model.gguf
 export HINDSIGHT_API_LLAMACPP_CONTEXT_SIZE=16384
 export HINDSIGHT_API_LLAMACPP_NO_GRAMMAR=true  # faster, less reliable JSON
 export HINDSIGHT_API_LLAMACPP_EXTRA_ARGS="--n_threads 8"
@@ -2062,7 +2062,7 @@ curl -X DELETE http://localhost:8888/v1/default/banks/my-bank/config
 
 ### Reverse Proxy / Subpath Deployment
 
-To deploy Hindsight under a subpath (e.g., `example.com/hindsight/`):
+To deploy Hindsight under a subpath (e.g., `example.com/arckhe-hindsight/`):
 
 1. Set both environment variables to the same path:
    ```bash
@@ -2071,14 +2071,14 @@ To deploy Hindsight under a subpath (e.g., `example.com/hindsight/`):
    ```
 
 2. Configure your reverse proxy to:
-   - Forward `/hindsight/*` requests to Hindsight
+   - Forward `/arckhe-hindsight/*` requests to Hindsight
    - Preserve the full path in forwarded requests
    - Set appropriate proxy headers (X-Forwarded-Proto, X-Forwarded-For)
 
 **Example: Nginx Configuration**
 
 ```nginx
-location /hindsight/ {
+location /arckhe-hindsight/ {
     proxy_pass http://localhost:8888/;
     proxy_set_header Host $host;
     proxy_set_header X-Real-IP $remote_addr;
@@ -2115,7 +2115,7 @@ http:
 - The base path must start with `/` and should NOT end with `/`
 - Both API and Control Plane should use the same base path
 - After setting environment variables, restart both services
-- OpenAPI docs will be available at `<base-path>/docs` (e.g., `/hindsight/docs`)
+- OpenAPI docs will be available at `<base-path>/docs` (e.g., `/arckhe-hindsight/docs`)
 
 **Complete Examples:**
 
@@ -2152,4 +2152,4 @@ HINDSIGHT_CP_DATAPLANE_API_URL=http://localhost:8888
 
 ---
 
-For configuration issues not covered here, please [open an issue](https://github.com/vectorize-io/hindsight/issues) on GitHub.
+For configuration issues not covered here, please [open an issue](https://github.com/vectorize-io/arckhe-hindsight/issues) on GitHub.

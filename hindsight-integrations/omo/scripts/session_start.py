@@ -39,7 +39,7 @@ def main():
     if not api_token and "api.hindsight.vectorize.io" in api_url:
         print(
             "[Hindsight] Warning: Using Hindsight Cloud but no API key set. "
-            "Set HINDSIGHT_API_TOKEN or hindsightApiToken in ~/.hindsight/omo.json",
+            "Set HINDSIGHT_API_TOKEN or hindsightApiToken in ~/.arckhe-hindsight/omo.json",
             file=sys.stderr,
         )
         return

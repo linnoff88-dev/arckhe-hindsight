@@ -12,7 +12,7 @@ characters aborts the backfill ``INSERT`` with::
 
 Because the migration runs in ``lifespan`` startup inside a transaction, the
 whole migration rolls back and the API never comes up — unrecoverable from the
-running container. See https://github.com/vectorize-io/hindsight/issues/2106.
+running container. See https://github.com/vectorize-io/arckhe-hindsight/issues/2106.
 
 ``a7b8c9d0e1f2`` itself has been corrected to create the column as ``TEXT``,
 which unblocks deployments that *failed* (the migration rolled back, so it

@@ -49,7 +49,7 @@ The installer:
 
 1. Copies the hook scripts to `~/.copilot/hindsight-copilot-cli/scripts/` (or `$COPILOT_HOME/hindsight-copilot-cli/scripts/` if `COPILOT_HOME` is set)
 2. Writes a standalone `~/.copilot/hooks/hindsight-copilot-cli.json` with absolute paths to the scripts — Copilot CLI loads every `*.json` file in its hooks directory, so this never needs to merge with other tools' hook files
-3. Seeds `~/.hindsight/copilot-cli.json` if it doesn't exist (drop your `hindsightApiToken` here later)
+3. Seeds `~/.arckhe-hindsight/copilot-cli.json` if it doesn't exist (drop your `hindsightApiToken` here later)
 
 Restart Copilot CLI to load the hooks. If memories are not recalled or retained, check that
 `~/.copilot/hooks/hindsight-copilot-cli.json` exists and that `python3` is on `$PATH` from your shell.
@@ -76,11 +76,11 @@ hindsight-copilot-cli uninstall --scope repo
 ```
 
 This removes the hook scripts and the `hindsight-copilot-cli.json` registration file for the given scope. Your
-personal config at `~/.hindsight/copilot-cli.json` is preserved.
+personal config at `~/.arckhe-hindsight/copilot-cli.json` is preserved.
 
 ## Configuration
 
-Default config lives in `~/.copilot/hindsight-copilot-cli/settings.json`. For personal overrides stable across updates, create `~/.hindsight/copilot-cli.json`:
+Default config lives in `~/.copilot/hindsight-copilot-cli/settings.json`. For personal overrides stable across updates, create `~/.arckhe-hindsight/copilot-cli.json`:
 
 ```json
 {
@@ -144,7 +144,7 @@ This creates banks like `copilot-cli::my-project` automatically, deriving the pr
 
 ## Troubleshooting
 
-**Memory not appearing**: enable debug mode (`"debug": true`) and check that `HINDSIGHT_API_URL` points to a reachable server. Logs go to `~/.hindsight/copilot-cli/state/*.log` when debug is on and stderr is redirected — otherwise check the hook's stderr directly via Copilot CLI's own debug output.
+**Memory not appearing**: enable debug mode (`"debug": true`) and check that `HINDSIGHT_API_URL` points to a reachable server. Logs go to `~/.arckhe-hindsight/copilot-cli/state/*.log` when debug is on and stderr is redirected — otherwise check the hook's stderr directly via Copilot CLI's own debug output.
 
 **Hooks not firing**: check that `~/.copilot/hooks/hindsight-copilot-cli.json` (or `.github/hooks/hindsight-copilot-cli.json` for repo scope) is valid JSON. Copilot CLI loads hook configuration when it starts, so restart the CLI after installing or updating hooks.
 

@@ -3,7 +3,7 @@ outputDir: ./
 inputSpec: ../../hindsight-docs/static/openapi.json
 packageName: hindsight
 gitUserId: vectorize-io
-gitRepoId: hindsight/hindsight-clients/go
+gitRepoId: arckhe-hindsight/hindsight-clients/go
 isGoSubmodule: true
 enumClassPrefix: true
 structPrefix: true

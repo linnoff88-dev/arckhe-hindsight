@@ -89,7 +89,7 @@ For **Hindsight Cloud**, pass an API key from your dashboard. The API URL defaul
 
 For a **self-hosted** server, point at your own base URL with `--api-url http://localhost:8888`. An open local server needs no token.
 
-Configuration resolves from flags, environment, or `~/.hindsight/zed.json` (written by `init`):
+Configuration resolves from flags, environment, or `~/.arckhe-hindsight/zed.json` (written by `init`):
 
 | Setting | Env var | Default |
 | --- | --- | --- |

@@ -26,7 +26,7 @@ If Windows is your daily driver, the gap has been real — WSL workarounds, Mac-
 
 This post is the Windows-specific companion to [Building a Hermes Coding Assistant That Remembers Your Codebase](/blog/2026/05/25/hermes-coding-assistant-codebase-memory). Same workflow, same compounding memory — different setup steps.
 
-On the Hindsight side, we've been verifying the Windows path for weeks: a [daily Windows smoke test](https://github.com/vectorize-io/hindsight/blob/main/.github/workflows/windows-smoke.yml) runs the full API + embedded Postgres + Python client stack on `windows-latest` every morning at 06:00 UTC. Now that Hermes is native too, the pair is ready out of the gate.
+On the Hindsight side, we've been verifying the Windows path for weeks: a [daily Windows smoke test](https://github.com/vectorize-io/arckhe-hindsight/blob/main/.github/workflows/windows-smoke.yml) runs the full API + embedded Postgres + Python client stack on `windows-latest` every morning at 06:00 UTC. Now that Hermes is native too, the pair is ready out of the gate.
 
 <!-- truncate -->
 
@@ -38,7 +38,7 @@ The full Hermes + Hindsight feature set, native:
 
 - **Three deployment modes** — pick Cloud, Local Embedded, or Local External in the setup wizard. No Docker, no WSL, no separate PostgreSQL install. Local Embedded ships with `pg0` (an embedded Postgres distribution); first boot unpacks the binaries and runs `initdb`, subsequent starts are fast.
 - **Auto-recall and auto-retain** — every coding session starts with relevant memories injected into Hermes's context, and every session retains what you discussed for the next one.
-- **Local-only option** — when you pick Local Embedded, your memory bank lives in `~/.hindsight/` on your machine. Nothing leaves the laptop unless you point it at Hindsight Cloud.
+- **Local-only option** — when you pick Local Embedded, your memory bank lives in `~/.arckhe-hindsight/` on your machine. Nothing leaves the laptop unless you point it at Hindsight Cloud.
 
 The only Windows-specific gotcha is character encoding (more on that below).
 
@@ -148,9 +148,9 @@ The Hindsight v0.5.5 release added [native Windows support for embedded mode](/b
 A few things to watch for, distilled from the Windows CI runs and user reports:
 
 - **UTF-8 encoding** — Hermes and Hindsight log status with checkmarks and box-drawing characters (✓, ─, │) that crash Windows's default `cp1252` codec. If you see a `UnicodeEncodeError` on first run, set `PYTHONUTF8=1` and `PYTHONIOENCODING=utf-8` in your PowerShell profile. The Hindsight Windows CI sets both on every run for the same reason.
-- **First-boot Postgres init time** (Local Embedded only) — 60–90 seconds on a cold Windows machine while `pg0` unpacks Postgres and runs `initdb`. Logs land at `~/.hindsight/profiles/<profile>.log`.
+- **First-boot Postgres init time** (Local Embedded only) — 60–90 seconds on a cold Windows machine while `pg0` unpacks Postgres and runs `initdb`. Logs land at `~/.arckhe-hindsight/profiles/<profile>.log`.
 - **Long file paths** — if your projects live deep in the tree, enable `LongPathsEnabled` in the registry. Hindsight itself stays under the 260-char limit, but some Python wheel installs don't.
-- **Antivirus on the daemon** — Windows Defender occasionally flags the embedded Postgres binary on first unpack. Add `~/.hindsight/` to the exclusion list if you hit slow startup or quarantine warnings.
+- **Antivirus on the daemon** — Windows Defender occasionally flags the embedded Postgres binary on first unpack. Add `~/.arckhe-hindsight/` to the exclusion list if you hit slow startup or quarantine warnings.
 
 ---
 

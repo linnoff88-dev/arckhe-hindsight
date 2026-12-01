@@ -50,7 +50,7 @@ Run 2: "Compare Rust with Go"
    docker run --rm -it --pull always -p 8888:8888 -p 9999:9999 \
      -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
      -e HINDSIGHT_API_LLM_MODEL=o3-mini \
-     -v $HOME/.hindsight-docker:/home/hindsight/.pg0 \
+     -v $HOME/.hindsight-docker:/home/arckhe-hindsight/.pg0 \
      ghcr.io/vectorize-io/hindsight:latest
    ```
 
@@ -68,7 +68,7 @@ Run 2: "Compare Rust with Go"
    ```
 
    > **Note:** `hindsight-crewai` is not on PyPI — it is installed directly from the
-   > [Hindsight repo](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/crewai) via git.
+   > [Hindsight repo](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/crewai) via git.
 
 ## Quick Start
 
@@ -179,7 +179,7 @@ storage = HindsightStorage(
 | `tags` | `None` | Tags applied when storing |
 | `verbose` | `False` | Enable logging |
 
-See the [hindsight-crewai documentation](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/crewai) for the full API reference.
+See the [hindsight-crewai documentation](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/crewai) for the full API reference.
 
 ## Common Issues
 
@@ -200,5 +200,5 @@ pip install -r requirements.txt
 
 **Built with:**
 - [CrewAI](https://crewai.com) - Multi-agent orchestration
-- [hindsight-crewai](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/crewai) - Hindsight storage backend for CrewAI
+- [hindsight-crewai](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/crewai) - Hindsight storage backend for CrewAI
 - [Hindsight](https://github.com/vectorize-io/hindsight) - Long-term memory for AI agents

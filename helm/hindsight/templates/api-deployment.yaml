@@ -103,7 +103,7 @@ spec:
         volumeMounts:
         {{- if .Values.api.persistence.modelCache.enabled }}
         - name: model-cache
-          mountPath: /home/hindsight/.cache
+          mountPath: /home/arckhe-hindsight/.cache
         {{- end }}
         {{- with .Values.api.extraVolumeMounts }}
         {{- toYaml . | nindent 8 }}

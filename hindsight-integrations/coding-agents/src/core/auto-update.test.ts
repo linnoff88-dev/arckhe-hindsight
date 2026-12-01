@@ -569,7 +569,7 @@ describe("selfUpdatable", () => {
       selfUpdatable(withOrigin("/home/u/proj/node_modules/@vectorize-io/hindsight-coding-agents"))
     ).toBe(false);
     expect(
-      selfUpdatable(withOrigin("/home/u/dev/hindsight/hindsight-integrations/coding-agents"))
+      selfUpdatable(withOrigin("/home/u/dev/arckhe-hindsight/hindsight-integrations/coding-agents"))
     ).toBe(false);
   });
 

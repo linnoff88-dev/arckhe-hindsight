@@ -39,7 +39,7 @@ services:
       HF_HUB_OFFLINE: "1"
       TRANSFORMERS_OFFLINE: "1"
     volumes:
-      - pg_data:/home/hindsight/.pg0
+      - pg_data:/home/arckhe-hindsight/.pg0
 
 volumes:
   pg_data:

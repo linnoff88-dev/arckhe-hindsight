@@ -11,12 +11,12 @@ half-finished changes, and ship fixes together.
 
 The best way to help is to tell us what's wrong or missing:
 
-- **Bugs**: [open a bug report](https://github.com/vectorize-io/hindsight/issues/new?template=bug_report.yml).
+- **Bugs**: [open a bug report](https://github.com/vectorize-io/arckhe-hindsight/issues/new?template=bug_report.yml).
   A clear way to reproduce it is the most useful thing you can give us. If you
   already know where the problem is in the code, say so in the issue.
 - **Features, new integrations, extensions and bank templates**:
-  [open a feature request](https://github.com/vectorize-io/hindsight/issues/new?template=feature_request.yml).
-- **Questions and ideas**: use [GitHub Discussions](https://github.com/vectorize-io/hindsight/discussions).
+  [open a feature request](https://github.com/vectorize-io/arckhe-hindsight/issues/new?template=feature_request.yml).
+- **Questions and ideas**: use [GitHub Discussions](https://github.com/vectorize-io/arckhe-hindsight/discussions).
 - **Security issues**: follow [SECURITY.md](./SECURITY.md). Don't open a public issue.
 
 The rest of this guide covers building and running Hindsight from source, which

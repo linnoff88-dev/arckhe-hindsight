@@ -71,7 +71,7 @@ In Hermes Desktop, this lives in **Settings → Memory & Context**, and it is sc
 
 ![Hermes Desktop Memory & Context settings, scoped per agent, with Hindsight as the memory provider and a per-bot Bank ID](/img/blog/hermes-bot-mode-memory-settings.png)
 
-Prefer the terminal? The same settings live at `~/.hermes/hindsight/config.json` (the `bank_id` field, default `hermes`, or set `HINDSIGHT_BANK_ID`). Either way, auto-recall runs on a `pre_llm_call` hook and auto-retain on `post_llm_call`, and the provider recalls fresh memory per message even in gateway mode, so a bot stays coherent across platforms and across turns.
+Prefer the terminal? The same settings live at `~/.hermes/arckhe-hindsight/config.json` (the `bank_id` field, default `hermes`, or set `HINDSIGHT_BANK_ID`). Either way, auto-recall runs on a `pre_llm_call` hook and auto-retain on `post_llm_call`, and the provider recalls fresh memory per message even in gateway mode, so a bot stays coherent across platforms and across turns.
 
 Memory can live in [Hindsight Cloud](https://ui.hindsight.vectorize.io) or a server you run. Because both Hermes and Hindsight are MIT licensed and Hindsight self-hosts in one Docker command, a whole roster of bots with persistent memory can run entirely on your own hardware.
 

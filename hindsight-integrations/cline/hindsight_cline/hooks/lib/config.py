@@ -143,7 +143,7 @@ def load_config() -> HindsightClineConfig:
     Loading order (later entries win):
       1. Built-in defaults (the dataclass defaults)
       2. Plugin settings.json (found via find_settings_path)
-      3. User config (~/.hindsight/cline.json) — stable across updates
+      3. User config (~/.arckhe-hindsight/cline.json) — stable across updates
       4. Environment variable overrides
     """
     config = HindsightClineConfig()

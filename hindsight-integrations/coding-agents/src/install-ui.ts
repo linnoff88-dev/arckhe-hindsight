@@ -310,7 +310,7 @@ export function createInstallerUi(o: InstallerUiOptions): InstallerUi {
         const secs = ((now() - startedAt) / 1000).toFixed(1);
         const agents = `${groups} agent${groups === 1 ? "" : "s"}`;
         if (o.command === "install") {
-          const settings = o.configPath ? tidy(o.configPath) : "~/.hindsight/coding-agent.json";
+          const settings = o.configPath ? tidy(o.configPath) : "~/.arckhe-hindsight/coding-agent.json";
           write(`${dim("└")}  ${green("✓")} Installed ${agents} in ${secs}s`);
           write(`   ${dim(`Start a session — settings live in ${settings}.`)}`);
         } else {

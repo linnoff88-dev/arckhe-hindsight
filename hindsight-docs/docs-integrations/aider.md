@@ -36,4 +36,4 @@ hindsight-aider src/app.py            # any aider args
 
 Use a [Hindsight Cloud](https://hindsight.vectorize.io) key, or a self-hosted server with `HINDSIGHT_API_URL=http://localhost:8888`. The bank defaults to the git repo name, so a project's memory is shared with the other Hindsight editor integrations on the same repo.
 
-See the [package README](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/aider) for full configuration options.
+See the [package README](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/aider) for full configuration options.

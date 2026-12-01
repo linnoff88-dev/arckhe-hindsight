@@ -92,7 +92,7 @@ pip install hindsight-cursor-cli
 hindsight-cursor-cli install --api-url https://api.hindsight.vectorize.io --api-token YOUR_KEY
 ```
 
-The installer copies the hook scripts to `~/.cursor/hooks/cursor-cli/`, writes `~/.cursor/hooks.json` (merged with any existing entries) with absolute paths to the scripts, and seeds `~/.hindsight/cursor-cli.json` for personal overrides. Restart Cursor CLI to load the hooks.
+The installer copies the hook scripts to `~/.cursor/hooks/cursor-cli/`, writes `~/.cursor/hooks.json` (merged with any existing entries) with absolute paths to the scripts, and seeds `~/.arckhe-hindsight/cursor-cli.json` for personal overrides. Restart Cursor CLI to load the hooks.
 
 Cursor CLI v0.45+ is required for hooks support. The hook scripts use Python 3 stdlib only, with no `pip install` required at runtime.
 
@@ -101,7 +101,7 @@ Cursor CLI v0.45+ is required for hooks support. The hook scripts use Python 3 s
 Both integrations write to a `bankId`. By default the editor uses `cursor` and the CLI uses `cursor-cli`. Point them at the same bank and they share memory:
 
 ```json
-// ~/.hindsight/cursor.json AND ~/.hindsight/cursor-cli.json
+// ~/.arckhe-hindsight/cursor.json AND ~/.arckhe-hindsight/cursor-cli.json
 {
   "hindsightApiUrl": "https://api.hindsight.vectorize.io",
   "hindsightApiToken": "hsk_your_key",
@@ -169,7 +169,7 @@ The fast path for both:
    ```
 5. Restart Cursor (fully quit and reopen the editor; restart the CLI session). The agent has memory from the next prompt onward.
 
-If you want both surfaces to share a bank, set the same `bankId` in `~/.hindsight/cursor.json` and `~/.hindsight/cursor-cli.json`.
+If you want both surfaces to share a bank, set the same `bankId` in `~/.arckhe-hindsight/cursor.json` and `~/.arckhe-hindsight/cursor-cli.json`.
 
 ## Recap
 
@@ -188,6 +188,6 @@ If you want both surfaces to share a bank, set the same `bankId` in `~/.hindsigh
 - **Editor integration docs:** [Cursor + Hindsight](/sdks/integrations/cursor)
 - **CLI integration docs:** [Cursor CLI + Hindsight](/sdks/integrations/cursor-cli)
 - **Sources:**
-  [`hindsight-integrations/cursor`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cursor),
-  [`hindsight-integrations/cursor-cli`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cursor-cli)
+  [`hindsight-integrations/cursor`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cursor),
+  [`hindsight-integrations/cursor-cli`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cursor-cli)
 - **Hindsight API reference:** [API quickstart](/developer/api/quickstart)

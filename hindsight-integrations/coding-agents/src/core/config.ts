@@ -1,5 +1,5 @@
 /**
- * ONE config file: ~/.hindsight/coding-agent.json.
+ * ONE config file: ~/.arckhe-hindsight/coding-agent.json.
  *
  * Layering, later wins per field:
  *   1. built-in defaults
@@ -35,7 +35,7 @@ import {
   type RetainExtractionMode,
 } from "./missions";
 
-/** Default config-file path: ~/.hindsight/coding-agent.json */
+/** Default config-file path: ~/.arckhe-hindsight/coding-agent.json */
 export // HINDSIGHT_CONFIG joins the two env exceptions (diag/log files): it points at THE config file,
 // for containers and test harnesses where $HOME isn't the right anchor. Still one file.
 const CONFIG_PATH =
@@ -213,7 +213,7 @@ export interface RawConfig {
    *  HINDSIGHT_LOG_LEVEL overrides for ad-hoc debugging. */
   logLevel?: "debug" | "info" | "warn" | "error";
   /** Keep the installed runtime current by itself (default true). Once a day a session start asks
-   *  npm for the published version and, when it is newer, re-stages ~/.hindsight/coding-agents in
+   *  npm for the published version and, when it is newer, re-stages ~/.arckhe-hindsight/coding-agents in
    *  the background — the copy every wired agent's hooks already point at. It rewires no host
    *  config, so a release that adds a NEW hook entry point still needs a manual `install`.
    *  Set false to pin the installed version (air-gapped machines, or a deliberate downgrade);
@@ -727,7 +727,7 @@ function mergeRaw(a: RawConfig, b: RawConfig): RawConfig {
 export interface LoadOptions {
   /** Which harness is asking ("opencode", "claude-code", ...) — applies its `harnesses.<name>` overrides. */
   harness?: string;
-  /** Explicit global-config path (default ~/.hindsight/coding-agent.json). */
+  /** Explicit global-config path (default ~/.arckhe-hindsight/coding-agent.json). */
   path?: string;
 }
 

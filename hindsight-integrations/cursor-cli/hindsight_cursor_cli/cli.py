@@ -34,7 +34,7 @@ def _add_install_parser(subparsers: argparse._SubParsersAction) -> None:
         "--api-url",
         default=os.environ.get("HINDSIGHT_API_URL"),
         help=(
-            "Hindsight API base URL written to ~/.hindsight/cursor-cli.json. "
+            "Hindsight API base URL written to ~/.arckhe-hindsight/cursor-cli.json. "
             f"For Hindsight Cloud use {DEFAULT_API_URL}. "
             "Omit to connect to a local hindsight-embed daemon."
         ),

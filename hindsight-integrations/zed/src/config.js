@@ -1,7 +1,7 @@
 /**
  * Configuration for the Hindsight Zed integration.
  *
- * Settings layer (later wins): built-in defaults -> ~/.hindsight/zed.json ->
+ * Settings layer (later wins): built-in defaults -> ~/.arckhe-hindsight/zed.json ->
  * environment variables. Resolved into a plain config object.
  *
  * The integration is configuration-only: it wires Zed's MCP `context_servers` to

@@ -1,6 +1,6 @@
 """Configuration for the Hindsight Aider wrapper.
 
-Settings layer (later wins): built-in defaults -> ``~/.hindsight/aider.json`` ->
+Settings layer (later wins): built-in defaults -> ``~/.arckhe-hindsight/aider.json`` ->
 environment variables. Resolved into a typed :class:`AiderConfig`.
 
 ``hindsight-aider`` wraps the ``aider`` CLI: it recalls relevant project memory

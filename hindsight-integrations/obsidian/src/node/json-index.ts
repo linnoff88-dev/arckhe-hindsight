@@ -87,7 +87,7 @@ export function identityFingerprint(identity: IndexIdentity): string {
 
 /**
  * Default out-of-vault index location, target-scoped so a different bank/API/
- * vault lands in its own file: `~/.hindsight/obsidian/<vault>-<bank>-<fp>.json`.
+ * vault lands in its own file: `~/.arckhe-hindsight/obsidian/<vault>-<bank>-<fp>.json`.
  */
 export function defaultIndexPath(identity: IndexIdentity): string {
   const name = `${sanitize(identity.vaultName)}-${sanitize(identity.bankId)}-${identityFingerprint(identity)}`;

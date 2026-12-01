@@ -42,9 +42,9 @@ hindsight-zcode install
 
 The installer:
 
-1. Copies the hook scripts to `~/.zcode/hooks/hindsight/`
+1. Copies the hook scripts to `~/.zcode/hooks/arckhe-hindsight/`
 2. Merges Hindsight's hooks into `~/.zcode/cli/config.json` under `hooks.events` (preserving any existing keys and foreign hooks), sets `hooks.enabled` to `true`, and uses absolute paths to the scripts
-3. Seeds `~/.hindsight/zcode.json` if it doesn't exist (drop your `hindsightApiToken` here later)
+3. Seeds `~/.arckhe-hindsight/zcode.json` if it doesn't exist (drop your `hindsightApiToken` here later)
 
 Restart ZCode to load the hooks. If memories are not recalled or retained, check that
 `~/.zcode/cli/config.json` has `"hooks": {"enabled": true, ...}` with the Hindsight entries and that `python3` is on `$PATH` from your shell.
@@ -55,11 +55,11 @@ Restart ZCode to load the hooks. If memories are not recalled or retained, check
 hindsight-zcode uninstall
 ```
 
-This removes the hook scripts and strips Hindsight's entries from `~/.zcode/cli/config.json`. Any other keys and foreign hooks in that file, and your personal config at `~/.hindsight/zcode.json`, are preserved.
+This removes the hook scripts and strips Hindsight's entries from `~/.zcode/cli/config.json`. Any other keys and foreign hooks in that file, and your personal config at `~/.arckhe-hindsight/zcode.json`, are preserved.
 
 ## Configuration
 
-Default config lives in `~/.zcode/hooks/hindsight/settings.json`. For personal overrides stable across updates, create `~/.hindsight/zcode.json`:
+Default config lives in `~/.zcode/hooks/arckhe-hindsight/settings.json`. For personal overrides stable across updates, create `~/.arckhe-hindsight/zcode.json`:
 
 ```json
 {

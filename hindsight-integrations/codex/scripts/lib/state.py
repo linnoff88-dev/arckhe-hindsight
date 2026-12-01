@@ -1,7 +1,7 @@
 """File-based state persistence.
 
 Codex hooks are ephemeral processes — state must be persisted to files.
-Uses ~/.hindsight/codex/state/ as the storage directory.
+Uses ~/.arckhe-hindsight/codex/state/ as the storage directory.
 """
 
 import json

@@ -6,13 +6,13 @@ Claude Code config at ``~/.claude/settings.json``.
 
 Reproduces the installed layout the hook scripts expect at runtime:
 
-    ~/.zcode/hooks/hindsight/
+    ~/.zcode/hooks/arckhe-hindsight/
         scripts/               — the hook scripts + their ``lib/`` package
         settings.json          — default config (version stamped at install time)
         hooks.json             — rendered with absolute script paths (reference copy)
     ~/.zcode/cli/config.json   — ZCode CLI config; Hindsight's "hooks" block merged
                                  in, preserving any other keys/hooks already present
-    ~/.hindsight/zcode.json    — user config (seeded empty, never overwritten)
+    ~/.arckhe-hindsight/zcode.json    — user config (seeded empty, never overwritten)
 
 ZCode's native hook schema lives under the top-level ``"hooks"`` key:
 
@@ -162,7 +162,7 @@ def merge_hooks(config_path: Path, events: dict) -> Path:
 
 
 def seed_user_config(api_url: str | None, api_token: str | None) -> Path:
-    """Seed ``~/.hindsight/zcode.json`` if absent. Never overwrites."""
+    """Seed ``~/.arckhe-hindsight/zcode.json`` if absent. Never overwrites."""
     user_config = Path.home() / ".hindsight" / "zcode.json"
     if user_config.exists():
         print(f"User config already exists at {user_config} — leaving it alone")
@@ -203,7 +203,7 @@ def run_install(api_url: str | None = None, api_token: str | None = None) -> Non
 
     print()
     print("Done. Restart ZCode to load the new hooks.")
-    print("Logs (with debug=true): tail -F ~/.hindsight/zcode/state/*.log")
+    print("Logs (with debug=true): tail -F ~/.arckhe-hindsight/zcode/state/*.log")
 
 
 def run_uninstall() -> None:
@@ -240,7 +240,7 @@ def run_uninstall() -> None:
 
     print()
     print("Done. Restart ZCode to unload the hooks.")
-    print("User config at ~/.hindsight/zcode.json was preserved.")
+    print("User config at ~/.arckhe-hindsight/zcode.json was preserved.")
 
 
 if __name__ == "__main__":

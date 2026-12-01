@@ -20,7 +20,7 @@ Hindsight that copies the extension in — see [Packaging](#packaging-an-extensi
 | [`static-keys-tenant`](./static-keys-tenant) | `TENANT` | Authenticates static API keys from env vars and gives each user their own Postgres schema |
 
 Extensions maintained outside this repository can be listed here too —
-[open a feature request](https://github.com/vectorize-io/hindsight/issues/new?template=feature_request.yml)
+[open a feature request](https://github.com/vectorize-io/arckhe-hindsight/issues/new?template=feature_request.yml)
 with a link to yours.
 
 ### What stays in the server
@@ -274,7 +274,7 @@ schemas and background consolidation stops for every tenant.
 
 Hindsight does not accept pull requests from outside the team (see
 [CONTRIBUTING.md](../CONTRIBUTING.md)). To propose a new extension,
-[open a feature request](https://github.com/vectorize-io/hindsight/issues/new?template=feature_request.yml).
+[open a feature request](https://github.com/vectorize-io/arckhe-hindsight/issues/new?template=feature_request.yml).
 An extension added to this tree has the layout above:
 
 - a `README.md` documenting every environment variable it reads,

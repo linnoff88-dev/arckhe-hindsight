@@ -105,7 +105,7 @@ services:
       HINDSIGHT_API_RERANKER_PROVIDER: tei
       HINDSIGHT_API_RERANKER_TEI_URL: http://tei-reranker:80
     volumes:
-      - pg_data:/home/hindsight/.pg0
+      - pg_data:/home/arckhe-hindsight/.pg0
 
 volumes:
   pg_data:

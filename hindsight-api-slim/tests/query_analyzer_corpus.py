@@ -54,7 +54,7 @@ NON_TEMPORAL_EN = [
     "def analyze(self, query: str) -> QueryAnalysis:",
     "https://example.com/docs/page?id=42",
     "user@example.com",
-    "/Users/nico/dev/hindsight/api",
+    "/Users/nico/dev/arckhe-hindsight/api",
     "🧠 memory system",
     "the quick brown fox jumps over the lazy dog",
 ]

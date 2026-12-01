@@ -1024,7 +1024,7 @@ hide_table_of_contents: true
 
 This changelog highlights user-facing changes only. Internal maintenance, CI/CD, and infrastructure updates are omitted.
 
-For full release details, see [GitHub Releases](https://github.com/vectorize-io/hindsight/releases).
+For full release details, see [GitHub Releases](https://github.com/vectorize-io/arckhe-hindsight/releases).
 
 """
     header, existing_releases = read_existing_changelog(CHANGELOG_PATH, default_header)
@@ -1144,7 +1144,7 @@ def _package_url(integration: str, package_name: str) -> str:
     # Git-distributed plugin bundles have no npm/pypi package — link to the
     # source tree instead of a registry page.
     if integration in ("claude-code", "agent-plugin", "hermes", "grok-bot"):
-        return f"https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/{integration}"
+        return f"https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/{integration}"
     if package_name.startswith("@"):
         return f"https://www.npmjs.com/package/{package_name}"
     return f"https://pypi.org/project/{package_name}/"

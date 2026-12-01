@@ -66,7 +66,7 @@ Confirm memory is active:
 hermes memory status
 ```
 
-Config lives at `$HERMES_HOME/hindsight/config.json`. The defaults work for most workflows:
+Config lives at `$HERMES_HOME/arckhe-hindsight/config.json`. The defaults work for most workflows:
 
 | Key | Default | Description |
 |-----|---------|-------------|

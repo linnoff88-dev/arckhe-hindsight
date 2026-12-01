@@ -42,7 +42,7 @@ Codex CLI exposes exactly the lifecycle points a memory system needs. `SessionSt
 curl -fsSL https://hindsight.vectorize.io/get-codex | bash
 ```
 
-The installer places the hook scripts under `~/.hindsight/codex/scripts/`, writes `~/.codex/hooks.json`, and enables hook support in `~/.codex/config.toml`.
+The installer places the hook scripts under `~/.arckhe-hindsight/codex/scripts/`, writes `~/.codex/hooks.json`, and enables hook support in `~/.codex/config.toml`.
 
 ## Step 2: Connect Codex CLI to Hindsight
 
@@ -56,7 +56,7 @@ The installer places the hook scripts under `~/.hindsight/codex/scripts/`, write
 }
 ```
 
-Save that as `~/.hindsight/codex.json`. If you'd rather self-host with the local daemon (`hindsight-embed`), leave `hindsightApiUrl` empty and export a provider key before starting Codex:
+Save that as `~/.arckhe-hindsight/codex.json`. If you'd rather self-host with the local daemon (`hindsight-embed`), leave `hindsightApiUrl` empty and export a provider key before starting Codex:
 
 ```bash
 export OPENAI_API_KEY=sk-your-key
@@ -101,7 +101,7 @@ If the second run can answer with details from the first run, your setup is work
 
 ### Does this work with Hindsight Cloud?
 
-Yes. Set `hindsightApiUrl` to `https://api.hindsight.vectorize.io` and provide your token in `~/.hindsight/codex.json`.
+Yes. Set `hindsightApiUrl` to `https://api.hindsight.vectorize.io` and provide your token in `~/.arckhe-hindsight/codex.json`.
 
 ### Can I use a local server instead?
 

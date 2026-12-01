@@ -60,7 +60,7 @@ pg0 is a single binary containing:
 When no `HINDSIGHT_API_DATABASE_URL` is configured, Hindsight:
 1. Starts an embedded PostgreSQL instance on port 5555
 2. Initializes the schema
-3. Stores data in `~/.hindsight/pg0/`
+3. Stores data in `~/.arckhe-hindsight/pg0/`
 
 ### Environments
 
@@ -74,7 +74,7 @@ When no `HINDSIGHT_API_DATABASE_URL` is configured, Hindsight:
 - PostgreSQL 15 or later
 - pgvector 0.5.0 or later
 
-Any PostgreSQL instance that satisfies these requirements should work. If you encounter issues with a specific setup, [open a GitHub issue](https://github.com/hindsight-ai/hindsight/issues).
+Any PostgreSQL instance that satisfies these requirements should work. If you encounter issues with a specific setup, [open a GitHub issue](https://github.com/hindsight-ai/arckhe-hindsight/issues).
 
 ### Tested Managed Services
 

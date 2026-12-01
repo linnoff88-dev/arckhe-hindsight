@@ -5,8 +5,8 @@ Persistent long-term memory for [Dify](https://dify.ai) workflows via [Hindsight
 Three tools — **Retain**, **Recall**, **Reflect** — drop into any Dify workflow alongside your other nodes.
 
 - **Author**: Vectorize, Inc.
-- **Repository**: <https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/dify>
-- **Contact**: support@vectorize.io · [GitHub Issues](https://github.com/vectorize-io/hindsight/issues)
+- **Repository**: <https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/dify>
+- **Contact**: support@vectorize.io · [GitHub Issues](https://github.com/vectorize-io/arckhe-hindsight/issues)
 
 ## Setup
 
@@ -58,5 +58,5 @@ Get an LLM-synthesized answer over the bank. Returns a `text` field.
 
 ## Source
 
-- GitHub: [`vectorize-io/hindsight`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/dify)
+- GitHub: [`vectorize-io/hindsight`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/dify)
 - Docs: [hindsight.vectorize.io/sdks/integrations/dify](https://hindsight.vectorize.io/sdks/integrations/dify)

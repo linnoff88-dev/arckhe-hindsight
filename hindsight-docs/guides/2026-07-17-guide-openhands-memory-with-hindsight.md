@@ -83,7 +83,7 @@ The MCP server is wired to a bank id — the `--bank-id` you pass to `init` (def
 
 That means if you also use Hindsight with another editor or coding agent against the same bank, they draw from the same project memory. A convention learned in one tool is available in the others.
 
-The bank can also come from the `HINDSIGHT_OPENHANDS_BANK_ID` environment variable. For the full set of configuration options, see the [package README](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/openhands).
+The bank can also come from the `HINDSIGHT_OPENHANDS_BANK_ID` environment variable. For the full set of configuration options, see the [package README](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/openhands).
 
 ## Verify that memory is working
 

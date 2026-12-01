@@ -68,4 +68,4 @@ Superagent's hosted endpoints for its guard models are currently unreliable. The
 
 ## Learn More
 
-- [Source on GitHub](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/superagent)
+- [Source on GitHub](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/superagent)

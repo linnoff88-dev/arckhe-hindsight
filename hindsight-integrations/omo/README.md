@@ -18,9 +18,9 @@ mkdir -p ~/.omo/hooks
 cp hooks/hooks.json ~/.omo/hooks/hindsight-hooks.json
 
 # Scripts + settings (global)
-mkdir -p ~/.omo/plugins/hindsight/scripts
-cp -r scripts/ ~/.omo/plugins/hindsight/scripts/
-cp settings.json ~/.omo/plugins/hindsight/settings.json
+mkdir -p ~/.omo/plugins/arckhe-hindsight/scripts
+cp -r scripts/ ~/.omo/plugins/arckhe-hindsight/scripts/
+cp settings.json ~/.omo/plugins/arckhe-hindsight/settings.json
 
 # Rules (per-project — run from your project root)
 mkdir -p /path/to/your/project/.omo/rules
@@ -33,7 +33,7 @@ cp rules/hindsight-memory.md /path/to/your/project/.omo/rules/hindsight-memory.m
 export HINDSIGHT_API_TOKEN=hsk_your_key_here
 ```
 
-Or persistently in `~/.hindsight/omo.json`:
+Or persistently in `~/.arckhe-hindsight/omo.json`:
 
 ```json
 {
@@ -65,7 +65,7 @@ To use a self-hosted Hindsight instance instead of cloud, override the API URL:
 export HINDSIGHT_API_URL=http://localhost:8888
 ```
 
-Or in `~/.hindsight/omo.json`:
+Or in `~/.arckhe-hindsight/omo.json`:
 
 ```json
 {
@@ -93,7 +93,7 @@ All hooks degrade gracefully: if Hindsight is unreachable, OMO continues working
 Settings are loaded in order (later wins):
 
 1. `settings.json` (plugin defaults — cloud URL pre-set)
-2. `~/.hindsight/omo.json` (user overrides)
+2. `~/.arckhe-hindsight/omo.json` (user overrides)
 3. `HINDSIGHT_*` environment variables
 
 ### Key Settings

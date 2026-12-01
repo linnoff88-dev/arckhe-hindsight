@@ -1,7 +1,7 @@
 """
 Regression test for the JinaMLXCrossEncoder import-error handling.
 
-See: https://github.com/vectorize-io/hindsight/issues/994
+See: https://github.com/vectorize-io/arckhe-hindsight/issues/994
 
 Before the fix, the bare `except ImportError` around `import mlx_lm` masked
 *any* ImportError raised transitively during mlx_lm's own initialization

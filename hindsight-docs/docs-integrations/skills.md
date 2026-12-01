@@ -153,7 +153,7 @@ Data is stored in Hindsight Cloud and shared across your team. All team members 
 
 ## Local Mode Setup
 
-The skill uses configuration stored in `~/.hindsight/config.env`. Reconfigure anytime:
+The skill uses configuration stored in `~/.arckhe-hindsight/config.env`. Reconfigure anytime:
 
 ```bash
 uvx hindsight-embed configure
@@ -191,13 +191,13 @@ You'll be prompted for:
 
 Cloud mode creates two files:
 
-**`~/.hindsight/config`** — API connection settings (TOML format):
+**`~/.arckhe-hindsight/config`** — API connection settings (TOML format):
 ```toml
 api_url = "https://api.hindsight.vectorize.io"
 api_key = "hs_xxx..."
 ```
 
-**`~/.claude/skills/hindsight/SKILL.md`** — Skill definition with your bank ID baked in.
+**`~/.claude/skills/arckhe-hindsight/SKILL.md`** — Skill definition with your bank ID baked in.
 
 ### Team Setup
 
@@ -289,7 +289,7 @@ uvx hindsight-embed configure
 **Authentication errors:**
 ```bash
 # Verify your config
-cat ~/.hindsight/config
+cat ~/.arckhe-hindsight/config
 
 # Test connection manually
 hindsight bank list
@@ -299,7 +299,7 @@ hindsight bank list
 
 Check your SKILL.md file to see which bank ID is configured:
 ```bash
-cat ~/.claude/skills/hindsight/SKILL.md | grep "memory retain"
+cat ~/.claude/skills/arckhe-hindsight/SKILL.md | grep "memory retain"
 ```
 
 To change the bank ID, reinstall the skill:

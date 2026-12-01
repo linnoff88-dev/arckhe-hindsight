@@ -95,7 +95,7 @@ For lower-level behavior, read [Hindsight's recall API](https://hindsight.vector
 
 ## Automatic recall in agent mode
 
-The `@hindsight` provider is precise, on-demand recall. For hands-off recall and retain, wire the Hindsight MCP server into Continue's agent mode and add a "recall first" rule. Example assets are in the [`examples/.continue/`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/continue/examples/.continue) directory:
+The `@hindsight` provider is precise, on-demand recall. For hands-off recall and retain, wire the Hindsight MCP server into Continue's agent mode and add a "recall first" rule. Example assets are in the [`examples/.continue/`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/continue/examples/.continue) directory:
 
 - an MCP server block that registers the Hindsight tools
 - a rules file that tells the agent to recall automatically

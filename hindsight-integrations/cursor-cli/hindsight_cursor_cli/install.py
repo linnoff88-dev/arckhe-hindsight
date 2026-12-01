@@ -7,7 +7,7 @@ Reproduces the installed layout the hook scripts expect at runtime:
         settings.json       — default config (version stamped at install time)
         hooks.json          — rendered with absolute script paths
     ~/.cursor/hooks.json    — Cursor's hook registry (Hindsight block merged in)
-    ~/.hindsight/cursor-cli.json — user config (seeded empty, never overwritten)
+    ~/.arckhe-hindsight/cursor-cli.json — user config (seeded empty, never overwritten)
 
 The hook payload (``scripts/``, ``settings.json``, ``hooks.json``) ships as
 package data under ``hindsight_cursor_cli/hooks`` and is read via
@@ -116,7 +116,7 @@ def merge_hooks(cursor_dir: Path, hooks_block: dict) -> Path:
 
 
 def seed_user_config(api_url: str | None, api_token: str | None) -> Path:
-    """Seed ``~/.hindsight/cursor-cli.json`` if absent. Never overwrites."""
+    """Seed ``~/.arckhe-hindsight/cursor-cli.json`` if absent. Never overwrites."""
     user_config = Path.home() / ".hindsight" / "cursor-cli.json"
     if user_config.exists():
         print(f"User config already exists at {user_config} — leaving it alone")
@@ -158,7 +158,7 @@ def run_install(api_url: str | None = None, api_token: str | None = None) -> Non
 
     print()
     print("Done. Restart Cursor CLI to load the new hooks.")
-    print("Logs (with debug=true): tail -F ~/.hindsight/cursor-cli/state/*.log")
+    print("Logs (with debug=true): tail -F ~/.arckhe-hindsight/cursor-cli/state/*.log")
 
 
 def run_uninstall() -> None:
@@ -193,7 +193,7 @@ def run_uninstall() -> None:
 
     print()
     print("Done. Restart Cursor CLI to unload the hooks.")
-    print("User config at ~/.hindsight/cursor-cli.json was preserved.")
+    print("User config at ~/.arckhe-hindsight/cursor-cli.json was preserved.")
 
 
 if __name__ == "__main__":

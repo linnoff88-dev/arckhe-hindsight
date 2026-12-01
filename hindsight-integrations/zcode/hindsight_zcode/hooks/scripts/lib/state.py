@@ -1,7 +1,7 @@
 """File-based state persistence.
 
 ZCode hooks are ephemeral processes — state must be persisted to files.
-Uses ~/.hindsight/zcode/state/ as the storage directory.
+Uses ~/.arckhe-hindsight/zcode/state/ as the storage directory.
 """
 
 import json

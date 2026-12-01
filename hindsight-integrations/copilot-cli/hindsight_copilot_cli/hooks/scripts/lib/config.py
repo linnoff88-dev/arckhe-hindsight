@@ -3,10 +3,10 @@
 Loading order (later entries win):
   1. Built-in defaults
   2. Plugin install settings.json  (~/.copilot/hooks/hindsight-copilot-cli/settings.json)
-  3. User config                   (~/.hindsight/copilot-cli.json)
+  3. User config                   (~/.arckhe-hindsight/copilot-cli.json)
   4. Environment variable overrides
 
-``~/.hindsight/copilot-cli.json`` is the recommended place to configure the
+``~/.arckhe-hindsight/copilot-cli.json`` is the recommended place to configure the
 integration — stable across updates.
 """
 

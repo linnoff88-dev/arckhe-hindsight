@@ -180,7 +180,7 @@ export HINDSIGHT_LLM_PROVIDER=claude-code
 
 # Option D: Connect to an external Hindsight server instead of running locally
 mkdir -p ~/.hindsight
-echo '{"hindsightApiUrl": "https://your-hindsight-server.com"}' > ~/.hindsight/claude-code.json
+echo '{"hindsightApiUrl": "https://your-hindsight-server.com"}' > ~/.arckhe-hindsight/claude-code.json
 ```
 
 Options A, B, and C all run a local Hindsight daemon automatically on first use — no separate setup required. Option D skips the local daemon entirely and points the plugin at an existing server.
@@ -217,7 +217,7 @@ Restart Claude Code with both plugins:
 claude --channels plugin:telegram@claude-plugins-official
 ```
 
-Send your bot a few messages. Then check the logs — with `"debug": true` in `~/.hindsight/claude-code.json`, you'll see:
+Send your bot a few messages. Then check the logs — with `"debug": true` in `~/.arckhe-hindsight/claude-code.json`, you'll see:
 
 ```
 [Hindsight] Recalling from bank 'my-telegram-agent', query length: 142
@@ -227,7 +227,7 @@ Send your bot a few messages. Then check the logs — with `"debug": true` in `~
 
 Memory is flowing. Every prompt gets relevant context injected. Every conversation gets retained.
 
-Turn off debug mode once you've verified by removing or setting `"debug": false` in `~/.hindsight/claude-code.json`.
+Turn off debug mode once you've verified by removing or setting `"debug": false` in `~/.arckhe-hindsight/claude-code.json`.
 
 
 ## What This Looks Like in Practice
@@ -303,7 +303,7 @@ With this configuration, each project directory gets its own memory bank. Your f
 
 **No memories being recalled**: Memories need at least one retain cycle before they're available. Send a few messages, wait for the async retain to process, then check on the next prompt. Enable `"debug": true` to see the recall/retain flow.
 
-**Hindsight daemon not starting**: Check that an LLM API key (or `HINDSIGHT_LLM_PROVIDER=claude-code`) is set. Review logs at `~/.hindsight/profiles/claude-code.log`.
+**Hindsight daemon not starting**: Check that an LLM API key (or `HINDSIGHT_LLM_PROVIDER=claude-code`) is set. Review logs at `~/.arckhe-hindsight/profiles/claude-code.log`.
 
 **High latency on recall**: The recall hook has a 12-second timeout (the API call itself times out at 10s, with margin for processing). Try `"recallBudget": "low"` for faster responses, or reduce `"recallMaxTokens"`.
 
@@ -321,9 +321,9 @@ Set it up, use it for a week, and see the difference.
 [3]:	https://t.me/botfather
 [4]:	https://t.me/userinfobot
 [5]:	https://vectorize.io/hindsight
-[6]:	https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/openclaw
-[7]:	https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/claude-code
-[9]:	https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/claude-code
+[6]:	https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/openclaw
+[7]:	https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/claude-code
+[9]:	https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/claude-code
 [10]:	https://openclaw.ai
-[11]:	https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/claude-code
-[12]:	https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/claude-code
+[11]:	https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/claude-code
+[12]:	https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/claude-code

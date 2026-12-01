@@ -138,10 +138,10 @@ def load_config() -> dict:
     Loading order (later entries win):
       1. Built-in defaults
       2. Plugin default settings.json  (CLAUDE_PLUGIN_ROOT/settings.json)
-      3. User config                   (~/.hindsight/claude-code.json)
+      3. User config                   (~/.arckhe-hindsight/claude-code.json)
       4. Environment variable overrides
 
-    ~/.hindsight/claude-code.json is the recommended place to configure the
+    ~/.arckhe-hindsight/claude-code.json is the recommended place to configure the
     plugin — same convention as ~/.openclaw/openclaw.json. It is stable across
     plugin updates and marketplace changes.
     """

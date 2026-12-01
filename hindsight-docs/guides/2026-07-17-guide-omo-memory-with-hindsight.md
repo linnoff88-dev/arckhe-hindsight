@@ -44,9 +44,9 @@ mkdir -p ~/.omo/hooks
 cp hooks/hooks.json ~/.omo/hooks/hindsight-hooks.json
 
 # Scripts + settings (global)
-mkdir -p ~/.omo/plugins/hindsight/scripts
-cp -r scripts/ ~/.omo/plugins/hindsight/scripts/
-cp settings.json ~/.omo/plugins/hindsight/settings.json
+mkdir -p ~/.omo/plugins/arckhe-hindsight/scripts
+cp -r scripts/ ~/.omo/plugins/arckhe-hindsight/scripts/
+cp settings.json ~/.omo/plugins/arckhe-hindsight/settings.json
 ```
 
 Then install the memory rules per project, from your project root:
@@ -73,7 +73,7 @@ For a self-hosted Hindsight server, override the API URL:
 export HINDSIGHT_API_URL=http://localhost:8888
 ```
 
-No API token is required for local instances. You can also set these persistently in `~/.hindsight/omo.json`:
+No API token is required for local instances. You can also set these persistently in `~/.arckhe-hindsight/omo.json`:
 
 ```json
 {
@@ -120,7 +120,7 @@ For lower-level behavior, read [Hindsight's recall API](https://hindsight.vector
 
 ## Per-project memory banks
 
-By default all sessions share the `omo` bank. To give each project its own isolated memory, enable dynamic bank IDs in `~/.hindsight/omo.json`:
+By default all sessions share the `omo` bank. To give each project its own isolated memory, enable dynamic bank IDs in `~/.arckhe-hindsight/omo.json`:
 
 ```json
 {
@@ -145,7 +145,7 @@ A good test sequence is:
 
 If the recalled context surfaces the earlier decision, the setup is working.
 
-Because `retainEveryNTurns` defaults to `10`, retain only fires every 10 turns. While testing, add `"retainEveryNTurns": 1` to `~/.hindsight/omo.json` so retain fires every turn. Add `"debug": true` to see what Hindsight is doing on each turn — all log lines are prefixed with `[Hindsight]`.
+Because `retainEveryNTurns` defaults to `10`, retain only fires every 10 turns. While testing, add `"retainEveryNTurns": 1` to `~/.arckhe-hindsight/omo.json` so retain fires every turn. Add `"debug": true` to see what Hindsight is doing on each turn — all log lines are prefixed with `[Hindsight]`.
 
 ## Common mistakes
 
@@ -155,7 +155,7 @@ If `HINDSIGHT_API_URL`, `HINDSIGHT_API_TOKEN`, and `HINDSIGHT_BANK_ID` are not i
 
 ### Cloud mode with no token
 
-If `hindsightApiUrl` points to Hindsight Cloud but no `hindsightApiToken` is set, the hooks silently skip. Set `HINDSIGHT_API_TOKEN` or add it to `~/.hindsight/omo.json`.
+If `hindsightApiUrl` points to Hindsight Cloud but no `hindsightApiToken` is set, the hooks silently skip. Set `HINDSIGHT_API_TOKEN` or add it to `~/.arckhe-hindsight/omo.json`.
 
 ### Testing before retain fires
 

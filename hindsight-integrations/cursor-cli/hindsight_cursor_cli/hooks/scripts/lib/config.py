@@ -6,10 +6,10 @@ name and a couple of defaults rebranded for the Cursor CLI audience.
 Loading order (later entries win):
   1. Built-in defaults
   2. Plugin install settings.json  (~/.cursor/hooks/cursor-cli/settings.json)
-  3. User config                   (~/.hindsight/cursor-cli.json)
+  3. User config                   (~/.arckhe-hindsight/cursor-cli.json)
   4. Environment variable overrides
 
-`~/.hindsight/cursor-cli.json` is the recommended place to configure the
+`~/.arckhe-hindsight/cursor-cli.json` is the recommended place to configure the
 integration — stable across updates.
 """
 

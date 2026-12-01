@@ -24,17 +24,17 @@ services:
     volumes:
       # ── Persistent data ────────────────────────────────────────────
       # Writable pg0 data directory.  Must be writable by HOST_UID.
-      - ${HOME:-.}/.hindsight-docker:/home/hindsight/.pg0
+      - ${HOME:-.}/.hindsight-docker:/home/arckhe-hindsight/.pg0
 
       # ── Claude credentials (read-only, single-file mounts) ────────
       # A whole-directory :ro mount of ~/.claude silently breaks the
       # CLI, which writes session/project state at runtime — so we
       # mount only the two credential files.
-      - ${HOME}/.claude/.credentials.json:/home/hindsight/.claude/.credentials.json:ro
-      - ${HOME}/.claude.json:/home/hindsight/.claude.json:ro
+      - ${HOME}/.claude/.credentials.json:/home/arckhe-hindsight/.claude/.credentials.json:ro
+      - ${HOME}/.claude.json:/home/arckhe-hindsight/.claude.json:ro
 
       # ── Claude CLI install (read-only) ─────────────────────────────
-      - ${HOME}/.local/share/claude:/home/hindsight/.local/share/claude:ro
+      - ${HOME}/.local/share/claude:/home/arckhe-hindsight/.local/share/claude:ro
 
       # ── SDK bundled-binary override ────────────────────────────────
       # The claude-agent-sdk 0.5.x image bundles v2.1.121 which has a

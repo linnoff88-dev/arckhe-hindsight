@@ -22,13 +22,13 @@ It's not a thin integration either: it features a complete memory subsystem buil
 - oh-my-pi exposes `retain` / `recall` / `reflect` as model-facing tools backed by Hindsight, plus an auto-retain / auto-recall lifecycle the model doesn't have to think about.
 - Memory is **project-scoped by default** via one of three modes (`global`, `per-project`, `per-project-tagged`), with the default mode being `per-project-tagged`.
 - A **mental-models layer** seeds three curated reflect-backed summaries (`user-preferences`, `project-conventions`, `project-decisions`) on first session boot and splices their cached output into every prompt rebuild.
-- They originally used `@vectorize-io/hindsight-client` but [in-housed a minimal fetch client](https://github.com/can1357/oh-my-pi/blob/main/packages/coding-agent/src/hindsight/client.ts) once they settled on the API endpoints they actually needed — without changing the underlying contract.
+- They originally used `@vectorize-io/hindsight-client` but [in-housed a minimal fetch client](https://github.com/can1357/oh-my-pi/blob/main/packages/coding-agent/src/arckhe-hindsight/client.ts) once they settled on the API endpoints they actually needed — without changing the underlying contract.
 
 ---
 
 ## The Bank-Scoping Model
 
-The first decision a coding agent has to make is *what counts as one user's memory*. oh-my-pi exposes three answers via `hindsight.scoping`. From [`bank.ts`](https://github.com/can1357/oh-my-pi/blob/main/packages/coding-agent/src/hindsight/bank.ts):
+The first decision a coding agent has to make is *what counts as one user's memory*. oh-my-pi exposes three answers via `hindsight.scoping`. From [`bank.ts`](https://github.com/can1357/oh-my-pi/blob/main/packages/coding-agent/src/arckhe-hindsight/bank.ts):
 
 > Three scoping modes (`HindsightConfig.scoping`):
 > - `global` — single shared bank, no per-project filter.
@@ -62,7 +62,7 @@ export function computeBankScope(config: HindsightConfig, directory: string) {
 
 The clever part of the integration is the **mental-models layer**. A Hindsight mental model is a named, persisted summary that the server keeps fresh on its own — and omp leans on it as a low-latency cache of what the agent already knows about you and your project, spliced into the developer instructions on every prompt rebuild instead of paying for a recall round-trip each turn.
 
-The seed file ([`seeds.json`](https://github.com/can1357/oh-my-pi/blob/main/packages/coding-agent/src/hindsight/seeds.json)) is the entire policy:
+The seed file ([`seeds.json`](https://github.com/can1357/oh-my-pi/blob/main/packages/coding-agent/src/arckhe-hindsight/seeds.json)) is the entire policy:
 
 ```json
 {
@@ -102,7 +102,7 @@ Three things worth noting in that file:
 
 1. **`trigger.mode = "delta"` + `refresh_after_consolidation = true`.** This is the right pattern for a coding agent — the mental model doesn't re-generate on every consolidation pass, only when the consolidator surfaces new content that materially changes the model. Cheap to keep, fresh when it needs to be.
 2. **`source_query` is a *prompt*, not a keyword filter.** Hindsight runs this against the bank as a reflect, so the LLM picks out the relevant memories instead of doing an exact-match search. The prompt is doing the work of saying "only durable preferences," "only conventions explicit in the project," "only decisions stable across sessions."
-3. **Tag discipline.** A comment in [`mental-models.ts`](https://github.com/can1357/oh-my-pi/blob/main/packages/coding-agent/src/hindsight/mental-models.ts) warns:
+3. **Tag discipline.** A comment in [`mental-models.ts`](https://github.com/can1357/oh-my-pi/blob/main/packages/coding-agent/src/arckhe-hindsight/mental-models.ts) warns:
 
    > The Hindsight refresh path filters source memories with `all_strict` tag matching against the model's tags. A seed tagged with something we never write at retain time will refresh empty. Therefore seed tags MUST be a subset of the tags actually attached by `retainSession` / `enqueueRetain` for the active scoping mode.
 
@@ -125,7 +125,7 @@ When the model calls `retain` with one or more items, they're queued. The queue 
 
 Auto-retain takes a different path. It builds a transcript of the session (configurable as `full-session` or `last-turn` via `hindsight.retainMode`) and sends it as one large `retain` call. The default — `full-session` — lets Hindsight's fact extractor decide what's worth keeping rather than asking oh-my-pi to pre-summarize on the client.
 
-The lifecycle config defaults are visible in [`config.ts`](https://github.com/can1357/oh-my-pi/blob/main/packages/coding-agent/src/hindsight/config.ts):
+The lifecycle config defaults are visible in [`config.ts`](https://github.com/can1357/oh-my-pi/blob/main/packages/coding-agent/src/arckhe-hindsight/config.ts):
 
 ```ts
 scoping: "per-project-tagged",
@@ -212,7 +212,7 @@ You can [grab a Hindsight Cloud key for free](https://ui.hindsight.vectorize.io)
 
 **Further reading:**
 
-- [oh-my-pi on GitHub](https://github.com/can1357/oh-my-pi) — the full source, including the [`packages/coding-agent/src/hindsight/`](https://github.com/can1357/oh-my-pi/tree/main/packages/coding-agent/src/hindsight) directory referenced throughout this post
+- [oh-my-pi on GitHub](https://github.com/can1357/oh-my-pi) — the full source, including the [`packages/coding-agent/src/arckhe-hindsight/`](https://github.com/can1357/oh-my-pi/tree/main/packages/coding-agent/src/hindsight) directory referenced throughout this post
 - [oh-my-pi README §11 — Hindsight](https://github.com/can1357/oh-my-pi#11--hindsight-memory-the-agent-curates) — the official feature description
 - [What Is Agent Memory?](https://vectorize.io/what-is-agent-memory/) — foundational concepts
 - [Building a Hermes Coding Assistant That Remembers Your Codebase](/blog/2026/05/25/hermes-coding-assistant-codebase-memory) — the same pattern in a different agent

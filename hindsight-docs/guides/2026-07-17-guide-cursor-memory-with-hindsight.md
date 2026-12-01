@@ -66,7 +66,7 @@ export OPENAI_API_KEY=your-key
 docker run --rm -it --pull always -p 8888:8888 \
   -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
   -e HINDSIGHT_API_LLM_MODEL=gpt-4o-mini \
-  -v $HOME/.hindsight-docker:/home/hindsight/.pg0 \
+  -v $HOME/.hindsight-docker:/home/arckhe-hindsight/.pg0 \
   ghcr.io/vectorize-io/hindsight:latest
 ```
 
@@ -81,7 +81,7 @@ Plugins are loaded at startup, so **fully quit Cursor and reopen it** after inst
 The `init` command:
 
 - Copies plugin files into `.cursor-plugin/hindsight-memory/`
-- Creates `~/.hindsight/cursor.json` with your connection settings, if that file does not already exist
+- Creates `~/.arckhe-hindsight/cursor.json` with your connection settings, if that file does not already exist
 - Writes `.cursor/mcp.json` with the Hindsight MCP endpoint for on-demand `recall`, `retain`, and `reflect` tools
 
 The plugin also ships an on-demand `hindsight-recall` skill for manual lookups and an always-on rule (`hindsight-memory.mdc`) that instructs the agent to use recalled memories and the MCP tools.
@@ -99,17 +99,17 @@ For lower-level behavior, read [Hindsight's recall API](https://hindsight.vector
 
 ## Memory banks
 
-By default the bank is `cursor`, set via the `bankId` setting in `~/.hindsight/cursor.json`. A bank is an isolated memory store — like a separate "brain" — so memories from one bank never leak into another.
+By default the bank is `cursor`, set via the `bankId` setting in `~/.arckhe-hindsight/cursor.json`. A bank is an isolated memory store — like a separate "brain" — so memories from one bank never leak into another.
 
-If you want per-agent, per-project, or per-session isolation, set `dynamicBankId` to `true`. The bank ID is then derived from the fields listed in `dynamicBankGranularity`, which defaults to `["agent", "project"]`. Every setting in `~/.hindsight/cursor.json` can also be overridden with an environment variable, with later entries in the loading order winning. See the [Cursor integration docs](https://hindsight.vectorize.io/docs/integrations/cursor) for the full configuration reference.
+If you want per-agent, per-project, or per-session isolation, set `dynamicBankId` to `true`. The bank ID is then derived from the fields listed in `dynamicBankGranularity`, which defaults to `["agent", "project"]`. Every setting in `~/.arckhe-hindsight/cursor.json` can also be overridden with an environment variable, with later entries in the loading order winning. See the [Cursor integration docs](https://hindsight.vectorize.io/docs/integrations/cursor) for the full configuration reference.
 
 ## Verify that memory is working
 
 The plugin writes a status file on every hook invocation — even when no memories are found or retain is skipped. Check them to confirm hooks are firing:
 
 ```bash
-cat ~/.hindsight/cursor-state/state/last_recall.json
-cat ~/.hindsight/cursor-state/state/last_retain.json
+cat ~/.arckhe-hindsight/cursor-state/state/last_recall.json
+cat ~/.arckhe-hindsight/cursor-state/state/last_retain.json
 ```
 
 Each file records a `saved_at` timestamp, a `status` of `success`, `empty`, `skipped`, or `error`, the `bank_id` used, and a `result_count` (recall) or `message_count` (retain). If `saved_at` updates when you use Cursor, the hooks are firing; check `status` to understand what happened.

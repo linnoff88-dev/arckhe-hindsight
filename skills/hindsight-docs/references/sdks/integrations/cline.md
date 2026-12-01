@@ -54,7 +54,7 @@ Recalled memories are injected as a `<hindsight_memories>` context block. Cline 
 
 ## Configuration
 
-Defaults live in the installed `settings.json`; put personal overrides in `~/.hindsight/cline.json` (stable across reinstalls), or use `HINDSIGHT_*` environment variables. Common keys: `hindsightApiUrl`, `hindsightApiToken`, `bankId`, `autoRecall`, `autoRetain`, `recallBudget`, `dynamicBankId`, `debug`.
+Defaults live in the installed `settings.json`; put personal overrides in `~/.arckhe-hindsight/cline.json` (stable across reinstalls), or use `HINDSIGHT_*` environment variables. Common keys: `hindsightApiUrl`, `hindsightApiToken`, `bankId`, `autoRecall`, `autoRetain`, `recallBudget`, `dynamicBankId`, `debug`.
 
 ## Self-Hosting
 
@@ -66,4 +66,4 @@ hindsight-api  # http://localhost:8888
 
 Point the installer at it: `--api-url http://localhost:8888`.
 
-See the [integration source](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cline) for full details.
+See the [integration source](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cline) for full details.

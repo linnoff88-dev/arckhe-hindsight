@@ -52,7 +52,7 @@ def _add_install_parser(subparsers: argparse._SubParsersAction) -> None:
     install.add_argument(
         "--api-url",
         default=os.environ.get("HINDSIGHT_API_URL"),
-        help=(f"Hindsight API base URL written to ~/.hindsight/cline.json. For Hindsight Cloud use {DEFAULT_API_URL}."),
+        help=(f"Hindsight API base URL written to ~/.arckhe-hindsight/cline.json. For Hindsight Cloud use {DEFAULT_API_URL}."),
     )
     install.add_argument(
         "--api-token",

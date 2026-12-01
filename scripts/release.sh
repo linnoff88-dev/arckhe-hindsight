@@ -138,7 +138,7 @@ else
 fi
 
 # Update Helm chart
-HELM_CHART_FILE="helm/hindsight/Chart.yaml"
+HELM_CHART_FILE="helm/arckhe-hindsight/Chart.yaml"
 if [ -f "$HELM_CHART_FILE" ]; then
     print_info "Updating $HELM_CHART_FILE"
     sed -i.bak "s/^version: .*/version: $VERSION/" "$HELM_CHART_FILE"

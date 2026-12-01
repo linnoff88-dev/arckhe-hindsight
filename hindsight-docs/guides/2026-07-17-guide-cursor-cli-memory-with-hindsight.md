@@ -60,7 +60,7 @@ For a self-hosted local daemon, omit the flags — the installer defaults to a l
 hindsight-cursor-cli install
 ```
 
-The installer copies the hook scripts to `~/.cursor/hooks/cursor-cli/`, writes `~/.cursor/hooks.json` (merged with any existing entries), and creates `~/.hindsight/cursor-cli.json` for your personal config. Restart Cursor CLI to load the hooks.
+The installer copies the hook scripts to `~/.cursor/hooks/cursor-cli/`, writes `~/.cursor/hooks.json` (merged with any existing entries), and creates `~/.arckhe-hindsight/cursor-cli.json` for your personal config. Restart Cursor CLI to load the hooks.
 
 To uninstall, which removes the hook scripts and strips Hindsight's entries from `~/.cursor/hooks.json` while preserving your personal config:
 
@@ -70,7 +70,7 @@ hindsight-cursor-cli uninstall
 
 ## Step 3: Point the hooks at Hindsight
 
-If you did not pass `--api-url` and `--api-token` during install, set your connection in `~/.hindsight/cursor-cli.json`. This is the user config that survives updates:
+If you did not pass `--api-url` and `--api-token` during install, set your connection in `~/.arckhe-hindsight/cursor-cli.json`. This is the user config that survives updates:
 
 ```json
 {
@@ -85,7 +85,7 @@ To connect to a local daemon instead, leave `hindsightApiUrl` empty and start `h
 uvx hindsight-embed
 ```
 
-Config loads in order, with later entries winning: built-in defaults, the plugin `settings.json` at `~/.cursor/hooks/cursor-cli/settings.json`, your user config at `~/.hindsight/cursor-cli.json`, then environment variables. Most settings can also be overridden via environment variable — for example `HINDSIGHT_API_URL`, `HINDSIGHT_API_TOKEN`, and `HINDSIGHT_BANK_ID`.
+Config loads in order, with later entries winning: built-in defaults, the plugin `settings.json` at `~/.cursor/hooks/cursor-cli/settings.json`, your user config at `~/.arckhe-hindsight/cursor-cli.json`, then environment variables. Most settings can also be overridden via environment variable — for example `HINDSIGHT_API_URL`, `HINDSIGHT_API_TOKEN`, and `HINDSIGHT_BANK_ID`.
 
 ## How the hooks use memory
 
@@ -111,7 +111,7 @@ By default all sessions share one bank named `cursor-cli`. To give each project 
 
 With this config, running Cursor in `~/projects/api` and `~/projects/frontend` stores and recalls memories separately. Bank IDs are derived from the working directory. To share memory across all worktrees of the same repo, use `gitProject` instead of `project` in `dynamicBankGranularity`.
 
-For the full set of configuration options, see the [package README](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cursor-cli).
+For the full set of configuration options, see the [package README](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cursor-cli).
 
 ## Verify that memory is working
 
@@ -123,7 +123,7 @@ A good test sequence is:
 4. start a new Cursor CLI session
 5. ask about the earlier decision
 
-Because `retainEveryNTurns` defaults to `10`, the `stop` hook only fires a retain every 10 turns. While testing, add `"retainEveryNTurns": 1` to `~/.hindsight/cursor-cli.json` so retain fires every turn. The `sessionEnd` hook also forces a final retain when you close the session.
+Because `retainEveryNTurns` defaults to `10`, the `stop` hook only fires a retain every 10 turns. While testing, add `"retainEveryNTurns": 1` to `~/.arckhe-hindsight/cursor-cli.json` so retain fires every turn. The `sessionEnd` hook also forces a final retain when you close the session.
 
 If the recalled context surfaces the earlier decision in the new session, the setup is working.
 

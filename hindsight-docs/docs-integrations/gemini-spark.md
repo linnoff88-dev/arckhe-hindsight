@@ -54,21 +54,21 @@ Self-hosted Hindsight + hindsight-embed (MCP server)
 
 ### Option 1: Hindsight Cloud (recommended)
 
-1. Sign up at [vectorize.io/hindsight](https://vectorize.io/hindsight/) and create a memory bank
+1. Sign up at [vectorize.io/hindsight](https://vectorize.io/arckhe-hindsight/) and create a memory bank
 2. Copy your API key from the dashboard
 3. Register Hindsight in Spark's MCP config (see below)
 
 ### Option 2: Self-hosted
 
 1. Deploy a Hindsight instance and run the `hindsight-embed` MCP server pointed at it, exposed on a public HTTPS endpoint
-2. Deploy the [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy) — Spark only speaks OAuth 2.1 to MCP servers
+2. Deploy the [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy) — Spark only speaks OAuth 2.1 to MCP servers
 
 ### Register Hindsight in Spark
 
 Spark (via Antigravity 2.0) reads MCP servers from one of two places:
 
-- **Hosted agent / Spark cloud:** an `antigravity.yaml` manifest — see [`manifest.example.yaml`](https://github.com/vectorize-io/hindsight/blob/main/hindsight-integrations/gemini-spark/manifest.example.yaml)
-- **Antigravity desktop / IDE:** `~/.gemini/antigravity/mcp_config.json` — see [`mcp_config.example.json`](https://github.com/vectorize-io/hindsight/blob/main/hindsight-integrations/gemini-spark/mcp_config.example.json)
+- **Hosted agent / Spark cloud:** an `antigravity.yaml` manifest — see [`manifest.example.yaml`](https://github.com/vectorize-io/arckhe-hindsight/blob/main/hindsight-integrations/gemini-spark/manifest.example.yaml)
+- **Antigravity desktop / IDE:** `~/.gemini/antigravity/mcp_config.json` — see [`mcp_config.example.json`](https://github.com/vectorize-io/arckhe-hindsight/blob/main/hindsight-integrations/gemini-spark/mcp_config.example.json)
 
 Replace the placeholder URL with your Hindsight Cloud endpoint or OAuth proxy URL.
 
@@ -81,7 +81,7 @@ Prompt Spark with something that should trigger the memory tools:
 
 ## Example Configs
 
-Both live in the [integration directory](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/gemini-spark):
+Both live in the [integration directory](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/gemini-spark):
 
-- [`manifest.example.yaml`](https://github.com/vectorize-io/hindsight/blob/main/hindsight-integrations/gemini-spark/manifest.example.yaml) — Antigravity 2.0 agent manifest snippet
-- [`mcp_config.example.json`](https://github.com/vectorize-io/hindsight/blob/main/hindsight-integrations/gemini-spark/mcp_config.example.json) — Desktop/IDE MCP config for local development
+- [`manifest.example.yaml`](https://github.com/vectorize-io/arckhe-hindsight/blob/main/hindsight-integrations/gemini-spark/manifest.example.yaml) — Antigravity 2.0 agent manifest snippet
+- [`mcp_config.example.json`](https://github.com/vectorize-io/arckhe-hindsight/blob/main/hindsight-integrations/gemini-spark/mcp_config.example.json) — Desktop/IDE MCP config for local development

@@ -62,7 +62,7 @@ Or connect to an external Hindsight server instead of running Hindsight locally:
 
 ```bash
 mkdir -p ~/.hindsight
-echo '{"hindsightApiUrl": "https://your-hindsight-server.com"}' > ~/.hindsight/claude-code.json
+echo '{"hindsightApiUrl": "https://your-hindsight-server.com"}' > ~/.arckhe-hindsight/claude-code.json
 ```
 
 ## Step 3: Start Grok Build
@@ -88,7 +88,7 @@ For lower-level behavior, read [Hindsight's recall API](https://hindsight.vector
 
 ## Per-project and per-tool memory
 
-By default Grok Build and Claude Code share `~/.hindsight/claude-code.json`, so they share memory. To give each project its own isolated memory bank, set this in `~/.hindsight/claude-code.json`:
+By default Grok Build and Claude Code share `~/.arckhe-hindsight/claude-code.json`, so they share memory. To give each project its own isolated memory bank, set this in `~/.arckhe-hindsight/claude-code.json`:
 
 ```json
 {
@@ -133,7 +133,7 @@ The plugin needs an LLM provider to extract facts. If you skip setting `OPENAI_A
 
 ### Assuming Grok Build and Claude Code memory are separate
 
-By default both tools share `~/.hindsight/claude-code.json` and the same memory. If you want isolation, override the agent name and bank ID as shown above.
+By default both tools share `~/.arckhe-hindsight/claude-code.json` and the same memory. If you want isolation, override the agent name and bank ID as shown above.
 
 ### Expecting projects to be isolated automatically
 

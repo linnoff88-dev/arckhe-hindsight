@@ -140,7 +140,7 @@ The auto-retain uses a sliding window controlled by `retainEveryNTurns` (default
 
 You can configure the plugin at three levels (later wins):
 
-1. **Config file** — `~/.hindsight/opencode.json` for user-wide defaults
+1. **Config file** — `~/.arckhe-hindsight/opencode.json` for user-wide defaults
 2. **Plugin options** — inline in `opencode.json` for project-specific settings
 3. **Environment variables** — for CI/CD or per-machine overrides
 

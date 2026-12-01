@@ -199,7 +199,7 @@ export OPENAI_API_KEY=your-key
 ## Related
 
 - [Hindsight](https://github.com/vectorize-io/hindsight) - Memory infrastructure for AI applications
-- [hindsight-litellm](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/litellm) - LiteLLM integration package
+- [hindsight-litellm](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/litellm) - LiteLLM integration package
 
 ## License
 

@@ -16,7 +16,7 @@ npx @vectorize-io/hindsight-coding-agents install claude-code --import-conversat
 
 Two things move, and nothing else does.
 
-**Your server moves automatically.** `install` reads `~/.hindsight/claude-code.json` and keeps the same
+**Your server moves automatically.** `install` reads `~/.arckhe-hindsight/claude-code.json` and keeps the same
 `apiUrl` and token — an empty URL still means the local daemon — so you are not silently switched
 to Hindsight Cloud. Pass `--server` to change it.
 
@@ -55,7 +55,7 @@ export HINDSIGHT_LLM_PROVIDER=claude-code
 
 # Option D: Connect to an external Hindsight server instead of running locally
 mkdir -p ~/.hindsight
-echo '{"hindsightApiUrl": "https://your-hindsight-server.com"}' > ~/.hindsight/claude-code.json
+echo '{"hindsightApiUrl": "https://your-hindsight-server.com"}' > ~/.arckhe-hindsight/claude-code.json
 
 # 3. Start Claude Code — the plugin activates automatically
 claude
@@ -122,12 +122,12 @@ If you already have `hindsight-embed` running, leave `hindsightApiUrl` empty and
 
 ## Configuration
 
-All settings live in `~/.hindsight/claude-code.json`. Every setting can also be overridden via environment variables. The plugin ships with sensible defaults — you only need to configure what you want to change.
+All settings live in `~/.arckhe-hindsight/claude-code.json`. Every setting can also be overridden via environment variables. The plugin ships with sensible defaults — you only need to configure what you want to change.
 
 **Loading order** (later entries win):
 1. Built-in defaults (hardcoded in the plugin)
 2. Plugin `settings.json` (ships with the plugin, at `CLAUDE_PLUGIN_ROOT/settings.json`)
-3. User config (`~/.hindsight/claude-code.json` — recommended for your overrides)
+3. User config (`~/.arckhe-hindsight/claude-code.json` — recommended for your overrides)
 4. Environment variables
 
 ---
@@ -304,12 +304,12 @@ export HINDSIGHT_USER_ID="user-67890"
 
 ## Troubleshooting
 
-**Plugin not activating**: Check Claude Code logs for `[Hindsight]` messages. Enable `"debug": true` in `~/.hindsight/claude-code.json`.
+**Plugin not activating**: Check Claude Code logs for `[Hindsight]` messages. Enable `"debug": true` in `~/.arckhe-hindsight/claude-code.json`.
 
 **Recall returning no memories**: Verify the Hindsight server is reachable (`curl http://localhost:9077/health`). Memories need at least one retain cycle before they're available.
 
-**Daemon not starting**: Ensure an LLM API key is set (or use `HINDSIGHT_LLM_PROVIDER=claude-code`). Review daemon logs at `~/.hindsight/profiles/claude-code.log`.
+**Daemon not starting**: Ensure an LLM API key is set (or use `HINDSIGHT_LLM_PROVIDER=claude-code`). Review daemon logs at `~/.arckhe-hindsight/profiles/claude-code.log`.
 
 **High latency on recall**: The recall hook has a 12-second timeout. Use `recallBudget: "low"` or reduce `recallMaxTokens` for faster responses.
 
-**Knowledge tools missing from Claude**: Make sure `enableKnowledgeTools` is `true` in `~/.hindsight/claude-code.json` and restart Claude Code. The first launch after enabling them takes ~20–30 seconds to bootstrap the Python venv at `${CLAUDE_PLUGIN_DATA}/venv`; subsequent launches are instant.
+**Knowledge tools missing from Claude**: Make sure `enableKnowledgeTools` is `true` in `~/.arckhe-hindsight/claude-code.json` and restart Claude Code. The first launch after enabling them takes ~20–30 seconds to bootstrap the Python venv at `${CLAUDE_PLUGIN_DATA}/venv`; subsequent launches are instant.

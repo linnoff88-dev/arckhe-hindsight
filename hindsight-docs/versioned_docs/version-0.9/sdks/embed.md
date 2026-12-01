@@ -55,7 +55,7 @@ export HINDSIGHT_API_LLM_MODEL=gpt-4o-mini
 hindsight-embed configure
 ```
 
-Configuration is saved to `~/.hindsight/embed`:
+Configuration is saved to `~/.arckhe-hindsight/embed`:
 
 ```bash
 HINDSIGHT_API_LLM_PROVIDER=openai
@@ -94,7 +94,7 @@ hindsight-embed control start
 hindsight-embed configure --ui
 ```
 
-The control center listens on localhost only (`http://localhost:7878` by default) and prints a tokenized URL. It stores the local access token at `~/.hindsight/control.token` and writes logs to `~/.hindsight/control.log`.
+The control center listens on localhost only (`http://localhost:7878` by default) and prints a tokenized URL. It stores the local access token at `~/.arckhe-hindsight/control.token` and writes logs to `~/.arckhe-hindsight/control.log`.
 
 ```bash
 # Pick a different control-center port for this launch
@@ -272,7 +272,7 @@ hindsight-embed daemon logs -f
 Common issues:
 - **Missing API key**: Set `HINDSIGHT_API_LLM_API_KEY`
 - **Port conflict**: Another service using port 8888
-- **Permissions**: Check `~/.hindsight/` directory permissions
+- **Permissions**: Check `~/.arckhe-hindsight/` directory permissions
 
 ### Daemon Exits Immediately
 
@@ -288,7 +288,7 @@ hindsight-embed daemon status
 
 ```bash
 # Remove config file and reconfigure
-rm ~/.hindsight/embed
+rm ~/.arckhe-hindsight/embed
 hindsight-embed configure
 ```
 

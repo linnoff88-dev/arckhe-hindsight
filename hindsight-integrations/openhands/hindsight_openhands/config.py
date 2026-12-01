@@ -1,6 +1,6 @@
 """Configuration for the Hindsight OpenHands integration.
 
-Settings layer (later wins): built-in defaults -> ``~/.hindsight/openhands.json``
+Settings layer (later wins): built-in defaults -> ``~/.arckhe-hindsight/openhands.json``
 -> environment variables. Resolved into a typed :class:`OpenHandsConfig`.
 
 The integration is configuration-only: it wires the Hindsight MCP server into

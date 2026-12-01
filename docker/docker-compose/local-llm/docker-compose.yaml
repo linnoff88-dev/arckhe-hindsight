@@ -67,7 +67,7 @@ services:
       HINDSIGHT_API_LLM_API_KEY: not-needed
       HINDSIGHT_API_LLM_MODEL: gemma-4-e2b-it
     volumes:
-      - pg_data:/home/hindsight/.pg0
+      - pg_data:/home/arckhe-hindsight/.pg0
 
 volumes:
   pg_data:

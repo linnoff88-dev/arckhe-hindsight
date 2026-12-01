@@ -519,7 +519,7 @@ class ProfileManager:
         profiles_dir = config_dir / "profiles"
 
         if not name:
-            # Default profile — port also overridable via its .env (~/.hindsight/embed).
+            # Default profile — port also overridable via its .env (~/.arckhe-hindsight/embed).
             config_path = config_dir / "embed"
             ports = self._resolve_ports("", config_path, DEFAULT_PORT)
             return ProfilePaths(

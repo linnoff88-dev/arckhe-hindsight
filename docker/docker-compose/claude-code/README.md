@@ -62,12 +62,12 @@ permissions and symlink the host `claude` binary into `$PATH`:
 
 ```bash
 # Make ~/.claude writable by your UID (the CLI writes session/project state)
-docker exec --user 0:0 hindsight-claude-code chown $(id -u):$(id -g) /home/hindsight/.claude
-docker exec --user 0:0 hindsight-claude-code chmod 755 /home/hindsight/.claude
+docker exec --user 0:0 hindsight-claude-code chown $(id -u):$(id -g) /home/arckhe-hindsight/.claude
+docker exec --user 0:0 hindsight-claude-code chmod 755 /home/arckhe-hindsight/.claude
 
 # Symlink the host claude binary into PATH
 docker exec --user 0:0 hindsight-claude-code \
-  ln -sf /home/hindsight/.local/share/claude/versions/2.1.128 /usr/local/bin/claude
+  ln -sf /home/arckhe-hindsight/.local/share/claude/versions/2.1.128 /usr/local/bin/claude
 ```
 
 If you set `CLAUDE_CLI_VERSION` to a version other than `2.1.128`, update the
@@ -88,10 +88,10 @@ symlink path accordingly.
   directory mount silently breaks it.
 - **`--user` / `user:`** — the `user: ${HOST_UID}:${HOST_GID}` pattern
   requires `chmod 755 /home/hindsight`, which is built into the image since
-  v0.6.0 (see [#1481](https://github.com/vectorize-io/hindsight/issues/1481)).
+  v0.6.0 (see [#1481](https://github.com/vectorize-io/arckhe-hindsight/issues/1481)).
 - **`~/.hindsight-docker` data directory** — the pg0 data bind mount must be
   writable by your host UID (see
-  [#1483](https://github.com/vectorize-io/hindsight/issues/1483)).
+  [#1483](https://github.com/vectorize-io/arckhe-hindsight/issues/1483)).
 - **Verified** on `linux/amd64` against `ghcr.io/vectorize-io/hindsight:latest`
   v0.5.6+.
 
@@ -109,5 +109,5 @@ Then update the post-setup symlink to match:
 
 ```bash
 docker exec --user 0:0 hindsight-claude-code \
-  ln -sf /home/hindsight/.local/share/claude/versions/2.2.0 /usr/local/bin/claude
+  ln -sf /home/arckhe-hindsight/.local/share/claude/versions/2.2.0 /usr/local/bin/claude
 ```

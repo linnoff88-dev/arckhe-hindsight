@@ -402,7 +402,7 @@ lives in `~/.local/share/devin/cli/sessions.db` — so reading it depends on Nod
 `node:sqlite`. Installing `devin-cli` checks for this first and refuses (with the reason) rather
 than wiring hooks that could never retain anything. Every other agent works on any supported Node.
 
-`install` copies what it needs into `~/.hindsight/coding-agents` and points each agent's wiring
+`install` copies what it needs into `~/.arckhe-hindsight/coding-agents` and points each agent's wiring
 there, so nothing depends on where you ran it from. **Updating** is the same command again — it
 re-copies the runtime in place, leaving the wiring valid and every new session on the new version.
 
@@ -438,7 +438,7 @@ a `hookAdapter` in `src/harness/registry.ts`; persistent-plugin → implement `H
 
 The older per-agent integrations (`hindsight-claude-code`, `hindsight-cursor-cli`, `hindsight-codex`, …) are superseded by this package. Two things move; nothing else does.
 
-**Your server moves automatically.** If `~/.hindsight/claude-code.json` or `~/.hindsight/codex.json`
+**Your server moves automatically.** If `~/.arckhe-hindsight/claude-code.json` or `~/.arckhe-hindsight/codex.json`
 exists, `install` adopts its endpoint — `hindsightApiUrl` → `apiUrl`, `hindsightApiToken` →
 `apiToken`, and an empty URL means the local daemon, as it did there. The agent you are installing
 is checked first, so wiring Codex takes Codex's server even if an old `claude-code.json` is still
@@ -552,7 +552,7 @@ no equivalent here.
 
 ## Configuration
 
-Configuration is **one JSON file**: `~/.hindsight/coding-agent.json`. Layering, later wins per field:
+Configuration is **one JSON file**: `~/.arckhe-hindsight/coding-agent.json`. Layering, later wins per field:
 
 1. built-in defaults
 2. environment variables — `HINDSIGHT_API_URL`, `HINDSIGHT_API_TOKEN`, and one per scalar setting
@@ -683,7 +683,7 @@ hook by Codex...), so one shared config serves several agents side by side:
 | `retainSessions`        | `true`                               | session write-back, honored by every harness: hook harnesses write the transcript on Stop, Factory Droid also writes on its cancellation notification, and plugin harnesses (opencode, opencode 2, Kilo) upsert it every turn plus an idle flush that captures the reply the per-turn pass can't see. Set `false` - globally, per harness, or per bank - to stop writing transcripts (the background history import stops with it) while recall, git ingest and the memory tools keep working                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | `maxParallelRetains`    | `10`                                 | cap on concurrent retain-related requests: drain()'s per-op polls plus deepen's chat/git retain pools. The API rate-limits bursts, not single requests — if you see 429s, lower this rather than raising it                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | `logLevel`              | `"info"`                             | plugin-log verbosity (`"debug"` \| `"info"` \| `"warn"` \| `"error"`); `HINDSIGHT_LOG_LEVEL` env overrides                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| `autoUpdate`            | `true`                               | keep the installed runtime current by itself: once a day a session start asks npm for the published version and, when it is newer, re-stages `~/.hindsight/coding-agents` in the background. It rewires no host config, so a release adding a **new** hook entry point still needs a manual `install`. Set `false` to pin the installed version; `disabled` stops it too, since an inert plugin should stay inert. Only ever replaces a runtime installed the documented way, via `npx` — a copy installed with `npm i -g`, vendored as a project dependency, or built from a checkout is left to whoever manages it (update those the way you installed them), and it needs `npx` and `npm` on `PATH`                                                                                                                                                                                                          |
+| `autoUpdate`            | `true`                               | keep the installed runtime current by itself: once a day a session start asks npm for the published version and, when it is newer, re-stages `~/.arckhe-hindsight/coding-agents` in the background. It rewires no host config, so a release adding a **new** hook entry point still needs a manual `install`. Set `false` to pin the installed version; `disabled` stops it too, since an inert plugin should stay inert. Only ever replaces a runtime installed the documented way, via `npx` — a copy installed with `npm i -g`, vendored as a project dependency, or built from a checkout is left to whoever manages it (update those the way you installed them), and it needs `npx` and `npm` on `PATH`                                                                                                                                                                                                          |
 | `gitIngest`             | `"message"`                          | git depth for seeding AND staying current (same engine): `"message"` = commit messages only (one doc, re-upserted when HEAD has a commit it lacks); `"full"` = messages + per-commit full diffs (progressive, newest first); `"none"` = git off                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | `harnesses.<name>`      | —                                    | per-harness override of any field above                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | `harness`               | `opencode`                           | **deepen engine only**: which session format `--conversations` is read as                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
@@ -1142,17 +1142,17 @@ drops the markers along with the contributor-only sections.
 
 ## Diagnostics & logging
 
-All logs live in `~/.hindsight/coding-agents-logs/` (owner-only). Each file rotates to `<file>.1`
+All logs live in `~/.arckhe-hindsight/coding-agents-logs/` (owner-only). Each file rotates to `<file>.1`
 at 10 MB.
 
-**Leveled plugin log** (humans debugging): `~/.hindsight/coding-agents-logs/plugin.log` (override
+**Leveled plugin log** (humans debugging): `~/.arckhe-hindsight/coding-agents-logs/plugin.log` (override
 `HINDSIGHT_LOG_FILE`) — timestamped `LEVEL [scope] message` lines from every component, including
 the ingestion engine. Level defaults to `info`; set `"logLevel": "debug"` in config or
 `HINDSIGHT_LOG_LEVEL=debug` for ad-hoc debugging (at `debug`, every diag event below is mirrored
 here too, so one file tells the whole story).
 
 **Structured diag events** (machines/harnesses): every reflect and page-fetch outcome is appended
-as a JSON line to `~/.hindsight/coding-agents-logs/diag.jsonl` (override with
+as a JSON line to `~/.arckhe-hindsight/coding-agents-logs/diag.jsonl` (override with
 `HINDSIGHT_DIAG_FILE`):
 
 ```json
@@ -1179,7 +1179,7 @@ outcome with the number of items it returned: `inject_pages` for `"pages"`, `inj
 event is written on those turns — nothing reflected.
 
 **Tool usage** (is the agent using Hindsight?): one JSON line per finished user turn in
-`~/.hindsight/coding-agents-logs/usage.jsonl` (override `HINDSIGHT_USAGE_FILE`) — the `hindsight_*`
+`~/.arckhe-hindsight/coding-agents-logs/usage.jsonl` (override `HINDSIGHT_USAGE_FILE`) — the `hindsight_*`
 tools the agent called during that turn, and whether its reply credited Hindsight memory ("From
 Hindsight memory"). The credit rate counts only turns that called a retrieval tool (search, list,
 read, reflect); saving a document is not expected to be credited. Recorded at the end of each turn,

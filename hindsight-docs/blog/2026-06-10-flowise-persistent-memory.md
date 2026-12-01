@@ -143,11 +143,11 @@ git clone https://github.com/FlowiseAI/Flowise.git
 cd Flowise
 
 # Copy the three Hindsight tool nodes
-cp -r /path/to/hindsight/hindsight-integrations/flowise/nodes/tools/Hindsight* \
+cp -r /path/to/arckhe-hindsight/hindsight-integrations/flowise/nodes/tools/Hindsight* \
   packages/components/nodes/tools/
 
 # Copy the shared credential class
-cp /path/to/hindsight/hindsight-integrations/flowise/credentials/HindsightApi.credential.ts \
+cp /path/to/arckhe-hindsight/hindsight-integrations/flowise/credentials/HindsightApi.credential.ts \
   packages/components/credentials/
 
 # Add the Hindsight client to the components package
@@ -209,5 +209,5 @@ It doesn't take prompt engineering to get this behavior; the tool descriptions a
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
 - **Integration docs:** [Flowise + Hindsight](/sdks/integrations/flowise)
-- **Source:** [`vectorize-io/hindsight/hindsight-integrations/flowise`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/flowise)
+- **Source:** [`vectorize-io/arckhe-hindsight/hindsight-integrations/flowise`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/flowise)
 - **Hindsight API reference:** [API quickstart](/developer/api/quickstart)

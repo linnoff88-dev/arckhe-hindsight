@@ -4,7 +4,7 @@ Mocks the Cursor hook runtime:
   - stdin  → io.StringIO(json.dumps(hook_input))
   - stdout → io.StringIO() captured for assertions
   - urllib.request.urlopen → fake HTTP responses
-  - HOME → tmp_path (isolates ~/.hindsight/cursor-cli.json and state)
+  - HOME → tmp_path (isolates ~/.arckhe-hindsight/cursor-cli.json and state)
 """
 
 import importlib.util

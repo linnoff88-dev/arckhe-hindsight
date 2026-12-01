@@ -3,7 +3,7 @@
  *
  * Loading order (later entries win):
  *   1. Built-in defaults
- *   2. User config file (~/.hindsight/opencode.json)
+ *   2. User config file (~/.arckhe-hindsight/opencode.json)
  *   3. Plugin options (from opencode.json plugin tuple)
  *   4. Environment variable overrides
  */
@@ -118,7 +118,7 @@ const ENV_OVERRIDES: Record<string, [keyof HindsightConfig, "string" | "bool" | 
   HINDSIGHT_RECALL_PROMPT_PREAMBLE: ["recallPromptPreamble", "string"],
   HINDSIGHT_RETAIN_CONTEXT: ["retainContext", "string"],
   // NOTE: `debug` is intentionally NOT an env override. It is a proper config
-  // option set via opencode.json plugin options or ~/.hindsight/opencode.json,
+  // option set via opencode.json plugin options or ~/.arckhe-hindsight/opencode.json,
   // because env vars are unreliable to set for OpenCode's plugin runtime
   // (notably on Windows).
 };
@@ -145,7 +145,7 @@ export function loadConfig(pluginOptions?: Record<string, unknown>): HindsightCo
   // 1. Start with defaults
   const config: Record<string, unknown> = { ...DEFAULTS };
 
-  // 2. User config file (~/.hindsight/opencode.json)
+  // 2. User config file (~/.arckhe-hindsight/opencode.json)
   const userConfigPath = join(homedir(), ".hindsight", "opencode.json");
   const fileConfig = loadSettingsFile(userConfigPath);
   for (const [key, value] of Object.entries(fileConfig)) {

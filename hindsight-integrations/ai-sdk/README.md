@@ -46,7 +46,7 @@ console.log(result.text);
 
 ## Documentation
 
-📖 **[Full Documentation](https://vectorize.io/hindsight/sdks/integrations/ai-sdk)**
+📖 **[Full Documentation](https://vectorize.io/arckhe-hindsight/sdks/integrations/ai-sdk)**
 
 The complete documentation includes:
 
@@ -67,12 +67,12 @@ uvx hindsight-embed@latest -p myapp daemon start
 
 ## Examples
 
-Full examples are available in the [GitHub repository](https://github.com/vectorize-io/hindsight/tree/main/examples/ai-sdk).
+Full examples are available in the [GitHub repository](https://github.com/vectorize-io/arckhe-hindsight/tree/main/examples/ai-sdk).
 
 ## Support
 
 - [Documentation](https://vectorize.io/hindsight)
-- [GitHub Issues](https://github.com/vectorize-io/hindsight/issues)
+- [GitHub Issues](https://github.com/vectorize-io/arckhe-hindsight/issues)
 - Email: support@vectorize.io
 
 ## License

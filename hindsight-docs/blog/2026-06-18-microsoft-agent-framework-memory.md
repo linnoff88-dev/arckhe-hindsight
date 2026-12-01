@@ -159,5 +159,5 @@ You can also call `configure(...)` once to set process-wide defaults instead of 
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
 - **Integration docs:** [Microsoft Agent Framework + Hindsight](/sdks/integrations/agent-framework)
-- **Source:** [vectorize-io/hindsight/hindsight-integrations/agent-framework](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/agent-framework)
+- **Source:** [vectorize-io/arckhe-hindsight/hindsight-integrations/agent-framework](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/agent-framework)
 - **Why hooks beat tools:** [Cline Persistent Memory](https://hindsight.vectorize.io/blog/2026/06/09/cline-persistent-memory)

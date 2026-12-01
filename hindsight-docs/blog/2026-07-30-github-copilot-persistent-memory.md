@@ -47,7 +47,7 @@ hindsight-copilot-cli install --api-url https://api.hindsight.vectorize.io --api
 hindsight-copilot-cli install
 ```
 
-The installer copies the hook scripts under `~/.copilot`, registers a standalone `~/.copilot/hooks/hindsight-copilot-cli.json` so it never collides with other tools' hooks, and seeds a config file at `~/.hindsight/copilot-cli.json`. Restart Copilot CLI to load the hooks, and memory is live.
+The installer copies the hook scripts under `~/.copilot`, registers a standalone `~/.copilot/hooks/hindsight-copilot-cli.json` so it never collides with other tools' hooks, and seeds a config file at `~/.arckhe-hindsight/copilot-cli.json`. Restart Copilot CLI to load the hooks, and memory is live.
 
 ## How it works: four hooks, zero manual steps
 
@@ -70,7 +70,7 @@ Copilot CLI can spawn subagents (`explore`, `task`, `research`, `code-review`, a
 
 ## Memory that fits your workflow
 
-By default everything goes to one bank named `copilot-cli`. If you want memory scoped per project instead, turn on dynamic banks in `~/.hindsight/copilot-cli.json`:
+By default everything goes to one bank named `copilot-cli`. If you want memory scoped per project instead, turn on dynamic banks in `~/.arckhe-hindsight/copilot-cli.json`:
 
 ```json
 {
@@ -85,7 +85,7 @@ Because the memory lives in a Hindsight bank rather than inside Copilot, it is n
 
 ## Verifying it works
 
-Teach it something in one session ("this repo uses pnpm, not npm, and tests live next to the source"), then exit. Start a fresh `copilot` session the next day, ask it to add a test, and watch it apply that convention on its own, because the `sessionStart` hook recalled it before the agent even began. If something looks off, set `debug` to `true` in the config and tail the logs under `~/.hindsight/copilot-cli/state/`.
+Teach it something in one session ("this repo uses pnpm, not npm, and tests live next to the source"), then exit. Start a fresh `copilot` session the next day, ask it to add a test, and watch it apply that convention on its own, because the `sessionStart` hook recalled it before the agent even began. If something looks off, set `debug` to `true` in the config and tail the logs under `~/.arckhe-hindsight/copilot-cli/state/`.
 
 ## Frequently asked questions
 

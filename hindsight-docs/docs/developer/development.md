@@ -98,7 +98,7 @@ This generates:
 ## Project Structure
 
 ```
-hindsight/
+arckhe-hindsight/
 ├── hindsight-api/          # Main API server
 │   ├── hindsight_api/
 │   │   ├── api/           # HTTP endpoints
@@ -116,8 +116,8 @@ hindsight/
 ## Contributing
 
 Hindsight does not accept pull requests from outside the team. To report a bug or
-ask for a feature, [open an issue](https://github.com/vectorize-io/hindsight/issues/new/choose).
-See [CONTRIBUTING.md](https://github.com/vectorize-io/hindsight/blob/main/CONTRIBUTING.md)
+ask for a feature, [open an issue](https://github.com/vectorize-io/arckhe-hindsight/issues/new/choose).
+See [CONTRIBUTING.md](https://github.com/vectorize-io/arckhe-hindsight/blob/main/CONTRIBUTING.md)
 for details.
 
 ## Troubleshooting

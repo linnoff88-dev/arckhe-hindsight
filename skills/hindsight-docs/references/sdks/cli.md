@@ -31,9 +31,9 @@ export HINDSIGHT_API_KEY=your-api-key
 ### Named Profiles
 
 When you need to switch between multiple Hindsight deployments (e.g. local,
-staging, production) without constantly rewriting `~/.hindsight/config`, use
+staging, production) without constantly rewriting `~/.arckhe-hindsight/config`, use
 named profiles. Each profile is a TOML file at
-`~/.hindsight/cli-profiles/<name>.toml` and is selected per-invocation with
+`~/.arckhe-hindsight/cli-profiles/<name>.toml` and is selected per-invocation with
 `-p/--profile` (or by setting `$HINDSIGHT_PROFILE`).
 
 ```bash
@@ -64,7 +64,7 @@ only readable by the owner.
 
 1. Environment variables (`HINDSIGHT_API_URL`, `HINDSIGHT_API_KEY`)
 2. Named profile — explicit `-p <name>`, otherwise `$HINDSIGHT_PROFILE`
-3. Shared config file (`~/.hindsight/config`, written by `hindsight configure`)
+3. Shared config file (`~/.arckhe-hindsight/config`, written by `hindsight configure`)
 4. Default (`http://localhost:8888`)
 
 `HINDSIGHT_API_URL` / `HINDSIGHT_API_KEY` always override profile values, which

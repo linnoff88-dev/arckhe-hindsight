@@ -7,7 +7,7 @@ relevant project memory before the session and retains the transcript after::
     hindsight-aider -m "fix the auth bug"   # recall uses the message as the query
     hindsight-aider src/app.py              # any aider args work
 
-Configure via ``~/.hindsight/aider.json`` or environment variables
+Configure via ``~/.arckhe-hindsight/aider.json`` or environment variables
 (``HINDSIGHT_API_TOKEN``, ``HINDSIGHT_AIDER_BANK_ID``, ...). The bank defaults to
 the git repo name, so memory follows the project.
 """

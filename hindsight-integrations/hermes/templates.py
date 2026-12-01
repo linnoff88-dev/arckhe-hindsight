@@ -18,7 +18,7 @@ logger = logging.getLogger(__name__)
 
 # Same file that powers hindsight.vectorize.io/templates.
 _DEFAULT_CATALOG_URL = (
-    "https://raw.githubusercontent.com/vectorize-io/hindsight/main/hindsight-docs/src/data/templates.json"
+    "https://raw.githubusercontent.com/vectorize-io/arckhe-hindsight/main/hindsight-docs/src/data/templates.json"
 )
 _HTTP_TIMEOUT = 15
 

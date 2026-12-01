@@ -61,11 +61,11 @@ Task completes ─ TaskComplete ──► retain(accumulated transcript + summar
 Task cancelled ─ TaskCancel ────► retain(partial transcript)
 ```
 
-Cline doesn't hand hooks a conversation transcript, so the integration accumulates each task's prompts in `~/.hindsight/cline/state/` and retains them at task end. Memories land in a single bank (`cline` by default).
+Cline doesn't hand hooks a conversation transcript, so the integration accumulates each task's prompts in `~/.arckhe-hindsight/cline/state/` and retains them at task end. Memories land in a single bank (`cline` by default).
 
 ## Configuration
 
-Defaults live in the installed `settings.json`; put personal overrides in `~/.hindsight/cline.json` (stable across reinstalls). Common keys:
+Defaults live in the installed `settings.json`; put personal overrides in `~/.arckhe-hindsight/cline.json` (stable across reinstalls). Common keys:
 
 | Setting             | Default                  | Description                                                       |
 | ------------------- | ------------------------ | ----------------------------------------------------------------- |

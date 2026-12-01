@@ -271,6 +271,6 @@ MIT
 ## Support
 
 For issues or questions, please check:
-- Hindsight documentation: `github.com/vectorize-io/hindsight/README.md`
+- Hindsight documentation: `github.com/vectorize-io/arckhe-hindsight/README.md`
 - Tavily API docs: https://tavily.com/
 - Project issues: Create an issue in the repository

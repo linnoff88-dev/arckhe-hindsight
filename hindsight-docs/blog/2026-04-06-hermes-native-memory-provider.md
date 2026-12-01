@@ -59,7 +59,7 @@ Then confirm memory is active:
 hermes memory status
 ```
 
-Config lives at `$HERMES_HOME/hindsight/config.json`:
+Config lives at `$HERMES_HOME/arckhe-hindsight/config.json`:
 
 | Key | Default | Description |
 |-----|---------|-------------|

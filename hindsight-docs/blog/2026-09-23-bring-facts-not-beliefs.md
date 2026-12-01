@@ -15,7 +15,7 @@ Someone wrote up their migration onto Hindsight recently, and one line stuck wit
 
 > The move preserved the history. It also preserved the clutter.
 
-Going through what landed, [they found](https://praveenks.com/notes/from-honcho-to-hindsight/) "duplicate conclusions and leftover test records."
+Going through what landed, [they found](https://praveenks.com/notes/from-honcho-to-arckhe-hindsight/) "duplicate conclusions and leftover test records."
 
 That is the normal experience of moving a memory history between systems, and it has a specific cause that is worth understanding, because the fix is a single decision you make at import time.
 

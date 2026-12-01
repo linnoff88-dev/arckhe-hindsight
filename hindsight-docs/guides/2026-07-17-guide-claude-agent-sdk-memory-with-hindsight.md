@@ -152,7 +152,7 @@ You can use either on its own or both together — the tools and hooks share the
 
 Memory is scoped by the `bank_id` you pass. Give each agent or user its own bank to keep their memory isolated, and reuse the same bank across sessions so memory persists over time.
 
-If you want to share a bank across several agents, point them at the same `bank_id`. For the full set of configuration options, see the [package README](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/claude-agent-sdk).
+If you want to share a bank across several agents, point them at the same `bank_id`. For the full set of configuration options, see the [package README](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/claude-agent-sdk).
 
 ## Verify that memory is working
 

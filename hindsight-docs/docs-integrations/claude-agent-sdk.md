@@ -52,4 +52,4 @@ async for msg in query(
 ## Learn More
 
 - [Claude Agent SDK cookbook recipe](/cookbook/recipes/claude-agent-sdk)
-- [Source on GitHub](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/claude-agent-sdk)
+- [Source on GitHub](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/claude-agent-sdk)

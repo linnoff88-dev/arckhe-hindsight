@@ -48,7 +48,7 @@ Session 2:
    docker run --rm -it --pull always -p 8888:8888 -p 9999:9999 \
      -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
      -e HINDSIGHT_API_LLM_MODEL=o3-mini \
-     -v $HOME/.hindsight-docker:/home/hindsight/.pg0 \
+     -v $HOME/.hindsight-docker:/home/arckhe-hindsight/.pg0 \
      ghcr.io/vectorize-io/hindsight:latest
    ```
 
@@ -232,5 +232,5 @@ pip install -r requirements.txt
 
 **Built with:**
 - [Pydantic AI](https://ai.pydantic.dev) - Type-safe AI agent framework
-- [hindsight-pydantic-ai](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/pydantic-ai) - Hindsight memory tools for Pydantic AI
+- [hindsight-pydantic-ai](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/pydantic-ai) - Hindsight memory tools for Pydantic AI
 - [Hindsight](https://github.com/vectorize-io/hindsight) - Long-term memory for AI agents

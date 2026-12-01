@@ -52,7 +52,7 @@ claude plugin install hindsight-memory
 }
 ```
 
-Save that as `~/.hindsight/claude-code.json`. If you prefer a local daemon, leave `hindsightApiUrl` empty and export an LLM provider key before launching Claude Code. For example:
+Save that as `~/.arckhe-hindsight/claude-code.json`. If you prefer a local daemon, leave `hindsightApiUrl` empty and export an LLM provider key before launching Claude Code. For example:
 
 ```bash
 export OPENAI_API_KEY="sk-your-key"
@@ -89,7 +89,7 @@ If the second run can answer with details from the first run, your setup is work
 
 ## Common mistakes
 
-- Installing the plugin but never creating `~/.hindsight/claude-code.json`, so the plugin has nowhere to connect
+- Installing the plugin but never creating `~/.arckhe-hindsight/claude-code.json`, so the plugin has nowhere to connect
 - Using one static bank across unrelated repos, which makes memory feel noisy instead of useful
 - Running local daemon mode without an LLM provider configured, which prevents retain from completing
 

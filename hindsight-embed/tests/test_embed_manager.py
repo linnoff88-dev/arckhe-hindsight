@@ -250,7 +250,7 @@ def test_register_profile_skips_when_no_api_keys():
     _register_profile must not call create_profile — which would rewrite the
     profile .env from an empty config.
 
-    Regression test for https://github.com/vectorize-io/hindsight/issues/894
+    Regression test for https://github.com/vectorize-io/arckhe-hindsight/issues/894
     """
     manager = DaemonEmbedManager()
     manager._profile_manager = MagicMock()

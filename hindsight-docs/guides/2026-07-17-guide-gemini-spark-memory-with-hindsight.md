@@ -38,13 +38,13 @@ Before you start, make sure you have:
 
 For Hindsight Cloud (recommended):
 
-1. Sign up at [vectorize.io/hindsight](https://vectorize.io/hindsight/) and create a memory bank.
+1. Sign up at [vectorize.io/hindsight](https://vectorize.io/arckhe-hindsight/) and create a memory bank.
 2. Copy your API key from the dashboard.
 
 For self-hosted Hindsight:
 
 1. Deploy a Hindsight instance and run the `hindsight-embed` MCP server pointed at it, exposed on a public HTTPS endpoint.
-2. Deploy the [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy), because Spark only speaks OAuth 2.1 to MCP servers.
+2. Deploy the [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy), because Spark only speaks OAuth 2.1 to MCP servers.
 
 ## Step 2: Register Hindsight in Spark
 

@@ -1,5 +1,5 @@
 """
-Regression tests for https://github.com/vectorize-io/hindsight/issues/3282
+Regression tests for https://github.com/vectorize-io/arckhe-hindsight/issues/3282
 
 When a replacement body for an existing ``document_id`` exceeds
 ``retain_batch_tokens``, ``retain_batch_async`` slices it into sub-batches

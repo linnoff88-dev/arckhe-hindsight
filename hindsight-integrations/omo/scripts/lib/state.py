@@ -1,7 +1,7 @@
 """File-based state persistence for OMO hooks.
 
 OMO hooks are ephemeral processes — state must be persisted to files.
-Uses ~/.hindsight/omo/state/ as the storage directory.
+Uses ~/.arckhe-hindsight/omo/state/ as the storage directory.
 """
 
 import json
@@ -17,7 +17,7 @@ else:
 
 def _state_dir() -> str:
     """Get the state directory, creating it if needed."""
-    # Prefer OMO's plugin data dir if available, else use ~/.hindsight/omo/state/
+    # Prefer OMO's plugin data dir if available, else use ~/.arckhe-hindsight/omo/state/
     plugin_data = os.environ.get("PLUGIN_DATA", "")
     if plugin_data:
         state_dir = os.path.join(plugin_data, "state")

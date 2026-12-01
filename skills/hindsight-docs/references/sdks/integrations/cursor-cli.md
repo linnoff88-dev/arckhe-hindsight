@@ -35,7 +35,7 @@ hindsight-cursor-cli install --api-url https://api.hindsight.vectorize.io --api-
 # Restart Cursor CLI — memory is live
 ```
 
-The installer copies the hook scripts to `~/.cursor/hooks/cursor-cli/`, writes `~/.cursor/hooks.json` (merged with any existing entries), and creates `~/.hindsight/cursor-cli.json` for your personal config.
+The installer copies the hook scripts to `~/.cursor/hooks/cursor-cli/`, writes `~/.cursor/hooks.json` (merged with any existing entries), and creates `~/.arckhe-hindsight/cursor-cli.json` for your personal config.
 
 **Self-hosting alternative** — connect to a local `hindsight-embed` daemon by omitting the flags:
 
@@ -86,7 +86,7 @@ On `stop` (and again on `sessionEnd`), the hook reads the session transcript, st
 
 ### 1. External API (recommended)
 
-Connect to a running Hindsight server (cloud or self-hosted) via `~/.hindsight/cursor-cli.json`:
+Connect to a running Hindsight server (cloud or self-hosted) via `~/.arckhe-hindsight/cursor-cli.json`:
 
 ```json
 {
@@ -107,13 +107,13 @@ Then leave `hindsightApiUrl` empty in your config and the plugin connects to `ht
 
 ## Configuration
 
-Default config ships in `~/.cursor/hooks/cursor-cli/settings.json`. For personal overrides that survive updates, create `~/.hindsight/cursor-cli.json`. Most settings can also be overridden via environment variable.
+Default config ships in `~/.cursor/hooks/cursor-cli/settings.json`. For personal overrides that survive updates, create `~/.arckhe-hindsight/cursor-cli.json`. Most settings can also be overridden via environment variable.
 
 **Loading order** (later entries win):
 
 1. Built-in defaults
 2. Plugin `settings.json` (at `~/.cursor/hooks/cursor-cli/settings.json`)
-3. User config (`~/.hindsight/cursor-cli.json`)
+3. User config (`~/.arckhe-hindsight/cursor-cli.json`)
 4. Environment variables
 
 ---
@@ -189,6 +189,6 @@ With this config, running Cursor in `~/projects/api` and `~/projects/frontend` s
 
 **No memories recalled**: Recall returns results only after something has been retained. Complete one Cursor session first, then start a new one.
 
-**Memory not being stored**: `retainEveryNTurns` defaults to `10` — the `stop` hook only fires a retain every 10 turns. While testing, add `"retainEveryNTurns": 1` to `~/.hindsight/cursor-cli.json`. The `sessionEnd` hook also forces a final retain when you close the session.
+**Memory not being stored**: `retainEveryNTurns` defaults to `10` — the `stop` hook only fires a retain every 10 turns. While testing, add `"retainEveryNTurns": 1` to `~/.arckhe-hindsight/cursor-cli.json`. The `sessionEnd` hook also forces a final retain when you close the session.
 
-**Debug mode**: Add `"debug": true` to `~/.hindsight/cursor-cli.json` to see what Hindsight is doing on each turn.
+**Debug mode**: Add `"debug": true` to `~/.arckhe-hindsight/cursor-cli.json` to see what Hindsight is doing on each turn.

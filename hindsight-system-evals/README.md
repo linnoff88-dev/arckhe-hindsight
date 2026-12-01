@@ -357,7 +357,7 @@ uv run run-amb --dataset locomo --split locomo10 -- --unit conv-26 --query-limit
 uv run run-amb --dataset longmemeval --split s -- --category single-session-user --query-limit 20
 uv run run-amb --dataset beam --split 100k --api-url https://api.dev.example
 
-cd "$(uv run python -c 'import os;print(os.path.expanduser("~/.cache/hindsight/amb"))')" && uv run amb splits --dataset locomo
+cd "$(uv run python -c 'import os;print(os.path.expanduser("~/.cache/arckhe-hindsight/amb"))')" && uv run amb splits --dataset locomo
 ```
 
 AMB tracks the ref in `AMB_REF` — `main`, so a fix merged in AMB reaches the next

@@ -34,7 +34,7 @@ docker run --rm -it --pull always -p 8888:8888 -p 9999:9999 \
   -e HINDSIGHT_API_LLM_PROVIDER=groq \
   -e HINDSIGHT_API_LLM_API_KEY=$GROQ_API_KEY \
   -e HINDSIGHT_API_LLM_MODEL="openai/gpt-oss-20b" \
-  -v $HOME/.hindsight-docker:/home/hindsight/.pg0 \
+  -v $HOME/.hindsight-docker:/home/arckhe-hindsight/.pg0 \
   ghcr.io/vectorize-io/hindsight:latest
 ```
 

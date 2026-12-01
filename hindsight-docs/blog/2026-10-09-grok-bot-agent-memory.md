@@ -151,14 +151,14 @@ A hook runs regardless of what the model thinks. A skill has to be noticed and c
 
 The marketplace listing is still in review, so for now this is a manual setup. Two paths.
 
-**In Grok Bot**, paste the [connect prompt](https://github.com/vectorize-io/hindsight/blob/main/hindsight-integrations/grok-bot/connect-prompt.md) to any Bot. It asks the Bot to add Hindsight as a custom connector, walks the OAuth sign-in, and then carries the same rules the skills carry: which bank to write to, when to recall, how to hand work to another Bot, and which tools never to call.
+**In Grok Bot**, paste the [connect prompt](https://github.com/vectorize-io/arckhe-hindsight/blob/main/hindsight-integrations/grok-bot/connect-prompt.md) to any Bot. It asks the Bot to add Hindsight as a custom connector, walks the OAuth sign-in, and then carries the same rules the skills carry: which bank to write to, when to recall, how to hand work to another Bot, and which tools never to call.
 
 **In Cursor**, copy the plugin into the local plugin folder and reload the window:
 
 ```bash
 git clone https://github.com/vectorize-io/hindsight
 mkdir -p ~/.cursor/plugins/local
-cp -r hindsight/hindsight-integrations/grok-bot ~/.cursor/plugins/local/hindsight
+cp -r arckhe-hindsight/hindsight-integrations/grok-bot ~/.cursor/plugins/local/hindsight
 ```
 
 Either way there is nothing to configure. The MCP endpoint is `https://api.hindsight.vectorize.io/mcp`, and the OAuth flow runs against it with discovery, dynamic client registration and PKCE. No API key.
@@ -222,7 +222,7 @@ Yes, if the endpoint is publicly reachable over HTTPS and supports OAuth 2.1 dis
 - [Your Paperclip Org Chart Has a Memory Boundary](https://hindsight.vectorize.io/blog/2026/10/05/paperclip-agent-memory) for the same question inside an agent org chart, where the boundary is configuration rather than convention.
 - [Give Every Hermes Bot Its Own Memory](https://hindsight.vectorize.io/blog/2026/08/18/hermes-bot-mode-memory) for the closest prior art on per-bot isolation.
 - [One Bank or Many? A Field Guide to Structuring Agent Memory](https://hindsight.vectorize.io/blog/2026/07/16/bank-strategy-agent-memory) for deciding what belongs in a separate bank in the first place.
-- [The integration itself](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/grok-bot) for the six skills, the manifests and the tests.
+- [The integration itself](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/grok-bot) for the six skills, the manifests and the tests.
 
 Most agent memory features are built so a product can remember you inside itself. That is useful and it is also where most of them stop.
 

@@ -22,11 +22,11 @@ git clone https://github.com/FlowiseAI/Flowise.git
 cd Flowise
 
 # Copy the three tool nodes
-cp -r /path/to/hindsight/hindsight-integrations/flowise/nodes/tools/Hindsight* \
+cp -r /path/to/arckhe-hindsight/hindsight-integrations/flowise/nodes/tools/Hindsight* \
   packages/components/nodes/tools/
 
 # Copy the credential class
-cp /path/to/hindsight/hindsight-integrations/flowise/credentials/HindsightApi.credential.ts \
+cp /path/to/arckhe-hindsight/hindsight-integrations/flowise/credentials/HindsightApi.credential.ts \
   packages/components/credentials/
 
 # Add the client dep
@@ -93,4 +93,4 @@ Tool input schema: `bankId`, `query`, optional `budget`.
 
 ## Source
 
-- GitHub: [`hindsight-integrations/flowise`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/flowise)
+- GitHub: [`hindsight-integrations/flowise`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/flowise)

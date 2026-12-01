@@ -79,7 +79,7 @@ export OPENAI_API_KEY=sk-xxx
 
 docker run -it --pull always --name hindsight --restart unless-stopped --shm-size=1g -p 8888:8888 -p 9999:9999 \
   -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
-  -v hindsight-data:/home/hindsight/.pg0 \
+  -v hindsight-data:/home/arckhe-hindsight/.pg0 \
   ghcr.io/vectorize-io/hindsight:latest
 ```
 
@@ -89,7 +89,7 @@ docker run -it --pull always --name hindsight --restart unless-stopped --shm-siz
 :::note Persisting data: named volume vs. host bind mount
 The container runs as a non-root user (UID 1000). The `hindsight-data` **named volume** above is recommended — Docker creates it owned by the container user, so it works with no extra setup.
 
-If you instead bind-mount a **host directory** (`-v $HOME/.hindsight-docker:/home/hindsight/.pg0`), that directory must be owned by UID 1000, or the embedded database fails to start with `Permission denied`:
+If you instead bind-mount a **host directory** (`-v $HOME/.hindsight-docker:/home/arckhe-hindsight/.pg0`), that directory must be owned by UID 1000, or the embedded database fails to start with `Permission denied`:
 
 ```bash
 sudo chown -R 1000:1000 $HOME/.hindsight-docker
@@ -121,12 +121,12 @@ Set `HINDSIGHT_API_WORKER_ID` to a stable value (e.g., `-e HINDSIGHT_API_WORKER_
 
 The slim image corresponds to the [`hindsight-api-slim`](#bare-metal-pip) pip package. See [Configuration](./configuration#embeddings) for external provider options.
 
-Neither image bundles llama.cpp, so the built-in `llamacpp` provider is not available in Docker. To run inference locally, start llama.cpp (or Ollama, LM Studio, vLLM) alongside Hindsight and point `HINDSIGHT_API_LLM_BASE_URL` at it — see [`docker/docker-compose/local-llm/`](https://github.com/vectorize-io/hindsight/tree/main/docker/docker-compose/local-llm) for a working compose file.
+Neither image bundles llama.cpp, so the built-in `llamacpp` provider is not available in Docker. To run inference locally, start llama.cpp (or Ollama, LM Studio, vLLM) alongside Hindsight and point `HINDSIGHT_API_LLM_BASE_URL` at it — see [`docker/docker-compose/local-llm/`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/docker/docker-compose/local-llm) for a working compose file.
 
 ### Bundling Custom Models in a Custom Image
 
 :::tip Production deployments with non-default local models
-If you use a non-default local embedder or reranker, bake the models into a custom image at build time rather than enabling the Helm `modelCache` PVC. See [`docker/docker-compose/custom-models/`](https://github.com/vectorize-io/hindsight/tree/main/docker/docker-compose/custom-models) for a runnable example.
+If you use a non-default local embedder or reranker, bake the models into a custom image at build time rather than enabling the Helm `modelCache` PVC. See [`docker/docker-compose/custom-models/`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/docker/docker-compose/custom-models) for a runnable example.
 :::
 
 ### Available Tags
@@ -152,7 +152,7 @@ Images are signed with [Cosign](https://docs.sigstore.dev/cosign/signing/overvie
 
 ```bash
 cosign verify ghcr.io/vectorize-io/hindsight:<tag> \
-  --certificate-identity-regexp '^https://github\.com/vectorize-io/hindsight/\.github/workflows/(sign-images|release)\.yml@.*' \
+  --certificate-identity-regexp '^https://github\.com/vectorize-io/arckhe-hindsight/\.github/workflows/(sign-images|release)\.yml@.*' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```
 
@@ -201,7 +201,7 @@ The chart deploys workers as a StatefulSet, so each pod gets a stable name (e.g.
 
 See [Services - Worker Service](./services#worker-service) for configuration details and architecture.
 
-See the [Helm chart values.yaml](https://github.com/vectorize-io/hindsight/tree/main/helm/hindsight/values.yaml) for all chart options.
+See the [Helm chart values.yaml](https://github.com/vectorize-io/arckhe-hindsight/tree/main/helm/arckhe-hindsight/values.yaml) for all chart options.
 
 ---
 
@@ -229,7 +229,7 @@ export HINDSIGHT_API_LLM_API_KEY=gsk_xxxxxxxxxxxx
 hindsight-api
 ```
 
-This creates a database in `~/.hindsight/data/` and starts the API on http://localhost:8888.
+This creates a database in `~/.arckhe-hindsight/data/` and starts the API on http://localhost:8888.
 
 ### Run with External PostgreSQL
 

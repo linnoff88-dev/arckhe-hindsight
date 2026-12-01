@@ -77,7 +77,7 @@ def make_memory(text, mem_type="experience", mentioned_at="2024-01-15"):
 
 
 def make_user_config(tmp_path, overrides=None):
-    """Write a ~/.hindsight/cursor-cli.json in tmp_path with test defaults."""
+    """Write a ~/.arckhe-hindsight/cursor-cli.json in tmp_path with test defaults."""
     hindsight_dir = tmp_path / ".hindsight"
     hindsight_dir.mkdir(exist_ok=True)
     config = {"retainEveryNTurns": 1}

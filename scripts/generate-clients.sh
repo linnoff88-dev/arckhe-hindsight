@@ -550,7 +550,7 @@ else
         -o /local/out \
         --package-name hindsight \
         --git-user-id vectorize-io \
-        --git-repo-id hindsight/hindsight-clients/go \
+        --git-repo-id arckhe-hindsight/hindsight-clients/go \
         --global-property apiDocs=false,apiTests=false,modelDocs=false,modelTests=false
 
     # Remove OpenAPI Generator boilerplate files

@@ -8,7 +8,7 @@
  *
  * Behavior (shared hook runtime, core/hook.ts): recall every prompt; reflect once per Claude
  * session on the first prompt and cache the outcome so later prompts recall only. Reflect
- * outcomes recorded in the diagnostic file. Config: the layered files (~/.hindsight/coding-agent.json
+ * outcomes recorded in the diagnostic file. Config: the layered files (~/.arckhe-hindsight/coding-agent.json
  * + nearest project file), harness name "claude-code".
  */
 import { runHarnessPrompt } from "./harness/hook-lifecycle";

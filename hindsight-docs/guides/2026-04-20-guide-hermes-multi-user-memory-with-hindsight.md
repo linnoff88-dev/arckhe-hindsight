@@ -58,7 +58,7 @@ If users can exist in multiple tenants, include the tenant. If you run staging a
 
 ### 2. Generate per-user Hermes config before launch
 
-Hermes stores Hindsight provider config in `~/.hermes/hindsight/config.json` by default. In a multi-user app, you can generate a session-specific config that sets `bank_id` for the current user:
+Hermes stores Hindsight provider config in `~/.hermes/arckhe-hindsight/config.json` by default. In a multi-user app, you can generate a session-specific config that sets `bank_id` for the current user:
 
 ```bash
 python - <<'PY'

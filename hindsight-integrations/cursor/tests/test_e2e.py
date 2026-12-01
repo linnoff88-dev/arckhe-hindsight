@@ -79,7 +79,7 @@ def hook_env(tmp_path):
 
     Critically:
       * ``HOME`` is redirected to ``tmp_path`` so the hook doesn't read the
-        developer's ``~/.hindsight/cursor.json`` mid-test.
+        developer's ``~/.arckhe-hindsight/cursor.json`` mid-test.
       * ``CURSOR_PLUGIN_DATA`` is set so the state files (``last_recall.json``,
         ``bank_missions.json``) land in tmp and don't pollute real state.
       * ``HINDSIGHT_API_URL`` overrides the empty-string default in

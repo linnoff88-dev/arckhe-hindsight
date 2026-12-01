@@ -11,7 +11,7 @@ hide_table_of_contents: true
 
 ![Hindsight now installs from the Hermes plugin catalog rather than shipping inside Hermes](/img/blog/migrate-hindsight-hermes.png)
 
-Until late September, Hindsight shipped inside [Hermes Agent](https://github.com/NousResearch/hermes-agent) as a bundled memory provider at `plugins/memory/hindsight/`. It does not any more. Nous Research moved every memory provider out of the Hermes core tree, and Hindsight was the first one out.
+Until late September, Hindsight shipped inside [Hermes Agent](https://github.com/NousResearch/hermes-agent) as a bundled memory provider at `plugins/memory/arckhe-hindsight/`. It does not any more. Nous Research moved every memory provider out of the Hermes core tree, and Hindsight was the first one out.
 
 Most of what you read about this will tell you how to migrate. That part is short, because Hermes does it for you. The more useful question is what is actually different now, and there is exactly one answer that matters.
 
@@ -34,7 +34,7 @@ Nothing about your memory moved. The plugin is the code that talks to Hindsight,
 | Thing | Still where it was |
 |---|---|
 | Provider setting | `memory.provider: hindsight` in `config.yaml` |
-| Plugin config | `~/.hermes/hindsight/config.json` |
+| Plugin config | `~/.hermes/arckhe-hindsight/config.json` |
 | API key | `~/.hermes/.env` |
 | Memory bank | Cloud, local daemon, or your own instance |
 | Tools | `hindsight_retain`, `hindsight_recall`, `hindsight_reflect` |
@@ -46,7 +46,7 @@ The migration itself is a plugin install, not a data operation. Run `hermes upda
   catalog (your memory.hindsight settings and data are unchanged).
 ```
 
-Afterwards the plugin sits in `~/.hermes/plugins/hindsight/` and your `config.yaml` picks up `plugins.enabled: [hindsight]`. If you have turned off `security.allow_lazy_installs`, Hermes will not install anything for you and logs a one-line instruction to run `hermes plugins install hindsight` yourself.
+Afterwards the plugin sits in `~/.hermes/plugins/arckhe-hindsight/` and your `config.yaml` picks up `plugins.enabled: [hindsight]`. If you have turned off `security.allow_lazy_installs`, Hermes will not install anything for you and logs a one-line instruction to run `hermes plugins install hindsight` yourself.
 
 ## What the plugin actually is
 
@@ -64,7 +64,7 @@ Same connector, three places for the memory to live. Which is also why the mode 
 
 ## Where the code lives now
 
-The bundled directory is gone from `hermes-agent`. The plugin lives in [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/hermes), maintained by the Hindsight team, and Hermes installs it from its plugin catalog.
+The bundled directory is gone from `hermes-agent`. The plugin lives in [vectorize-io/hindsight](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/hermes), maintained by the Hindsight team, and Hermes installs it from its plugin catalog.
 
 The catalog entry is the part worth understanding, because it is doing more work than it appears to. It does not point at our repository and track it. It pins a **specific commit** that Nous has reviewed. Your installed copy is that commit until the pin moves.
 
@@ -101,18 +101,18 @@ hermes plugins update hindsight
 For a version you choose and hold:
 
 ```bash
-hermes plugins install vectorize-io/hindsight/hindsight-integrations/hermes \
+hermes plugins install vectorize-io/arckhe-hindsight/hindsight-integrations/hermes \
   --force --ref <40-character-commit-sha>
 ```
 
-Replace the whole placeholder, angle brackets included. `--ref` takes a full 40-character SHA and rejects tag names, so take the SHA from the [release notes](https://github.com/vectorize-io/hindsight/releases) rather than typing a version number. A `--ref` install is marked pinned, and `plugins update` will deliberately refuse to move it.
+Replace the whole placeholder, angle brackets included. `--ref` takes a full 40-character SHA and rejects tag names, so take the SHA from the [release notes](https://github.com/vectorize-io/arckhe-hindsight/releases) rather than typing a version number. A `--ref` install is marked pinned, and `plugins update` will deliberately refuse to move it.
 
 ### Track our development branch
 
 For a fix before it reaches the catalog:
 
 ```bash
-hermes plugins install vectorize-io/hindsight/hindsight-integrations/hermes
+hermes plugins install vectorize-io/arckhe-hindsight/hindsight-integrations/hermes
 hermes plugins update hindsight
 ```
 
@@ -128,7 +128,7 @@ Installed from the source path rather than the catalog name, the same update com
 
 A memory provider living in someone else's tree moves at that tree's pace. A bug in the Hindsight connector had to be fixed by people whose project is an agent, not a memory system, and the fix reached you when Hermes next shipped. That is a slow path for code sitting in the hot loop of every turn your agent takes.
 
-Now the people who build the memory system maintain the thing that talks to it. Issues go to the [Hindsight repository](https://github.com/vectorize-io/hindsight/issues), we fix them there, and they ship on the next pin rather than on an unrelated release.
+Now the people who build the memory system maintain the thing that talks to it. Issues go to the [Hindsight repository](https://github.com/vectorize-io/arckhe-hindsight/issues), we fix them there, and they ship on the next pin rather than on an unrelated release.
 
 You also get the three-way choice above, which did not exist when the provider was bundled. If a fix matters enough, you can run it the day it lands instead of waiting; if stability matters more, you can hold a commit and know nothing will move it. Neither was available when your memory layer shipped on someone else's release train.
 
@@ -151,7 +151,7 @@ Note also that `plugins install` prompts before enabling. Pass `--enable` or `--
 
 Unrelated to the move, but it landed close enough to be confused with it: `recall_types` now defaults to **observations only**, where it previously returned all three fact types.
 
-Observations are the consolidated layer — deduplicated beliefs with proof counts, rather than the individual facts underneath them. For per-turn context injection they are denser per token. If you want the old behaviour, set `"recall_types": "observation,world,experience"` in `~/.hermes/hindsight/config.json`. It governs both auto-recall and the `hindsight_recall` tool.
+Observations are the consolidated layer — deduplicated beliefs with proof counts, rather than the individual facts underneath them. For per-turn context injection they are denser per token. If you want the old behaviour, set `"recall_types": "observation,world,experience"` in `~/.hermes/arckhe-hindsight/config.json`. It governs both auto-recall and the `hindsight_recall` tool.
 
 ## If something looks wrong
 
@@ -187,7 +187,7 @@ Not once you update past the removal. While both existed the bundled copy won, b
 `hermes plugins list` shows the installed version and flags `update_available`. `~/.hermes/plugins/.install-metadata.json` shows the resolved commit and whether you are pinned, which is what actually decides whether `plugins update` will move you.
 
 **Where do I report a bug now?**
-The [Hindsight repository](https://github.com/vectorize-io/hindsight/issues).
+The [Hindsight repository](https://github.com/vectorize-io/arckhe-hindsight/issues).
 
 ## Learn more
 

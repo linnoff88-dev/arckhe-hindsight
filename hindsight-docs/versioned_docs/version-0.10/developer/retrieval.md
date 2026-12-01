@@ -64,7 +64,7 @@ No single search method handles all these well. Hindsight runs **four complement
 | `pg_search` | ParadeDB `pg_search` extension, configurable tokenizer (e.g. `jieba`, `chinese_compatible`, `ngram`) via `HINDSIGHT_API_TEXT_SEARCH_EXTENSION_PG_SEARCH_TOKENIZER` | Yes |
 
 If you need true BM25 ranking on a horizontally scaled Postgres (Citus) cluster,
-`pg_search` is the only option. See the [`pg_search` docker-compose example](https://github.com/vectorize-io/hindsight/tree/main/docker/docker-compose/pg_search).
+`pg_search` is the only option. See the [`pg_search` docker-compose example](https://github.com/vectorize-io/arckhe-hindsight/tree/main/docker/docker-compose/pg_search).
 
 ---
 

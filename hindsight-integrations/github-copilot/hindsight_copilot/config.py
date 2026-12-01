@@ -1,6 +1,6 @@
 """Configuration for the Hindsight GitHub Copilot integration.
 
-Settings layer (later wins): built-in defaults -> ``~/.hindsight/copilot.json``
+Settings layer (later wins): built-in defaults -> ``~/.arckhe-hindsight/copilot.json``
 -> environment variables. Resolved into a typed :class:`CopilotConfig`.
 
 The integration is configuration-only: it wires the Hindsight MCP server into

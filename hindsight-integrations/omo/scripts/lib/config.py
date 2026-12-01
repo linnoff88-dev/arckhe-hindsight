@@ -104,7 +104,7 @@ def load_config() -> dict:
     Loading order (later entries win):
       1. Built-in defaults (cloud URL pre-set)
       2. Plugin default settings.json  (PLUGIN_ROOT/settings.json)
-      3. User config                   (~/.hindsight/omo.json)
+      3. User config                   (~/.arckhe-hindsight/omo.json)
       4. Environment variable overrides
     """
     config = dict(DEFAULTS)

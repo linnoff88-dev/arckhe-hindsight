@@ -3339,12 +3339,12 @@ class HindsightConfig:
     log_level: str
     workers: int
     access_log: bool
-    daemon_log: str | None  # None = ~/.hindsight/daemon.log
+    daemon_log: str | None  # None = ~/.arckhe-hindsight/daemon.log
     profile: str | None  # Raw JSON; parsed by hindsight_api.profiling
     mcp_auth_token: str | None
     file_storage_extension: str | None  # "module.path:ClassName"
     backpressure_defer_seconds: int
-    xai_oauth_token_path: str | None  # None = ~/.hindsight/xai_oauth.json
+    xai_oauth_token_path: str | None  # None = ~/.arckhe-hindsight/xai_oauth.json
     xai_oauth_client_id: str
     xai_oauth_scope: str
     xai_oauth_refresh_timeout_seconds: float

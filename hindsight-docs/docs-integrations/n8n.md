@@ -90,4 +90,4 @@ Get an LLM-synthesized answer over the bank. Returns `text`.
 ## Source
 
 - npm: [`@vectorize-io/n8n-nodes-hindsight`](https://www.npmjs.com/package/@vectorize-io/n8n-nodes-hindsight)
-- GitHub: [`hindsight-integrations/n8n`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/n8n)
+- GitHub: [`hindsight-integrations/n8n`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/n8n)

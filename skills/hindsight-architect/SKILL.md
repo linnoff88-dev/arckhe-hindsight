@@ -43,9 +43,9 @@ if [ "$_DEPLOY_MODE" = "unknown" ]; then
 fi
 
 # 2. Global CLI config (less specific than project)
-if [ "$_DEPLOY_MODE" = "unknown" ] && [ -f ~/.hindsight/config ]; then
+if [ "$_DEPLOY_MODE" = "unknown" ] && [ -f ~/.arckhe-hindsight/config ]; then
   _HS_CONFIGURED="yes"
-  if grep -q "api.hindsight.vectorize.io" ~/.hindsight/config 2>/dev/null; then
+  if grep -q "api.hindsight.vectorize.io" ~/.arckhe-hindsight/config 2>/dev/null; then
     _DEPLOY_MODE="cloud"
   else
     _DEPLOY_MODE="self-hosted"

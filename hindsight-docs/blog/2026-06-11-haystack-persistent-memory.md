@@ -189,5 +189,5 @@ Self-hosting works the same way once you point `base_url` at your local instance
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
 - **Integration docs:** [Haystack + Hindsight](/sdks/integrations/haystack)
-- **Source:** [`vectorize-io/hindsight/hindsight-integrations/haystack`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/haystack)
+- **Source:** [`vectorize-io/arckhe-hindsight/hindsight-integrations/haystack`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/haystack)
 - **Hindsight API reference:** [API quickstart](/developer/api/quickstart)

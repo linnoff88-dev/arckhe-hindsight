@@ -22,7 +22,7 @@ Hindsight is not in the Grok Bot or Cursor marketplace yet. Set it up by hand un
 
 ### Grok Bot
 
-Paste [`connect-prompt.md`](https://github.com/vectorize-io/hindsight/blob/main/hindsight-integrations/grok-bot/connect-prompt.md) to any Bot. It tells the Bot to add Hindsight as a custom connector, walks it through the OAuth sign-in, and then carries the same rules the skills carry: which bank to write to, when to recall, how to hand work to another Bot, and which tools never to call.
+Paste [`connect-prompt.md`](https://github.com/vectorize-io/arckhe-hindsight/blob/main/hindsight-integrations/grok-bot/connect-prompt.md) to any Bot. It tells the Bot to add Hindsight as a custom connector, walks it through the OAuth sign-in, and then carries the same rules the skills carry: which bank to write to, when to recall, how to hand work to another Bot, and which tools never to call.
 
 Name the Bot first. Its name becomes its bank id, so a Bot still called "Grok Bot" is asked for a name before setup continues.
 
@@ -33,7 +33,7 @@ Copy the plugin into Cursor's local plugin folder, then reload:
 ```bash
 git clone https://github.com/vectorize-io/hindsight
 mkdir -p ~/.cursor/plugins/local
-cp -r hindsight/hindsight-integrations/grok-bot ~/.cursor/plugins/local/hindsight
+cp -r arckhe-hindsight/hindsight-integrations/grok-bot ~/.cursor/plugins/local/hindsight
 ```
 
 Restart Cursor, or run **Developer: Reload Window**.
@@ -66,7 +66,7 @@ The skills never call `delete_bank`, `clear_memories`, `invalidate_memory`, `del
 
 ## Self-Hosted Hindsight
 
-Grok Bot needs a public HTTPS MCP endpoint with OAuth 2.1 discovery and dynamic client registration. Put the [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy) in front of your instance, check it with the [Meta Muse integration's](./meta-muse) preflight tool (Grok Bot connects the same way), then change the `url` in the plugin's `mcp.json`.
+Grok Bot needs a public HTTPS MCP endpoint with OAuth 2.1 discovery and dynamic client registration. Put the [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy) in front of your instance, check it with the [Meta Muse integration's](./meta-muse) preflight tool (Grok Bot connects the same way), then change the `url` in the plugin's `mcp.json`.
 
 ## Verifying Setup
 

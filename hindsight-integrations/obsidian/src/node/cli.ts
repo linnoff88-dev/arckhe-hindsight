@@ -64,7 +64,7 @@ Options:
                         Observation consolidation: combined, shared, per_tag,
                         or all_combinations (default: server behavior)
   --index <file>        Sync-index JSON path (default: a per-target file under
-                        ~/.hindsight/obsidian/, scoped to bank + API + vault)
+                        ~/.arckhe-hindsight/obsidian/, scoped to bank + API + vault)
   --watch               Keep running and sync changes as they happen
   --help                Show this help
 `;

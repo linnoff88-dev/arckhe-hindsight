@@ -3,7 +3,7 @@
 
 Local, long term memory for [OpenClaw](https://openclaw.ai) agents using [Hindsight](https://vectorize.io/hindsight).
 
-This plugin integrates [hindsight-embed](https://vectorize.io/hindsight/cli), a standalone daemon that bundles Hindsight's memory engine (API + PostgreSQL) into a single command. Everything runs locally on your machine, reuses the LLM you're already paying for, and costs nothing extra.
+This plugin integrates [hindsight-embed](https://vectorize.io/arckhe-hindsight/cli), a standalone daemon that bundles Hindsight's memory engine (API + PostgreSQL) into a single command. Everything runs locally on your machine, reuses the LLM you're already paying for, and costs nothing extra.
 
 [View Changelog →](../../changelog/integrations/openclaw.md)
 
@@ -399,7 +399,7 @@ If you see daemon startup messages instead, verify your configuration is correct
 View the daemon config that was written by the plugin:
 
 ```bash
-cat ~/.hindsight/profiles/openclaw.env
+cat ~/.arckhe-hindsight/profiles/openclaw.env
 ```
 
 This shows the LLM provider, model, port, and other settings the daemon is using.
@@ -411,7 +411,7 @@ This shows the LLM provider, model, port, and other settings the daemon is using
 uvx hindsight-embed@latest -p openclaw daemon status
 
 # View daemon logs
-tail -f ~/.hindsight/profiles/openclaw.log
+tail -f ~/.arckhe-hindsight/profiles/openclaw.log
 ```
 
 ### Query Memories
@@ -481,10 +481,10 @@ openclaw plugins install @vectorize-io/hindsight-openclaw
 uvx hindsight-embed@latest -p openclaw daemon status
 
 # View logs for errors
-tail -f ~/.hindsight/profiles/openclaw.log
+tail -f ~/.arckhe-hindsight/profiles/openclaw.log
 
 # Check configuration
-cat ~/.hindsight/profiles/openclaw.env
+cat ~/.arckhe-hindsight/profiles/openclaw.env
 
 # List all profiles
 uvx hindsight-embed@latest profile list

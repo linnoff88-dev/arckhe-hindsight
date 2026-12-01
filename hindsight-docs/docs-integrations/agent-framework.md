@@ -61,4 +61,4 @@ hindsight-api  # http://localhost:8888
 HindsightProvider(bank_id="user-123", hindsight_api_url="http://localhost:8888")
 ```
 
-See the [integration source](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/agent-framework) for full details.
+See the [integration source](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/agent-framework) for full details.

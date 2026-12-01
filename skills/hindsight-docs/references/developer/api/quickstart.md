@@ -31,7 +31,7 @@ export OPENAI_API_KEY=sk-xxx
 
 docker run -it --pull always --name hindsight --restart unless-stopped --shm-size=1g -p 8888:8888 -p 9999:9999 \
   -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
-  -v $HOME/.hindsight-docker:/home/hindsight/.pg0 \
+  -v $HOME/.hindsight-docker:/home/arckhe-hindsight/.pg0 \
   ghcr.io/vectorize-io/hindsight:latest
 ```
 
@@ -113,7 +113,7 @@ hindsight memory reflect my-bank "Tell me about Alice"
 ### Go
 
 ```bash
-go get github.com/vectorize-io/hindsight/hindsight-clients/go
+go get github.com/vectorize-io/arckhe-hindsight/hindsight-clients/go
 ```
 
 ```go

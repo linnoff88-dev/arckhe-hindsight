@@ -14,7 +14,7 @@ You have persistent memory via a **self-hosted Hindsight server**. This memory b
 Before using memory commands, verify the Hindsight CLI is configured:
 
 ```bash
-cat ~/.hindsight/config
+cat ~/.arckhe-hindsight/config
 ```
 
 **If the file doesn't exist or is missing credentials**, help the user set it up:
@@ -30,11 +30,11 @@ cat ~/.hindsight/config
 
    ```bash
    mkdir -p ~/.hindsight
-   cat > ~/.hindsight/config << 'EOF'
+   cat > ~/.arckhe-hindsight/config << 'EOF'
    api_url = "<user's server URL>"
    api_key = "<user's API key>"
    EOF
-   chmod 600 ~/.hindsight/config
+   chmod 600 ~/.arckhe-hindsight/config
    ```
 
 3. **Get the bank ID** - ask the user for their bank ID (e.g., `team-myproject`)

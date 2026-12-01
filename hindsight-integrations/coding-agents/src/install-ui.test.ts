@@ -57,7 +57,7 @@ describe("installer UI renderer", () => {
     expect(claudeAt).toBeLessThan(skillAt);
     expect(skillAt).toBeLessThan(codexAt);
     expect(out).toMatch(/└ {2}✓ Installed 2 agents in \d+\.\ds/);
-    expect(out).toContain("~/.hindsight/coding-agent.json");
+    expect(out).toContain("~/.arckhe-hindsight/coding-agent.json");
   });
 
   it("renders the server-setup step as a group but does not count it as an agent", () => {
@@ -66,7 +66,7 @@ describe("installer UI renderer", () => {
     ui.log(
       "\nWhere should memory live?\n  1) Hindsight Cloud\n  2) Self-hosted\n  3) Local daemon\n"
     );
-    ui.log("server: daemon (/home/u/.hindsight/coding-agent.json)");
+    ui.log("server: daemon (/home/u/.arckhe-hindsight/coding-agent.json)");
     ui.log("codex: hooks merged into /home/u/.codex/hooks.json");
     ui.outro(0);
     const out = lines.join("\n");
@@ -74,7 +74,7 @@ describe("installer UI renderer", () => {
     expect(out).toContain("○ Where should memory live?");
     expect(out).toContain("│    1) Hindsight Cloud");
     expect(out).toContain("◇  server");
-    expect(out).toContain("✓ daemon (~/.hindsight/coding-agent.json)");
+    expect(out).toContain("✓ daemon (~/.arckhe-hindsight/coding-agent.json)");
     expect(out).toMatch(/Installed 1 agent in/); // codex only — server is a step, not an agent
   });
 

@@ -8,7 +8,7 @@ connection modes:
   2. Existing local server — user already has hindsight running
   3. Auto-managed daemon — integration starts/stops hindsight-embed
 
-Daemon state is tracked via files in ~/.hindsight/copilot-cli/state/.
+Daemon state is tracked via files in ~/.arckhe-hindsight/copilot-cli/state/.
 """
 
 import os

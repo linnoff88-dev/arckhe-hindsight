@@ -1,5 +1,5 @@
 """
-Reproduction for https://github.com/vectorize-io/hindsight/issues/1838
+Reproduction for https://github.com/vectorize-io/arckhe-hindsight/issues/1838
 
 Replacing an existing document by retaining new content with the same
 ``document_id`` can leave the stored document body partial/truncated when

@@ -245,5 +245,5 @@ The split between semantic and infrastructure inputs is the part worth copying e
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
 - **Integration docs:** [Vercel AI SDK + Hindsight](/sdks/integrations/ai-sdk)
-- **Source:** [vectorize-io/hindsight/hindsight-integrations/ai-sdk](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/ai-sdk)
+- **Source:** [vectorize-io/arckhe-hindsight/hindsight-integrations/ai-sdk](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/ai-sdk)
 - **Reflect, explained:** [Mental models and hierarchical retrieval](https://hindsight.vectorize.io/blog/2026/06/05/mental-models-deep-dive)

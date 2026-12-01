@@ -37,7 +37,7 @@ check_pg0_data_integrity() {
         echo "⚠️  WARNING: pg0 data directory exists at $pg0_data_dir but no PG_VERSION found."
         echo "   This may indicate data corruption or an incomplete previous shutdown."
         echo "   If you see all migrations running from scratch after this, your data may have been lost."
-        echo "   See: https://github.com/vectorize-io/hindsight/issues/675"
+        echo "   See: https://github.com/vectorize-io/arckhe-hindsight/issues/675"
     fi
 
     return 0
@@ -47,7 +47,7 @@ check_pg0_data_integrity() {
 # Embedded pg0 writability pre-check (#1483)
 #
 # The container runs as the unprivileged `hindsight` user (UID 1000). When the
-# pg0 data directory is a host bind mount (e.g. `-v $HOME/dir:/home/hindsight/.pg0`)
+# pg0 data directory is a host bind mount (e.g. `-v $HOME/dir:/home/arckhe-hindsight/.pg0`)
 # that is not owned by UID 1000 — the default on macOS Docker Desktop and most
 # non-1000 Linux hosts — pg0 fails with the opaque "Permission denied (os error
 # 13)". We cannot chown it ourselves without root (and the image is deliberately
@@ -77,7 +77,7 @@ check_pg0_writable() {
     echo "   Hindsight runs rootless and cannot fix this for you. Choose one:"
     echo ""
     echo "   • Recommended — use a Docker named volume (auto-owned by the container):"
-    echo "       -v hindsight-data:/home/hindsight/.pg0"
+    echo "       -v hindsight-data:/home/arckhe-hindsight/.pg0"
     echo ""
     echo "   • Or keep the host path and chown it to the container user (UID 1000):"
     echo "       sudo chown -R 1000:1000 <host-directory>"
@@ -86,7 +86,7 @@ check_pg0_writable() {
     echo "   UID 1000, and any other UID has no /etc/passwd entry, which crashes"
     echo "   startup with \"getpwuid(): uid not found\"."
     echo ""
-    echo "   See https://github.com/vectorize-io/hindsight/issues/1483"
+    echo "   See https://github.com/vectorize-io/arckhe-hindsight/issues/1483"
     return 1
 }
 
@@ -202,7 +202,7 @@ resolve_cp_hostname() {
     echo "ℹ️  HINDSIGHT_CP_HOSTNAME=${requested} binds correctly but makes the control"
     echo "   plane redirect every page to itself, so it is being bound as 'localhost'"
     echo "   with --dns-result-order=${family}. Same address, same family, working UI."
-    echo "   See https://github.com/vectorize-io/hindsight/issues/1926"
+    echo "   See https://github.com/vectorize-io/arckhe-hindsight/issues/1926"
 }
 
 if [ "${HINDSIGHT_START_ALL_SOURCE_ONLY:-false}" = "true" ]; then

@@ -1,4 +1,4 @@
-"""Regression test for https://github.com/vectorize-io/hindsight/issues/2301
+"""Regression test for https://github.com/vectorize-io/arckhe-hindsight/issues/2301
 
 Raising ``HINDSIGHT_API_RETAIN_STRUCTURED_CHUNK_SIZE`` above
 ``HINDSIGHT_API_RETAIN_CHUNK_SIZE`` and retaining a JSONL/conversation document

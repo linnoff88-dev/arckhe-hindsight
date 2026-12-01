@@ -251,7 +251,7 @@ def _project_name(root: Path | None) -> str:
 
 
 def _discover_cwd_bank_id(start_dir: str, root: Path | None, trusted_dirs: List[str]) -> str | None:
-    """``bank_id`` from the nearest ``.hindsight/config.toml`` inside a trusted repository.
+    """``bank_id`` from the nearest ``.arckhe-hindsight/config.toml`` inside a trusted repository.
 
     A repository can carry this file to name its bank, but a cloned repository is not
     trusted by default: the file is read only when *root* itself lies inside one of

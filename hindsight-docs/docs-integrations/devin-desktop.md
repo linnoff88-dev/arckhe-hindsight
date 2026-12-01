@@ -45,4 +45,4 @@ Use a [Hindsight Cloud](https://hindsight.vectorize.io) key, or point at a self-
 
 Recall and retain run through MCP tools the agent calls, guided by the always-on rule. This makes recall query-time precise (no lag), with the tradeoff that it relies on the agent following the "recall first" instruction rather than the editor enforcing it.
 
-See the [package README](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/devin-desktop) for full configuration options.
+See the [package README](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/devin-desktop) for full configuration options.

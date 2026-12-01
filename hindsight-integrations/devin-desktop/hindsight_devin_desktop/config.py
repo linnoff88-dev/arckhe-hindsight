@@ -2,7 +2,7 @@
 
 Devin Desktop is the editor formerly known as Windsurf (Codeium).
 
-Settings layer (later wins): built-in defaults -> ``~/.hindsight/devin-desktop.json``
+Settings layer (later wins): built-in defaults -> ``~/.arckhe-hindsight/devin-desktop.json``
 -> environment variables. Resolved into a typed :class:`DevinDesktopConfig`.
 
 Memory is split into two banks (see :mod:`hindsight_devin_desktop.cli`):

@@ -76,7 +76,7 @@ function makeCtx(): InstallCtx & {
     dcodePlugin: vi.fn(() => true),
     // Stubbed like the CLI seams above, so the suite never depends on the Node running it.
     nodeSqlite: vi.fn(() => true),
-    // Never let a developer's real ~/.hindsight/claude-code.json steer the tests.
+    // Never let a developer's real ~/.arckhe-hindsight/claude-code.json steer the tests.
     readLegacy: () => undefined,
   };
 }
@@ -281,7 +281,7 @@ describe("kimi-code installer", () => {
   it("registers a stdio MCP server that needs no bearer-token env var", () => {
     // A hand-written http entry needs HINDSIGHT_API_KEY exported into Kimi's environment, or it
     // 401s and the tools never appear. Ours is the packaged stdio server, which reads endpoint and
-    // token from ~/.hindsight/coding-agent.json — and it overwrites such an entry.
+    // token from ~/.arckhe-hindsight/coding-agent.json — and it overwrites such an entry.
     const ctx = makeCtx();
     const mcpPath = join(ctx.home, ".kimi-code", "mcp.json");
     mkdirSync(dirname(mcpPath), { recursive: true });
@@ -1435,7 +1435,7 @@ describe("dsh installer", () => {
     run(["install", "dsh"], ctx);
     const patch = readFileSync(patchPath(ctx), "utf8");
     expect(patch).toContain("provider: deepseek");
-    expect(patch.match(/- id: hindsight/g)).toHaveLength(1);
+    expect(patch.match(/- id: arckhe-hindsight/g)).toHaveLength(1);
   });
 
   it("uninstall leaves a valid empty patch list rather than an unparsable file", () => {
@@ -1459,7 +1459,7 @@ describe("dsh installer", () => {
     expect(patch).not.toContain("[]");
     // Nothing precedes our block: the file opens on our marker, not on a stray `[]` document.
     expect(patch.trim().startsWith("# HINDSIGHT_CODING_AGENTS_DSH_START")).toBe(true);
-    expect(patch.match(/- id: hindsight/g)).toHaveLength(1);
+    expect(patch.match(/- id: arckhe-hindsight/g)).toHaveLength(1);
   });
 
   it("repairs a home layer an earlier version already corrupted with a leading `[]`", () => {
@@ -1472,7 +1472,7 @@ describe("dsh installer", () => {
     // A re-install is the documented repair for a moved package, so it has to heal this too —
     // otherwise the machine stays unbootable with no way out but hand-editing the file.
     expect(patch).not.toContain("[]");
-    expect(patch.match(/- id: hindsight/g)).toHaveLength(1);
+    expect(patch.match(/- id: arckhe-hindsight/g)).toHaveLength(1);
   });
 
   it("uninstall keeps the user's own patches", () => {
@@ -3025,7 +3025,7 @@ describe("server setup", () => {
       serverMode: "self-hosted" as const,
       apiUrl: "http://legacy:8888",
       apiToken: "tok",
-      source: "/home/u/.hindsight/claude-code.json",
+      source: "/home/u/.arckhe-hindsight/claude-code.json",
     });
     const logs: string[] = [];
     ctx.log = (m) => logs.push(m);

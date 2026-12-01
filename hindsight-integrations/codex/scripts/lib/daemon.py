@@ -5,7 +5,7 @@ Manages three connection modes:
   2. Existing local server — user already has hindsight running
   3. Auto-managed daemon — plugin starts/stops hindsight-embed
 
-Daemon state is tracked via files in ~/.hindsight/codex/state/.
+Daemon state is tracked via files in ~/.arckhe-hindsight/codex/state/.
 """
 
 import os

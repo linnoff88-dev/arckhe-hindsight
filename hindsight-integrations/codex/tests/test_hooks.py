@@ -4,7 +4,7 @@ Mocks the Codex hook runtime:
   - stdin  → io.StringIO(json.dumps(hook_input))
   - stdout → io.StringIO() captured for assertions
   - urllib.request.urlopen → fake HTTP responses
-  - HOME → tmp_path (isolates ~/.hindsight/codex.json and state)
+  - HOME → tmp_path (isolates ~/.arckhe-hindsight/codex.json and state)
 """
 
 import importlib
@@ -26,7 +26,7 @@ from conftest import FakeHTTPResponse, make_hook_input, make_memory, make_transc
 
 def _run_hook(module_name, hook_input, monkeypatch, tmp_path, urlopen_side_effect=None, user_config=None):
     """Import and run a hook script's main() with mocked stdin/stdout/HTTP."""
-    # Isolate HOME so ~/.hindsight/codex.json and state land in tmp_path
+    # Isolate HOME so ~/.arckhe-hindsight/codex.json and state land in tmp_path
     monkeypatch.setenv("HOME", str(tmp_path))
 
     # Strip real HINDSIGHT_* env vars

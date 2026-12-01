@@ -52,7 +52,7 @@ describe("loadConfig", () => {
   it("does not read debug from the environment (config-only)", () => {
     // `debug` is intentionally NOT an env override — env vars are unreliable to
     // set for OpenCode's plugin runtime (notably on Windows). It must come from
-    // plugin options or ~/.hindsight/opencode.json.
+    // plugin options or ~/.arckhe-hindsight/opencode.json.
     process.env.HINDSIGHT_DEBUG = "true";
     expect(loadConfig().debug).toBe(false);
     expect(loadConfig({ debug: true }).debug).toBe(true);

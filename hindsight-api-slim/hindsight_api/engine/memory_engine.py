@@ -5849,7 +5849,7 @@ class MemoryEngine(MemoryEngineInterface):
         # default here is race-free, keeps the loads fully parallel, and converges on
         # the float32 inference state a healthy boot already reaches. torch is only
         # imported (in sys.modules) if a local provider actually loaded a model.
-        # See https://github.com/vectorize-io/hindsight/issues/2162.
+        # See https://github.com/vectorize-io/arckhe-hindsight/issues/2162.
         torch_mod = sys.modules.get("torch")
         if torch_mod is not None and torch_mod.get_default_dtype() != torch_mod.float32:
             logger.warning(

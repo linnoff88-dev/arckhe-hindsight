@@ -55,7 +55,7 @@ export HINDSIGHT_EMBED_LLM_MODEL=gpt-4o-mini
 hindsight-embed configure
 ```
 
-Configuration is saved to `~/.hindsight/embed`:
+Configuration is saved to `~/.arckhe-hindsight/embed`:
 
 ```bash
 HINDSIGHT_EMBED_LLM_PROVIDER=openai
@@ -210,7 +210,7 @@ hindsight-embed daemon logs -f
 Common issues:
 - **Missing API key**: Set `HINDSIGHT_EMBED_LLM_API_KEY`
 - **Port conflict**: Another service using port 8888
-- **Permissions**: Check `~/.hindsight/` directory permissions
+- **Permissions**: Check `~/.arckhe-hindsight/` directory permissions
 
 ### Daemon Exits Immediately
 
@@ -226,7 +226,7 @@ hindsight-embed daemon status
 
 ```bash
 # Remove config file and reconfigure
-rm ~/.hindsight/embed
+rm ~/.arckhe-hindsight/embed
 hindsight-embed configure
 ```
 

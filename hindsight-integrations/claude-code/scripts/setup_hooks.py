@@ -14,7 +14,7 @@ import os
 import sys
 
 SETTINGS_PATH = os.path.expanduser("~/.claude/settings.json")
-USER_CONFIG_PATH = os.path.expanduser("~/.hindsight/claude-code.json")
+USER_CONFIG_PATH = os.path.expanduser("~/.arckhe-hindsight/claude-code.json")
 
 # Default hook timeout for UserPromptSubmit (auto-recall).
 # Raised from 12s to 45s — the hooks.json shipped with the plugin also
@@ -56,7 +56,7 @@ def _recall_timeout() -> int:
 
 def find_plugin_root() -> str:
     """Locate the installed hindsight-memory plugin cache directory."""
-    cache_base = os.path.expanduser("~/.claude/plugins/cache/hindsight/hindsight-memory")
+    cache_base = os.path.expanduser("~/.claude/plugins/cache/arckhe-hindsight/hindsight-memory")
     if not os.path.isdir(cache_base):
         raise RuntimeError(
             "hindsight-memory plugin not found. "

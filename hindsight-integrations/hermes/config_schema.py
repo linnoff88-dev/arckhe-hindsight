@@ -80,7 +80,7 @@ CONFIG_SCHEMA = ProviderConfigSchema(
             kind=KIND_TEXT,
             default="",
             inline=True,
-            description="Folders whose git repositories may choose their own bank with a .hindsight/config.toml (comma-separated). Empty = repository config files are ignored.",
+            description="Folders whose git repositories may choose their own bank with a .arckhe-hindsight/config.toml (comma-separated). Empty = repository config files are ignored.",
         ),
         ProviderField(
             key="recall_budget",

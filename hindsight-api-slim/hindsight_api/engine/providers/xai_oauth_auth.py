@@ -21,7 +21,7 @@ request path can reach it.
 
 Store
 -----
-``~/.hindsight/xai_oauth.json`` by default (the directory ``daemon.py`` and
+``~/.arckhe-hindsight/xai_oauth.json`` by default (the directory ``daemon.py`` and
 ``llamacpp_llm.py`` already use), overridable with
 ``HINDSIGHT_API_XAI_OAUTH_TOKEN_PATH``. It holds the access token, the refresh
 token, ``expires_at``, ``obtained_at``, the granted scope, and the discovered

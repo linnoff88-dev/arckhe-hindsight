@@ -31,7 +31,7 @@ NOTICE = (
     "Your Hindsight server and token carry over automatically; past conversations are re-imported "
     "from\n"
     'local transcripts. Silence this with "upgradeNotice": false in '
-    "~/.hindsight/claude-code.json"
+    "~/.arckhe-hindsight/claude-code.json"
 )
 
 

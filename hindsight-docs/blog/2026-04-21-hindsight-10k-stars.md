@@ -110,7 +110,7 @@ Similarly, another team captured what many organizations are experiencing:
 And this from a developer who finally solved a problem that's haunted every agent system:
 
 > "Hindsight is the best thing since ChatGPT—my agents have been cured from amnesia for once."  
-> — iRonin ([GitHub Discussion](https://github.com/vectorize-io/hindsight/discussions/168))
+> — iRonin ([GitHub Discussion](https://github.com/vectorize-io/arckhe-hindsight/discussions/168))
 
 These aren't marketing quotes crafted for a blog post. They're real stories from teams actively building agent systems.
 
@@ -173,7 +173,7 @@ First, try Hindsight locally:
 export OPENAI_API_KEY=sk-xxx
 docker run --rm -it --pull always -p 8888:8888 -p 9999:9999 \
   -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
-  -v $HOME/.hindsight-docker:/home/hindsight/.pg0 \
+  -v $HOME/.hindsight-docker:/home/arckhe-hindsight/.pg0 \
   ghcr.io/vectorize-io/hindsight:latest
 ```
 
@@ -228,6 +228,6 @@ If you're building an agent system and memory matters:
 - **Star [the repo](https://github.com/vectorize-io/hindsight)** (totally optional, but hey—it got us here)
 - **Try it locally** — `docker run -p 8000:8000 vectorize/hindsight` (that's it)
 - **Try Hindsight Cloud** — [managed deployment, scaling handled, usage-based pricing](https://ui.hindsight.vectorize.io)
-- **Join the conversation** — [GitHub Discussions](https://github.com/vectorize-io/hindsight/discussions) or [Slack](https://hindsight-space.slack.com)
+- **Join the conversation** — [GitHub Discussions](https://github.com/vectorize-io/arckhe-hindsight/discussions) or [Slack](https://hindsight-space.slack.com)
 
 Thanks for 10k stars. More importantly, thanks for building with us.

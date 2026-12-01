@@ -28,7 +28,7 @@
   ],
   "author": "Vectorize <support@vectorize.io>",
   "license": "MIT",
-  "homepage": "https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/zed",
+  "homepage": "https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/zed",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/vectorize-io/hindsight.git",

@@ -20,7 +20,7 @@ npx @vectorize-io/hindsight-coding-agents install codex --import-conversations
 
 Two things move, and nothing else does.
 
-**Your server moves automatically.** `install` reads `~/.hindsight/codex.json` and keeps the same
+**Your server moves automatically.** `install` reads `~/.arckhe-hindsight/codex.json` and keeps the same
 `apiUrl` and token — an empty URL still means the local daemon — so you are not silently switched
 to Hindsight Cloud. Pass `--server` to change it.
 
@@ -115,13 +115,13 @@ Then leave `hindsightApiUrl` empty in your config and the plugin will connect to
 
 ## Configuration
 
-Settings are loaded from `~/.hindsight/codex.json`. Every setting can also be overridden via environment variable.
+Settings are loaded from `~/.arckhe-hindsight/codex.json`. Every setting can also be overridden via environment variable.
 
 **Loading order** (later entries win):
 
 1. Built-in defaults
-2. Plugin `settings.json` (at `~/.hindsight/codex/settings.json`)
-3. User config (`~/.hindsight/codex.json`)
+2. Plugin `settings.json` (at `~/.arckhe-hindsight/codex/settings.json`)
+3. User config (`~/.arckhe-hindsight/codex.json`)
 4. Environment variables
 
 ---
@@ -205,9 +205,9 @@ With this config, running Codex in `~/projects/api` and `~/projects/frontend` st
 
 **No memories recalled**: Recall returns results only after something has been retained. Either complete one Codex session first, or seed your bank manually using the [cookbook example](https://github.com/vectorize-io/hindsight-cookbook/tree/main/applications/codex-memory).
 
-**Memory not being stored**: `retainEveryNTurns` defaults to `10` — retain only fires every 10 turns. While testing, add `"retainEveryNTurns": 1` to `~/.hindsight/codex.json`.
+**Memory not being stored**: `retainEveryNTurns` defaults to `10` — retain only fires every 10 turns. While testing, add `"retainEveryNTurns": 1` to `~/.arckhe-hindsight/codex.json`.
 
-**Debug mode**: Add `"debug": true` to `~/.hindsight/codex.json` to see what Hindsight is doing on each turn:
+**Debug mode**: Add `"debug": true` to `~/.arckhe-hindsight/codex.json` to see what Hindsight is doing on each turn:
 
 ```
 [Hindsight] Recalling from bank 'codex', query length: 42

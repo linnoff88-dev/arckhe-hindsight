@@ -98,7 +98,7 @@ Memories live in a Hindsight **bank**, and you choose the scope with `bank_id` â
 
 The provider accepts more than just `bank_id`. `HindsightProvider(bank_id, ...)` also takes `client`, `hindsight_api_url`, `api_key`, `budget` (low/mid/high), `max_tokens`, `context`, `tags`, `recall_tags`, `recall_tags_match`, `mission` (creates the bank with a fact-extraction persona), `auto_recall`, `auto_retain`, and `source_id`. You can set process-wide defaults with `configure(...)`.
 
-For the full list of options, see the [integration source](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/agent-framework).
+For the full list of options, see the [integration source](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/agent-framework).
 
 ## Verify that memory is working
 

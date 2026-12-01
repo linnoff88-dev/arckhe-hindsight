@@ -6,11 +6,11 @@ coding agent) audience.
 
 Loading order (later entries win):
   1. Built-in defaults
-  2. Install settings.json          (~/.zcode/hooks/hindsight/settings.json)
-  3. User config                   (~/.hindsight/zcode.json)
+  2. Install settings.json          (~/.zcode/hooks/arckhe-hindsight/settings.json)
+  3. User config                   (~/.arckhe-hindsight/zcode.json)
   4. Environment variable overrides
 
-`~/.hindsight/zcode.json` is the recommended place to configure the
+`~/.arckhe-hindsight/zcode.json` is the recommended place to configure the
 integration — stable across updates.
 """
 

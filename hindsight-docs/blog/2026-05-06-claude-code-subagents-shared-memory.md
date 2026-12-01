@@ -142,7 +142,7 @@ The hooks fire at the **session level**, not inside subagent loops. That sounds 
 
 The net effect is what you want: subagents benefit from accumulated learning (orchestrator-mediated on the way in, full-transcript-captured on the way out) and you only configure one set of hooks.
 
-A typical project setup lives at `~/.hindsight/claude-code.json`:
+A typical project setup lives at `~/.arckhe-hindsight/claude-code.json`:
 
 ```json
 {

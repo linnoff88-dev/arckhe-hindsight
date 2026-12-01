@@ -933,7 +933,7 @@ export function flagValueArgs(args: string[], names: string[]): Set<string> {
 }
 
 const CONFIG_RELATIVE = [".hindsight", "coding-agent.json"];
-/** The runtime resolves its config as HINDSIGHT_CONFIG || ~/.hindsight/coding-agent.json
+/** The runtime resolves its config as HINDSIGHT_CONFIG || ~/.arckhe-hindsight/coding-agent.json
  *  (core/config.ts CONFIG_PATH); every installer read/write must honor the same override. */
 const hindsightConfigPath = (c: InstallCtx): string =>
   process.env.HINDSIGHT_CONFIG || join(c.home, ...CONFIG_RELATIVE);
@@ -1015,7 +1015,7 @@ function readLineSync(c: InstallCtx, prompt: string): string {
 }
 
 /**
- * Resolve and persist the connection mode into ~/.hindsight/coding-agent.json.
+ * Resolve and persist the connection mode into ~/.arckhe-hindsight/coding-agent.json.
  *
  * Returns false to abort the install. Everything else here is advisory: a daemon whose
  * prerequisites are missing is still worth configuring, because `uv` or an API key can be
@@ -1505,7 +1505,7 @@ const kimi: HarnessInstaller = {
     mkdirSync(dirname(path), { recursive: true });
     writeFileSync(path, `${withoutOurs.replace(/\n*$/, "\n")}${block}`);
     // Kimi keeps MCP registration in its own mcp.json, not config.toml. Register the packaged
-    // stdio server: it reads the endpoint and token from ~/.hindsight/coding-agent.json, so the
+    // stdio server: it reads the endpoint and token from ~/.arckhe-hindsight/coding-agent.json, so the
     // entry needs no bearerTokenEnvVar. An http entry would need HINDSIGHT_API_KEY exported into
     // Kimi's environment, and silently 401s when it is not.
     const mcpPath = join(kimiHome(c), "mcp.json");
@@ -2433,7 +2433,7 @@ export function run(argv: string[], ctxIn: InstallCtx): number {
   // to keep a global install of a tool whose only job is to set other tools up.
   if (command === "install" || command === "update") ctx = stageRuntime(ctx);
   // `update` is `install`'s staging half and nothing else: it replaces the runtime every wired
-  // agent already points at (~/.hindsight/coding-agents/dist, a path that is stable across
+  // agent already points at (~/.arckhe-hindsight/coding-agents/dist, a path that is stable across
   // versions) and writes to NO host config. That separation is what makes it safe to run
   // unattended from `core/auto-update.ts` — an `install` would need a harness list, and choosing
   // one on the user's behalf would rewire agents they never asked us to touch.

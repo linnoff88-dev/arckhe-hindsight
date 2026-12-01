@@ -34,7 +34,7 @@ hindsight-cursor-cli = "hindsight_cursor_cli.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/vectorize-io/hindsight"
-Documentation = "https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cursor-cli"
+Documentation = "https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cursor-cli"
 Repository = "https://github.com/vectorize-io/hindsight"
 
 [build-system]

@@ -3,7 +3,7 @@
 Verifies that --daemon honors explicit --host / HINDSIGHT_API_HOST overrides
 instead of unconditionally pinning to 127.0.0.1.
 
-See: https://github.com/vectorize-io/hindsight/issues/1402
+See: https://github.com/vectorize-io/arckhe-hindsight/issues/1402
 """
 
 from hindsight_api.daemon import DEFAULT_DAEMON_PORT

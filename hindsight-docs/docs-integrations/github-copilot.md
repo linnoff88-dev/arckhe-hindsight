@@ -50,4 +50,4 @@ Use a [Hindsight Cloud](https://hindsight.vectorize.io) key, or a self-hosted se
 | `hindsight-copilot status` | Show whether the server + rule are configured |
 | `hindsight-copilot uninstall` | Remove the server + rule |
 
-See the [package README](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/github-copilot) for full configuration options.
+See the [package README](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/github-copilot) for full configuration options.

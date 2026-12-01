@@ -85,7 +85,7 @@ See [Configuration](./configuration.md#llm-provider) for setup examples.
 >
 Set `HINDSIGHT_API_LLM_PROVIDER=llamacpp` to run a built-in llama.cpp server with no external dependencies. A Gemma 4 E2B GGUF model (~3.5 GB) is auto-downloaded on first run. Requires the `local-llm` extra: `pip install 'hindsight-api-slim[local-llm]'`.
 
-The published Docker image does not bundle `llama-cpp-python` (to keep the image small). For a runnable Docker setup that adds it on top, see [`docker/docker-compose/local-llm/`](https://github.com/vectorize-io/hindsight/tree/main/docker/docker-compose/local-llm).
+The published Docker image does not bundle `llama-cpp-python` (to keep the image small). For a runnable Docker setup that adds it on top, see [`docker/docker-compose/local-llm/`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/docker/docker-compose/local-llm).
 
 See [Configuration](./configuration.md#built-in-llamacpp) for all options.
 > **💡 LiteLLM Provider (Azure, Together AI, and more)**
@@ -228,7 +228,7 @@ export HINDSIGHT_API_RETAIN_LLM_PROVIDER=anthropic
 
 ### Using Other Models
 
-Other LLM models not listed above may work with Hindsight, but they must support **at least 65,000 output tokens** to ensure reliable fact extraction. If you need support for a specific model that doesn't meet this requirement, please [open an issue](https://github.com/hindsight-ai/hindsight/issues) to request an exception.
+Other LLM models not listed above may work with Hindsight, but they must support **at least 65,000 output tokens** to ensure reliable fact extraction. If you need support for a specific model that doesn't meet this requirement, please [open an issue](https://github.com/hindsight-ai/arckhe-hindsight/issues) to request an exception.
 
 > **💡 Models with Limited Output Tokens**
 >
@@ -341,7 +341,7 @@ export HINDSIGHT_API_REFLECT_LLM_TIMEOUT=180
 # xAI API support — for an api.x.ai API key use `openai` with a base URL instead)
 export HINDSIGHT_API_LLM_PROVIDER=xai-oauth
 # export HINDSIGHT_API_LLM_MODEL=grok-4.5  # defaults to grok-4.5
-# No API key needed — reads an OAuth grant from ~/.hindsight/xai_oauth.json (see "SuperGrok Subscription Setup" below)
+# No API key needed — reads an OAuth grant from ~/.arckhe-hindsight/xai_oauth.json (see "SuperGrok Subscription Setup" below)
 
 # Vertex AI (Google Cloud)
 export HINDSIGHT_API_LLM_PROVIDER=vertexai
@@ -456,7 +456,7 @@ of `~/.codex/auth.json`.
 
 ```bash
 # Dedicated credentials directory for the Hindsight service
-export CODEX_HOME=/var/lib/hindsight/codex
+export CODEX_HOME=/var/lib/arckhe-hindsight/codex
 
 # One-time login into that isolated home (opens a browser / device-code flow)
 codex auth login   # writes $CODEX_HOME/auth.json
@@ -470,7 +470,7 @@ with an interactive Codex session:
 
 ```ini
 [Service]
-Environment=CODEX_HOME=/var/lib/hindsight/codex
+Environment=CODEX_HOME=/var/lib/arckhe-hindsight/codex
 ```
 
 After a fresh login into the dedicated home and restarting only the Hindsight
@@ -491,13 +491,13 @@ members). Each falls back to `CODEX_HOME`, then `~/.codex`, when unset.
 
 ```bash
 # Two profiles, logged in separately
-CODEX_HOME=/var/lib/hindsight/codex-a codex auth login
-CODEX_HOME=/var/lib/hindsight/codex-b codex auth login
+CODEX_HOME=/var/lib/arckhe-hindsight/codex-a codex auth login
+CODEX_HOME=/var/lib/arckhe-hindsight/codex-b codex auth login
 
 export HINDSIGHT_API_LLM_PROVIDER=openai-codex
-export HINDSIGHT_API_LLM_CODEX_HOME=/var/lib/hindsight/codex-a
+export HINDSIGHT_API_LLM_CODEX_HOME=/var/lib/arckhe-hindsight/codex-a
 export HINDSIGHT_API_LLM_1_PROVIDER=openai-codex
-export HINDSIGHT_API_LLM_1_CODEX_HOME=/var/lib/hindsight/codex-b
+export HINDSIGHT_API_LLM_1_CODEX_HOME=/var/lib/arckhe-hindsight/codex-b
 export HINDSIGHT_API_LLM_STRATEGY='{"mode": "failover"}'
 ```
 
@@ -795,7 +795,7 @@ the credential alone.
    python -m hindsight_api.engine.providers.xai_oauth_auth login
    ```
    The command prints a verification URL and a user code, waits for approval,
-   then writes `~/.hindsight/xai_oauth.json` with owner-only permissions.
+   then writes `~/.arckhe-hindsight/xai_oauth.json` with owner-only permissions.
 
 2. **Configure Hindsight:**
    ```bash
@@ -829,7 +829,7 @@ the credential alone.
 | Variable | Purpose | Default |
 |---|---|---|
 | `HINDSIGHT_API_XAI_OAUTH_BASE_URL` | Point at a different upstream. Takes precedence over `HINDSIGHT_API_LLM_BASE_URL`. | `https://api.x.ai/v1` |
-| `HINDSIGHT_API_XAI_OAUTH_TOKEN_PATH` | Relocate the credential store. Both the read and the write follow it. | `~/.hindsight/xai_oauth.json` |
+| `HINDSIGHT_API_XAI_OAUTH_TOKEN_PATH` | Relocate the credential store. Both the read and the write follow it. | `~/.arckhe-hindsight/xai_oauth.json` |
 | `HINDSIGHT_API_XAI_OAUTH_CLIENT_ID` | Override the OAuth client id used for login and refresh. | xAI's published public client id |
 | `HINDSIGHT_API_XAI_OAUTH_SCOPE` | Override the scope string requested at login. | `openid profile email offline_access grok-cli:access api:access` |
 | `HINDSIGHT_API_XAI_OAUTH_REFRESH_SKEW_SECONDS` | Refresh this many seconds before expiry. Widen it for deployments that touch the provider rarely. | `60` |
@@ -1102,7 +1102,7 @@ Chat models don't need this: set `HINDSIGHT_API_LLM_MODEL=bedrock/converse/<arn>
 
 See [Configuration](./configuration.md#embeddings) for all options including Azure OpenAI and custom endpoints.
 
-For a runnable Docker Compose setup that serves both embeddings and reranking from self-hosted TEI sidecars, see [`docker/docker-compose/tei/`](https://github.com/vectorize-io/hindsight/tree/main/docker/docker-compose/tei).
+For a runnable Docker Compose setup that serves both embeddings and reranking from self-hosted TEI sidecars, see [`docker/docker-compose/tei/`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/docker/docker-compose/tei).
 
 ---
 

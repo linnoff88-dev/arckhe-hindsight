@@ -1,5 +1,5 @@
 """
-Regression tests for https://github.com/vectorize-io/hindsight/issues/1888
+Regression tests for https://github.com/vectorize-io/arckhe-hindsight/issues/1888
 
 Follow-up to #1838 / #1855. #1855 made same-document_id large retains store the
 full body in ``documents.original_text``, but fact extraction / chunking still

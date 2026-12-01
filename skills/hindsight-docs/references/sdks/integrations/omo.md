@@ -18,9 +18,9 @@ mkdir -p ~/.omo/hooks
 cp hooks/hooks.json ~/.omo/hooks/hindsight-hooks.json
 
 # Scripts + settings (global)
-mkdir -p ~/.omo/plugins/hindsight/scripts
-cp -r scripts/ ~/.omo/plugins/hindsight/scripts/
-cp settings.json ~/.omo/plugins/hindsight/settings.json
+mkdir -p ~/.omo/plugins/arckhe-hindsight/scripts
+cp -r scripts/ ~/.omo/plugins/arckhe-hindsight/scripts/
+cp settings.json ~/.omo/plugins/arckhe-hindsight/settings.json
 
 # Rules (per-project — run from your project root)
 mkdir -p .omo/rules
@@ -104,7 +104,7 @@ Point at your own Hindsight instance:
 export HINDSIGHT_API_URL=http://localhost:8888
 ```
 
-Or in `~/.hindsight/omo.json`:
+Or in `~/.arckhe-hindsight/omo.json`:
 
 ```json
 {
@@ -119,7 +119,7 @@ No API token is required for local instances.
 Settings are loaded from three sources in order (later wins):
 
 1. Plugin `settings.json` (cloud URL pre-set)
-2. User config (`~/.hindsight/omo.json`)
+2. User config (`~/.arckhe-hindsight/omo.json`)
 3. `HINDSIGHT_*` environment variables
 
 ---
@@ -209,11 +209,11 @@ Query additional banks alongside the primary one:
 
 **No memories recalled**: Recall returns results only after something has been retained. Complete one OMO session first, then start a new one to see memories.
 
-**Memory not being stored**: `retainEveryNTurns` defaults to `10` — retain only fires every 10 turns. While testing, add `"retainEveryNTurns": 1` to `~/.hindsight/omo.json`.
+**Memory not being stored**: `retainEveryNTurns` defaults to `10` — retain only fires every 10 turns. While testing, add `"retainEveryNTurns": 1` to `~/.arckhe-hindsight/omo.json`.
 
-**Cloud mode silently skipping**: If `hindsightApiUrl` points to Hindsight Cloud but no `hindsightApiToken` is set, hooks silently skip. Set `HINDSIGHT_API_TOKEN` or add it to `~/.hindsight/omo.json`.
+**Cloud mode silently skipping**: If `hindsightApiUrl` points to Hindsight Cloud but no `hindsightApiToken` is set, hooks silently skip. Set `HINDSIGHT_API_TOKEN` or add it to `~/.arckhe-hindsight/omo.json`.
 
-**Debug mode**: Add `"debug": true` to `~/.hindsight/omo.json` to see what Hindsight is doing on each turn:
+**Debug mode**: Add `"debug": true` to `~/.arckhe-hindsight/omo.json` to see what Hindsight is doing on each turn:
 
 ```
 [Hindsight] Recalling from bank 'omo', query length: 42

@@ -56,7 +56,7 @@ For a local `hindsight-embed` daemon, omit the flags:
 hindsight-zcode install
 ```
 
-The installer copies the hook scripts to `~/.zcode/hooks/hindsight/`, merges Hindsight's hooks into `~/.zcode/cli/config.json` under `hooks.events` (preserving any existing keys and foreign hooks), sets `hooks.enabled` to `true`, and seeds `~/.hindsight/zcode.json` for your personal config. It never touches your Claude Code config at `~/.claude/settings.json`.
+The installer copies the hook scripts to `~/.zcode/hooks/arckhe-hindsight/`, merges Hindsight's hooks into `~/.zcode/cli/config.json` under `hooks.events` (preserving any existing keys and foreign hooks), sets `hooks.enabled` to `true`, and seeds `~/.arckhe-hindsight/zcode.json` for your personal config. It never touches your Claude Code config at `~/.claude/settings.json`.
 
 Restart ZCode to load the hooks — memory is then live.
 
@@ -68,7 +68,7 @@ hindsight-zcode uninstall
 
 ## Step 3: Configure the connection (optional)
 
-The installer seeds `~/.hindsight/zcode.json` for personal overrides that survive updates. A typical Cloud config:
+The installer seeds `~/.arckhe-hindsight/zcode.json` for personal overrides that survive updates. A typical Cloud config:
 
 ```json
 {
@@ -96,7 +96,7 @@ For lower-level behavior, read [Hindsight's recall API](https://hindsight.vector
 
 The bank defaults to `zcode`, and all sessions share that bank unless you enable dynamic bank IDs. Because the same Hindsight bank is shared across Claude Code, Cursor, and other Hindsight integrations, memory follows you between tools — a convention learned in one tool is available in the others.
 
-For per-project isolation, set `dynamicBankId` to `true`. That derives a unique bank ID from the configured granularity fields, producing banks like `zcode::my-project` automatically. See the [package README](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/zcode) for the full configuration options.
+For per-project isolation, set `dynamicBankId` to `true`. That derives a unique bank ID from the configured granularity fields, producing banks like `zcode::my-project` automatically. See the [package README](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/zcode) for the full configuration options.
 
 ZCode also ships its own local, per-project memory. Hindsight is complementary: it stores memory in a cloud or self-hosted bank that is shared across tools and machines, rather than staying local to one ZCode project.
 

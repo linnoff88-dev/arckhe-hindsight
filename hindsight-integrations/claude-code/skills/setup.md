@@ -12,13 +12,13 @@ python3 "$CLAUDE_PLUGIN_ROOT/scripts/setup_hooks.py"
 If `CLAUDE_PLUGIN_ROOT` is not set, find the path manually:
 
 ```bash
-ls ~/.claude/plugins/cache/hindsight/hindsight-memory/
+ls ~/.claude/plugins/cache/arckhe-hindsight/hindsight-memory/
 ```
 
 Then run:
 
 ```bash
-python3 ~/.claude/plugins/cache/hindsight/hindsight-memory/<version>/scripts/setup_hooks.py
+python3 ~/.claude/plugins/cache/arckhe-hindsight/hindsight-memory/<version>/scripts/setup_hooks.py
 ```
 
 After the script completes, restart Claude Code for the hooks to take effect. You should see `[Hindsight]` log lines on the next session start.

@@ -65,7 +65,7 @@ A static bank ID is the simplest way to give a team one shared memory. Every dev
 export HINDSIGHT_BANK_ID="acme-platform-team"
 ```
 
-Because the priority order is `defaults < ~/.hindsight/opencode.json < plugin options < env vars`, you can standardize the team bank in a checked-in `opencode.json` or a shared `~/.hindsight/opencode.json`, and still let an individual override it with an env var when they need to.
+Because the priority order is `defaults < ~/.arckhe-hindsight/opencode.json < plugin options < env vars`, you can standardize the team bank in a checked-in `opencode.json` or a shared `~/.arckhe-hindsight/opencode.json`, and still let an individual override it with an env var when they need to.
 
 ```json
 {

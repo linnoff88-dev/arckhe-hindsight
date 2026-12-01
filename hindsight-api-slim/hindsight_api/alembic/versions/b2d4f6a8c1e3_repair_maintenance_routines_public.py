@@ -11,7 +11,7 @@ were never created. Background maintenance then logs::
     Retention sweep failed for llm_requests: function public.schemas_with_expired_rows(...) does not exist
     Consolidation reconcile discovery failed: function public.banks_needing_consolidation() does not exist
 
-See https://github.com/vectorize-io/hindsight/issues/2056.
+See https://github.com/vectorize-io/arckhe-hindsight/issues/2056.
 
 Because ``e5f6a7b8c9d0`` is already stamped on affected ``0.8.0`` databases,
 editing it would not re-run it there. This forward migration re-installs the

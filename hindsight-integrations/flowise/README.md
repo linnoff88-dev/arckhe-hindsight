@@ -5,8 +5,8 @@ Persistent long-term memory for [Flowise](https://flowiseai.com) chatflows and a
 Three Tool nodes — **Hindsight Retain**, **Hindsight Recall**, **Hindsight Reflect** — drop into any Flowise chatflow or agent flow alongside your other Tools.
 
 - **Author**: Vectorize, Inc.
-- **Repository**: <https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/flowise>
-- **Contact**: support@vectorize.io · [GitHub Issues](https://github.com/vectorize-io/hindsight/issues)
+- **Repository**: <https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/flowise>
+- **Contact**: support@vectorize.io · [GitHub Issues](https://github.com/vectorize-io/arckhe-hindsight/issues)
 
 ## Status
 
@@ -20,10 +20,10 @@ While the upstream PR is in flight, you can use the nodes by copying them into a
 git clone https://github.com/FlowiseAI/Flowise.git
 cd Flowise
 # Copy the three tool nodes
-cp -r /path/to/hindsight/hindsight-integrations/flowise/nodes/tools/Hindsight* \
+cp -r /path/to/arckhe-hindsight/hindsight-integrations/flowise/nodes/tools/Hindsight* \
    packages/components/nodes/tools/
 # Copy the credential class
-cp /path/to/hindsight/hindsight-integrations/flowise/credentials/HindsightApi.credential.ts \
+cp /path/to/arckhe-hindsight/hindsight-integrations/flowise/credentials/HindsightApi.credential.ts \
    packages/components/credentials/
 # Add the client dep
 cd packages/components && pnpm add @vectorize-io/hindsight-client
@@ -86,5 +86,5 @@ A typical conversational agent recipe:
 
 ## Source
 
-- GitHub: [`vectorize-io/hindsight`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/flowise)
+- GitHub: [`vectorize-io/hindsight`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/flowise)
 - Docs: [hindsight.vectorize.io/sdks/integrations/flowise](https://hindsight.vectorize.io/sdks/integrations/flowise)

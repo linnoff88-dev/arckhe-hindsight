@@ -60,7 +60,7 @@ Every session starts from nothing. Codex doesn't know which libraries your proje
 curl -fsSL https://hindsight.vectorize.io/get-codex | bash
 ```
 
-The installer guides you through choosing local or cloud mode and writes the hook scripts to `~/.hindsight/codex/`. It also enables `codex_hooks = true` in your `~/.codex/config.toml` automatically.
+The installer guides you through choosing local or cloud mode and writes the hook scripts to `~/.arckhe-hindsight/codex/`. It also enables `codex_hooks = true` in your `~/.codex/config.toml` automatically.
 
 If you choose Hindsight Cloud during setup, there's nothing else to install — no local daemon, no `uvx` required.
 
@@ -74,7 +74,7 @@ curl -fsSL https://hindsight.vectorize.io/get-codex | bash -s -- --uninstall
 
 ## Hindsight Cloud (Recommended)
 
-For most users, Hindsight Cloud is the easier option: no daemon to manage, memory syncs across machines, and setup is two lines of JSON. The default setup runs a local `hindsight-embed` daemon, but switching to Cloud means you never have to think about it again. Edit `~/.hindsight/codex.json`:
+For most users, Hindsight Cloud is the easier option: no daemon to manage, memory syncs across machines, and setup is two lines of JSON. The default setup runs a local `hindsight-embed` daemon, but switching to Cloud means you never have to think about it again. Edit `~/.arckhe-hindsight/codex.json`:
 
 ```json
 {
@@ -143,7 +143,7 @@ See [Shared Memory for AI Coding Agents](https://hindsight.vectorize.io/blog/202
 
 ## Key Configuration Options
 
-Settings live in `~/.hindsight/codex.json`. Every setting can also be set via environment variable.
+Settings live in `~/.arckhe-hindsight/codex.json`. Every setting can also be set via environment variable.
 
 | Setting | Default | What it does |
 |---------|---------|--------------|
@@ -171,9 +171,9 @@ Example `retainMission` for a focused memory bank:
 
 **Retention seems delayed.** `retainEveryNTurns` defaults to `10` in chunked mode — retain fires every 10 turns. In full-session mode (the default), retention fires once at session end. If you're testing, add `"retainEveryNTurns": 1` to your config.
 
-**Nothing happening?** Check `~/.hindsight/codex/error.log` first — hook failures are written there. For a full trace of what each hook is doing, enable debug logging:
+**Nothing happening?** Check `~/.arckhe-hindsight/codex/error.log` first — hook failures are written there. For a full trace of what each hook is doing, enable debug logging:
 
-**Debug mode.** Add `"debug": true` to `~/.hindsight/codex.json` to log detailed activity to `~/.hindsight/codex/debug.log`:
+**Debug mode.** Add `"debug": true` to `~/.arckhe-hindsight/codex.json` to log detailed activity to `~/.arckhe-hindsight/codex/debug.log`:
 
 ```
 [Hindsight] Recalling from bank 'codex', query length: 42

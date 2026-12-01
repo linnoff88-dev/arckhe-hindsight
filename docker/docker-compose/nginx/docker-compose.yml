@@ -8,7 +8,7 @@
 #   docker-compose -f docker/docker-compose/nginx/docker-compose.yml up
 #
 # Access:
-#   API (via nginx):         http://localhost:8080/hindsight/docs
+#   API (via nginx):         http://localhost:8080/arckhe-hindsight/docs
 #   Control Plane (direct):  http://localhost:9999
 #
 # For full stack deployment (API + Control Plane both under /hindsight):
@@ -56,13 +56,13 @@ services:
     volumes:
       # Persist embedded pg0 database
       - hindsight_data:/app/data
-    # Note: Ports not exposed - access via Nginx at localhost:8080/hindsight/
+    # Note: Ports not exposed - access via Nginx at localhost:8080/arckhe-hindsight/
     # To debug directly, uncomment these ports:
     # ports:
     #   - "8888:8888"  # API
     #   - "9999:9999"  # Control Plane
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:8888/hindsight/health"]
+      test: ["CMD", "curl", "-f", "http://localhost:8888/arckhe-hindsight/health"]
       interval: 10s
       timeout: 5s
       retries: 3

@@ -99,7 +99,7 @@ The MCP server is scoped to a single **bank**, which is the last path segment of
 
 If you also use Hindsight with another editor or coding agent pointed at the same bank, they draw from the same project memory — a convention learned in one tool is available in the others.
 
-You can also set the bank via the `HINDSIGHT_COPILOT_BANK_ID` environment variable, or the API URL and token via `HINDSIGHT_API_URL` and `HINDSIGHT_API_TOKEN`. See the [package README](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/github-copilot) for the full configuration options.
+You can also set the bank via the `HINDSIGHT_COPILOT_BANK_ID` environment variable, or the API URL and token via `HINDSIGHT_API_URL` and `HINDSIGHT_API_TOKEN`. See the [package README](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/github-copilot) for the full configuration options.
 
 ## Verify that memory is working
 

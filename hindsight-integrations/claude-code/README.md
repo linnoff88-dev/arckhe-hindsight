@@ -17,12 +17,12 @@ export OPENAI_API_KEY="sk-your-key"
 export ANTHROPIC_API_KEY="your-key"
 
 # Option C: No API key needed (uses Claude Code's own model — personal/local use only)
-# See: https://vectorize.io/hindsight/developer/models#claude-code-setup-claude-promax
+# See: https://vectorize.io/arckhe-hindsight/developer/models#claude-code-setup-claude-promax
 export HINDSIGHT_LLM_PROVIDER=claude-code
 
 # Option D: Connect to an external Hindsight server instead of running locally
 mkdir -p ~/.hindsight
-echo '{"hindsightApiUrl": "https://your-hindsight-server.com"}' > ~/.hindsight/claude-code.json
+echo '{"hindsightApiUrl": "https://your-hindsight-server.com"}' > ~/.arckhe-hindsight/claude-code.json
 
 # 3. Start Claude Code — the plugin activates automatically
 claude
@@ -160,12 +160,12 @@ If you already have `hindsight-embed` running, leave `hindsightApiUrl` empty and
 
 ## Configuration
 
-All settings live in `~/.hindsight/claude-code.json`. Every setting can also be overridden via environment variables. The plugin ships with sensible defaults — you only need to configure what you want to change.
+All settings live in `~/.arckhe-hindsight/claude-code.json`. Every setting can also be overridden via environment variables. The plugin ships with sensible defaults — you only need to configure what you want to change.
 
 **Loading order** (later entries win):
 1. Built-in defaults (hardcoded in the plugin)
 2. Plugin `settings.json` (ships with the plugin, at `CLAUDE_PLUGIN_ROOT/settings.json`)
-3. User config (`~/.hindsight/claude-code.json` — recommended for your overrides)
+3. User config (`~/.arckhe-hindsight/claude-code.json` — recommended for your overrides)
 4. Environment variables
 
 ---
@@ -318,7 +318,7 @@ And enable dynamic bank IDs:
 ### Plugin not activating
 
 - Verify installation: check that `.claude-plugin/plugin.json` exists in the installed plugin directory
-- Check Claude Code logs for `[Hindsight]` messages (enable `"debug": true` in `~/.hindsight/claude-code.json`)
+- Check Claude Code logs for `[Hindsight]` messages (enable `"debug": true` in `~/.arckhe-hindsight/claude-code.json`)
 
 ### Recall returning no memories
 
@@ -330,7 +330,7 @@ And enable dynamic bank IDs:
 
 - Ensure `uvx` is installed: `pip install uv` or `brew install uv`
 - Check that an LLM API key is set (required for local daemon)
-- Review daemon logs: `tail -f ~/.hindsight/profiles/claude-code.log`
+- Review daemon logs: `tail -f ~/.arckhe-hindsight/profiles/claude-code.log`
 - Try starting manually: `uvx hindsight-embed@latest daemon --profile claude-code start`
 
 ### High latency on recall
@@ -365,7 +365,7 @@ To view daemon logs:
 uvx hindsight-embed@latest daemon --profile claude-code status
 
 # View logs
-tail -f ~/.hindsight/profiles/claude-code.log
+tail -f ~/.arckhe-hindsight/profiles/claude-code.log
 
 # List profiles
 uvx hindsight-embed@latest profile list

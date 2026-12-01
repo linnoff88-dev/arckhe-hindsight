@@ -135,14 +135,14 @@ legacy_output="$(check_pg0_data_integrity "$TMP_DIR/legacy")"
 assert_contains "$legacy_output" "Existing pg0 data directory detected"
 assert_not_contains "$legacy_output" "WARNING"
 
-mkdir -p "$TMP_DIR/nested/instances/hindsight/data"
-touch "$TMP_DIR/nested/instances/hindsight/data/PG_VERSION"
+mkdir -p "$TMP_DIR/nested/instances/arckhe-hindsight/data"
+touch "$TMP_DIR/nested/instances/arckhe-hindsight/data/PG_VERSION"
 nested_output="$(check_pg0_data_integrity "$TMP_DIR/nested")"
 assert_contains "$nested_output" "Existing pg0 data directory detected"
 assert_not_contains "$nested_output" "WARNING"
 
 mkdir -p "$TMP_DIR/nonempty/instances/hindsight"
-touch "$TMP_DIR/nonempty/instances/hindsight/instance.json"
+touch "$TMP_DIR/nonempty/instances/arckhe-hindsight/instance.json"
 nonempty_output="$(check_pg0_data_integrity "$TMP_DIR/nonempty")"
 assert_contains "$nonempty_output" "WARNING: pg0 data directory exists"
 
@@ -210,7 +210,7 @@ if [ "$(id -u)" != "0" ]; then
         exit 1
     fi
     assert_contains "$readonly_output" "not writable"
-    assert_contains "$readonly_output" "hindsight-data:/home/hindsight/.pg0"
+    assert_contains "$readonly_output" "hindsight-data:/home/arckhe-hindsight/.pg0"
     assert_contains "$readonly_output" "--user"
 
     # External database configured: skip the check regardless of dir perms.

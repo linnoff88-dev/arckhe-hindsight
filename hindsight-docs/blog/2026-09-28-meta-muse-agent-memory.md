@@ -121,8 +121,8 @@ You also lose the cross-bank reading, which is the main reason to connect Muse a
 
 ## Setting it up
 
-1. Sign up at [vectorize.io/hindsight](https://vectorize.io/hindsight/).
-2. Open Muse and paste the [connect prompt](https://github.com/vectorize-io/hindsight/blob/main/hindsight-integrations/meta-muse/connect-prompt.md).
+1. Sign up at [vectorize.io/hindsight](https://vectorize.io/arckhe-hindsight/).
+2. Open Muse and paste the [connect prompt](https://github.com/vectorize-io/arckhe-hindsight/blob/main/hindsight-integrations/meta-muse/connect-prompt.md).
 3. Muse shows a **Connect** button. Click it and approve access on Hindsight's sign-in page.
 4. Muse lists the banks it can see, creates its `muse` bank plus the "About me" mental model and the nightly task, then tells you three things it found about you.
 
@@ -146,7 +146,7 @@ If Muse never shows a Connect button at all, it did not treat the prompt as a co
 
 Muse needs a public HTTPS endpoint with OAuth 2.1 discovery and dynamic client registration. A local instance will not do, and neither will an endpoint without the discovery metadata.
 
-Put the [Cloudflare OAuth proxy](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy) in front of your instance, then check it before you hand the URL to Muse:
+Put the [Cloudflare OAuth proxy](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy) in front of your instance, then check it before you hand the URL to Muse:
 
 ```bash
 uvx --from ./hindsight-integrations/meta-muse hindsight-muse-preflight https://memory.example.com/mcp

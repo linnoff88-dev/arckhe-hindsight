@@ -122,7 +122,7 @@ trap cleanup EXIT
 # Hermes state goes in a throwaway dir via its documented override.
 #
 # Hindsight state is isolated by *profile* rather than by redirecting HOME: the
-# embedded daemon keys both its profile env (~/.hindsight/profiles/<profile>.env)
+# embedded daemon keys both its profile env (~/.arckhe-hindsight/profiles/<profile>.env)
 # and its pg0 data directory (~/.pg0/instances/hindsight-embed-<profile>) on the
 # profile name, so a dedicated "hermes-ci" profile cannot collide with a
 # developer's real "hermes" profile. Redirecting HOME would isolate those too,
@@ -263,7 +263,7 @@ else
 fi
 mkdir -p "$HERMES_HOME/plugins"
 cp -R "$PLUGIN_SRC" "$HERMES_HOME/plugins/hindsight"
-rm -rf "$HERMES_HOME/plugins/hindsight/tests" "$HERMES_HOME/plugins/hindsight/__pycache__"
+rm -rf "$HERMES_HOME/plugins/arckhe-hindsight/tests" "$HERMES_HOME/plugins/arckhe-hindsight/__pycache__"
 
 # `plugins validate` is the Hermes plugin-catalog admission gate (manifest
 # fields, loadability, dependency specs, an isolated register() probe, and the
@@ -310,7 +310,7 @@ memory:
   memory_enabled: false
   user_profile_enabled: false
 EOF
-cat > "$HERMES_HOME/hindsight/config.json" <<EOF
+cat > "$HERMES_HOME/arckhe-hindsight/config.json" <<EOF
 {
   "mode": "local_embedded",
   "profile": "$HERMES_COMPAT_PROFILE",

@@ -2,7 +2,7 @@
  * Leveled plugin logging — ONE human-readable log file for debugging, next to (not replacing) the
  * structured diag JSONL contract (core/diag.ts, which benchmarks/harnesses parse).
  *
- *   file : ~/.hindsight/coding-agents-logs/plugin.log   (override: HINDSIGHT_LOG_FILE)
+ *   file : ~/.arckhe-hindsight/coding-agents-logs/plugin.log   (override: HINDSIGHT_LOG_FILE)
  *   level: "info" default — config `logLevel`, or HINDSIGHT_LOG_LEVEL for ad-hoc debugging
  *          without touching config ("debug" | "info" | "warn" | "error")
  *
@@ -20,7 +20,7 @@ import { dirname, join } from "node:path";
  * They used to be split between `/tmp/hindsight-plugin.log` and `$TMPDIR/hindsight-coding-agent/`:
  * the first is shared by every user on the machine (and the lines carry queries and code), both are
  * wiped on reboot, which loses exactly the history usage stats are for, and neither was bounded. A
- * sibling of the staged runtime (`~/.hindsight/coding-agents`), not a child of it: `update`
+ * sibling of the staged runtime (`~/.arckhe-hindsight/coding-agents`), not a child of it: `update`
  * replaces that directory wholesale. Scratch state (session cache, cursors, locks) stays in the OS
  * temp dir on purpose — losing it is harmless.
  */

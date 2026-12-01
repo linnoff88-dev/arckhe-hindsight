@@ -225,7 +225,7 @@ def _start_daemon(config: dict[str, str], profile: str) -> str:
 
     This is what ``hindsight.HindsightEmbedded`` does internally — it is a composition of
     ``hindsight_client.Hindsight`` + ``hindsight_embed.get_embed_manager()`` and nothing more
-    (see hindsight-all/hindsight/embedded.py). Calling the manager directly keeps the identical
+    (see hindsight-all/arckhe-hindsight/embedded.py). Calling the manager directly keeps the identical
     daemon, profile, profile ``.env`` and pg0 database while dropping the ``hindsight-all``
     dependency that cannot be installed alongside Hermes.
 

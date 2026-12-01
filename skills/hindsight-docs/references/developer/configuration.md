@@ -154,7 +154,7 @@ Hindsight supports four PostgreSQL vector extensions:
 - Uses a single global vector index in `AUTO` mode (per-bank partial indexes are not used)
 - **Installation:** `CREATE EXTENSION vector; CREATE EXTENSION alloydb_scann CASCADE;`
 - **Index build is deferred** until a table reaches **10,000 populated embedding rows** — AlloyDB cannot build a ScaNN AUTO index on a near-empty table. Until that threshold is crossed, recall falls back to a sequential scan; the global index is built on the next API startup once enough rows exist.
-- A ready-to-use Docker Compose stack is provided at [`docker/docker-compose/alloydb/docker-compose.yaml`](https://github.com/vectorize-io/hindsight/blob/main/docker/docker-compose/alloydb/docker-compose.yaml) for running Hindsight against AlloyDB Omni locally.
+- A ready-to-use Docker Compose stack is provided at [`docker/docker-compose/alloydb/docker-compose.yaml`](https://github.com/vectorize-io/arckhe-hindsight/blob/main/docker/docker-compose/alloydb/docker-compose.yaml) for running Hindsight against AlloyDB Omni locally.
 
 **When to use pgvectorscale (DiskANN):**
 - Large datasets (10M+ vectors) ⭐
@@ -415,11 +415,11 @@ export HINDSIGHT_API_LLM_MODEL=gpt-5.4-mini
 # For long-running services, set CODEX_HOME to a dedicated auth directory so
 # Hindsight doesn't share (and lose) its refresh token with another Codex process.
 # See Models docs → "Isolating Codex auth for long-running services".
-# export CODEX_HOME=/var/lib/hindsight/codex
+# export CODEX_HOME=/var/lib/arckhe-hindsight/codex
 # Per-provider override of CODEX_HOME. Set it (with the indexed
 # HINDSIGHT_API_LLM_<n>_CODEX_HOME below) to run two independently authorized
 # ChatGPT profiles in one process.
-# export HINDSIGHT_API_LLM_CODEX_HOME=/var/lib/hindsight/codex-a
+# export HINDSIGHT_API_LLM_CODEX_HOME=/var/lib/arckhe-hindsight/codex-a
 
 # Claude Code (Claude Pro/Max subscription - uses OAuth)
 export HINDSIGHT_API_LLM_PROVIDER=claude-code
@@ -511,7 +511,7 @@ export HINDSIGHT_API_LLM_MODEL=deepseek/deepseek-v4-flash
 # HINDSIGHT_API_LLM_PROVIDER=openai with HINDSIGHT_API_LLM_BASE_URL=https://api.x.ai/v1.
 export HINDSIGHT_API_LLM_PROVIDER=xai-oauth
 export HINDSIGHT_API_LLM_MODEL=grok-4.5
-# No API key needed — reads an OAuth grant from ~/.hindsight/xai_oauth.json.
+# No API key needed — reads an OAuth grant from ~/.arckhe-hindsight/xai_oauth.json.
 # Log in once: python -m hindsight_api.engine.providers.xai_oauth_auth login
 # Default base_url: https://api.x.ai/v1
 # See the "SuperGrok Subscription Setup" section in the Models guide for the login flow.
@@ -557,7 +557,7 @@ vendor's own client, so a normal deployment sets none of them.
 
 | Variable | Description | Default |
 |----------|-------------|---------|
-| `HINDSIGHT_API_XAI_OAUTH_TOKEN_PATH` | Where the OAuth grant is stored. Both the login and the refresh follow it, so this relocates the store rather than overriding only the read. | `~/.hindsight/xai_oauth.json` |
+| `HINDSIGHT_API_XAI_OAUTH_TOKEN_PATH` | Where the OAuth grant is stored. Both the login and the refresh follow it, so this relocates the store rather than overriding only the read. | `~/.arckhe-hindsight/xai_oauth.json` |
 | `HINDSIGHT_API_XAI_OAUTH_BASE_URL` | Deployment-wide endpoint override. Takes precedence over `HINDSIGHT_API_LLM_BASE_URL`, which deployments often set for an unrelated proxy. | `https://api.x.ai/v1` |
 | `HINDSIGHT_API_XAI_OAUTH_CLIENT_ID` | OAuth client id used at login and refresh. | xAI's published Grok CLI client |
 | `HINDSIGHT_API_XAI_OAUTH_SCOPE` | Scope string requested at login. | vendor default |
@@ -677,13 +677,13 @@ member its own budget with `HINDSIGHT_API_LLM_<n>_MAX_RETRIES`.
 
 ### Built-in llama.cpp
 
-The `llamacpp` provider runs a llama.cpp server as a managed subprocess — no external LLM server needed. On first run it auto-downloads a default GGUF model (~3.5 GB) into `~/.hindsight/models`. Requires the `local-llm` extra: `pip install 'hindsight-api-slim[local-llm]'`.
+The `llamacpp` provider runs a llama.cpp server as a managed subprocess — no external LLM server needed. On first run it auto-downloads a default GGUF model (~3.5 GB) into `~/.arckhe-hindsight/models`. Requires the `local-llm` extra: `pip install 'hindsight-api-slim[local-llm]'`.
 
 > **⚠️ Not available in the Docker image**
 >
 The published `ghcr.io/vectorize-io/hindsight` image deliberately leaves llama.cpp out, so `HINDSIGHT_API_LLM_PROVIDER=llamacpp` cannot run there — it fails immediately with a message telling you so.
 
-For local inference in Docker, run llama.cpp as its own container and point Hindsight at its OpenAI-compatible API with `HINDSIGHT_API_LLM_PROVIDER=openai` and `HINDSIGHT_API_LLM_BASE_URL`. A ready-to-run setup is in [`docker/docker-compose/local-llm/`](https://github.com/vectorize-io/hindsight/tree/main/docker/docker-compose/local-llm).
+For local inference in Docker, run llama.cpp as its own container and point Hindsight at its OpenAI-compatible API with `HINDSIGHT_API_LLM_PROVIDER=openai` and `HINDSIGHT_API_LLM_BASE_URL`. A ready-to-run setup is in [`docker/docker-compose/local-llm/`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/docker/docker-compose/local-llm).
 | Variable | Description | Default |
 |----------|-------------|---------|
 | `HINDSIGHT_API_LLAMACPP_MODEL_PATH` | Path to a GGUF model file. If not set, auto-downloads `gemma-4-E2B-it-Q4_K_M` from HuggingFace. | Auto-download |
@@ -700,7 +700,7 @@ export HINDSIGHT_API_LLM_PROVIDER=llamacpp
 # Custom model with tuning
 export HINDSIGHT_API_LLM_PROVIDER=llamacpp
 export HINDSIGHT_API_LLM_MAX_CONCURRENT=2
-export HINDSIGHT_API_LLAMACPP_MODEL_PATH=~/.hindsight/models/my-model.gguf
+export HINDSIGHT_API_LLAMACPP_MODEL_PATH=~/.arckhe-hindsight/models/my-model.gguf
 export HINDSIGHT_API_LLAMACPP_CONTEXT_SIZE=16384
 export HINDSIGHT_API_LLAMACPP_NO_GRAMMAR=true  # faster, less reliable JSON
 export HINDSIGHT_API_LLAMACPP_EXTRA_ARGS="--n_threads 8"
@@ -710,7 +710,7 @@ export HINDSIGHT_API_LLAMACPP_EXTRA_ARGS="--n_threads 8"
 >
 The llama.cpp server is shared across all LLM operations (retain, reflect, consolidation). Set `HINDSIGHT_API_LLM_MAX_CONCURRENT=2` to allow retain and consolidation to run concurrently without blocking each other.
 
-Auto-downloaded models land in `~/.hindsight/models`. Keep that directory on persistent storage — if it is discarded between restarts, every restart re-downloads the full model.
+Auto-downloaded models land in `~/.arckhe-hindsight/models`. Keep that directory on persistent storage — if it is discarded between restarts, every restart re-downloads the full model.
 ### Per-Operation LLM Configuration
 
 Different memory operations have different requirements. **Retain** (fact extraction) benefits from models with strong structured output capabilities, while **Reflect** (reasoning/response generation) can use lighter, faster models. Configure separate LLM models for each operation to optimize for cost and performance.
@@ -932,13 +932,13 @@ pip install 'hindsight-api-slim[local-onnx]'
 uv sync --project hindsight-api-slim --extra local-onnx
 ```
 
-CUDA execution is opt-in. Set `HINDSIGHT_API_EMBEDDINGS_ONNX_DEVICE=cuda` only in an environment that has a compatible `onnxruntime-gpu` wheel and CUDA/cuDNN runtime. The official images intentionally keep the CPU runtime and do not grow when this feature is unused. For a Docker deployment, use the ready-to-build recipe at [`docker/docker-compose/cuda-onnx/`](https://github.com/vectorize-io/hindsight/tree/main/docker/docker-compose/cuda-onnx), which installs the GPU wheel into a private image based on the slim image:
+CUDA execution is opt-in. Set `HINDSIGHT_API_EMBEDDINGS_ONNX_DEVICE=cuda` only in an environment that has a compatible `onnxruntime-gpu` wheel and CUDA/cuDNN runtime. The official images intentionally keep the CPU runtime and do not grow when this feature is unused. For a Docker deployment, use the ready-to-build recipe at [`docker/docker-compose/cuda-onnx/`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/docker/docker-compose/cuda-onnx), which installs the GPU wheel into a private image based on the slim image:
 
 ```bash
 docker compose -f docker/docker-compose/cuda-onnx/docker-compose.yaml up --build
 ```
 
-The recipe accepts `BASE_IMAGE`, `ONNXRUNTIME_GPU_VERSION`, and `HINDSIGHT_API_EMBEDDINGS_ONNX_CUDA_DEVICE_ID` for release, runtime, and device selection. Hindsight fails startup when CUDA is requested but the provider is unavailable or the initialized session does not activate it; it does not silently fall back to CPU in that mode. The recipe installs CUDA/cuDNN libraries in the private image; the host needs a compatible NVIDIA driver and GPU passthrough. Individual operators may still run on CPU through normal graph partitioning. See the [recipe README](https://github.com/vectorize-io/hindsight/tree/main/docker/docker-compose/cuda-onnx) for dependency isolation, unreleased-checkout builds, and real GPU tests.
+The recipe accepts `BASE_IMAGE`, `ONNXRUNTIME_GPU_VERSION`, and `HINDSIGHT_API_EMBEDDINGS_ONNX_CUDA_DEVICE_ID` for release, runtime, and device selection. Hindsight fails startup when CUDA is requested but the provider is unavailable or the initialized session does not activate it; it does not silently fall back to CPU in that mode. The recipe installs CUDA/cuDNN libraries in the private image; the host needs a compatible NVIDIA driver and GPU passthrough. Individual operators may still run on CPU through normal graph partitioning. See the [recipe README](https://github.com/vectorize-io/arckhe-hindsight/tree/main/docker/docker-compose/cuda-onnx) for dependency isolation, unreleased-checkout builds, and real GPU tests.
 
 You can either let Hindsight download the model from Hugging Face at startup by setting `HINDSIGHT_API_EMBEDDINGS_ONNX_MODEL_ID`, or pre-download the ONNX graph and tokenizer files under the Hindsight repository root.
 
@@ -1520,7 +1520,7 @@ For advanced authentication (JWT, OAuth, multi-tenant schemas), implement a cust
 | `HINDSIGHT_API_BASE_PATH` | Base path for API when behind reverse proxy (e.g., `/hindsight`) | `""` (root) |
 | `HINDSIGHT_API_WORKERS` | Number of uvicorn worker processes | `1` |
 | `HINDSIGHT_API_ACCESS_LOG` | Enable uvicorn access log (`true`, `1`, `yes`, `on` to enable) | `false` |
-| `HINDSIGHT_API_DAEMON_LOG` | Where `--daemon` redirects the server's stdout and stderr. Set this per profile when several daemons run on one machine, so their output does not interleave into a single file. | `~/.hindsight/daemon.log` |
+| `HINDSIGHT_API_DAEMON_LOG` | Where `--daemon` redirects the server's stdout and stderr. Set this per profile when several daemons run on one machine, so their output does not interleave into a single file. | `~/.arckhe-hindsight/daemon.log` |
 | `HINDSIGHT_API_FREE_THREADING` | What to do when running on a free-threaded (`python3.14t`) interpreter: `strict` refuses to start if the GIL is still enabled, `warn` logs and continues, `off` disables the check. Unset lets the interpreter decide — `strict` on a free-threaded build, `off` on a normal one. | interpreter-dependent |
 | `HINDSIGHT_API_LOG_LEVEL` | Log level: `debug`, `info`, `warning`, `error` | `info` |
 | `HINDSIGHT_API_LOG_FORMAT` | Log format: `text` or `json` (structured logging for cloud platforms) | `text` |
@@ -2956,7 +2956,7 @@ curl -X DELETE http://localhost:8888/v1/default/banks/config-demo-bank/config
 
 ### Reverse Proxy / Subpath Deployment
 
-To deploy Hindsight under a subpath (e.g., `example.com/hindsight/`):
+To deploy Hindsight under a subpath (e.g., `example.com/arckhe-hindsight/`):
 
 1. Set both environment variables to the same path:
    ```bash
@@ -2965,14 +2965,14 @@ To deploy Hindsight under a subpath (e.g., `example.com/hindsight/`):
    ```
 
 2. Configure your reverse proxy to:
-   - Forward `/hindsight/*` requests to Hindsight
+   - Forward `/arckhe-hindsight/*` requests to Hindsight
    - Preserve the full path in forwarded requests
    - Set appropriate proxy headers (X-Forwarded-Proto, X-Forwarded-For)
 
 **Example: Nginx Configuration**
 
 ```nginx
-location /hindsight/ {
+location /arckhe-hindsight/ {
     proxy_pass http://localhost:8888/;
     proxy_set_header Host $host;
     proxy_set_header X-Real-IP $remote_addr;
@@ -3009,7 +3009,7 @@ http:
 - The base path must start with `/` and should NOT end with `/`
 - Both API and Control Plane should use the same base path
 - After setting environment variables, restart both services
-- OpenAPI docs will be available at `<base-path>/docs` (e.g., `/hindsight/docs`)
+- OpenAPI docs will be available at `<base-path>/docs` (e.g., `/arckhe-hindsight/docs`)
 
 **Complete Examples:**
 
@@ -3046,4 +3046,4 @@ HINDSIGHT_CP_DATAPLANE_API_URL=http://localhost:8888
 
 ---
 
-For configuration issues not covered here, please [open an issue](https://github.com/vectorize-io/hindsight/issues) on GitHub.
+For configuration issues not covered here, please [open an issue](https://github.com/vectorize-io/arckhe-hindsight/issues) on GitHub.

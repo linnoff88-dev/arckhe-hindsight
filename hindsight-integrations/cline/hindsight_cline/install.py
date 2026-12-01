@@ -61,7 +61,7 @@ def install_hooks(hooks_dir: Path) -> None:
 
 
 def write_user_config(api_url: str | None, api_token: str | None) -> None:
-    """Persist connection settings to ``~/.hindsight/cline.json`` (stable across updates)."""
+    """Persist connection settings to ``~/.arckhe-hindsight/cline.json`` (stable across updates)."""
     if not api_url and not api_token:
         return
     config_dir = Path.home() / ".hindsight"
@@ -95,7 +95,7 @@ def run_install(
 
     print("Installing Hindsight memory for Cline...")
     print(f"  Hooks dir : {hooks_dir}")
-    print(f"  API URL   : {api_url or '(set later in ~/.hindsight/cline.json)'}")
+    print(f"  API URL   : {api_url or '(set later in ~/.arckhe-hindsight/cline.json)'}")
     print()
 
     install_hooks(hooks_dir)
@@ -134,4 +134,4 @@ def run_uninstall(project_dir: Path | None = None, global_install: bool = False)
         print(f"No Hindsight hooks found in {hooks_dir} — nothing to remove")
 
     print()
-    print("User config at ~/.hindsight/cline.json was preserved.")
+    print("User config at ~/.arckhe-hindsight/cline.json was preserved.")

@@ -27,7 +27,7 @@ This post is a walkthrough of the new Hindsight integration for Gemini Spark. It
 - The Hindsight integration is **config-only**. There's nothing to `pip install` and no daemon that runs beside Spark. You register Hindsight as an MCP server and Spark calls its `recall` and `retain` tools.
 - **Memory is agent-initiated, not hook-driven.** Unlike the Cline or Claude Code integrations, Spark decides when to recall and when to retain, because third parties can't see Spark's prompt assembly or its transcripts.
 - **Hindsight Cloud is the simplest path:** point Spark at `https://api.hindsight.vectorize.io/mcp` with a Bearer token, done.
-- **Self-hosting works too,** but Spark only speaks OAuth 2.1 to MCP servers, so you put the [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy) in front of your instance.
+- **Self-hosting works too,** but Spark only speaks OAuth 2.1 to MCP servers, so you put the [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy) in front of your instance.
 - The bank Spark writes to is a normal Hindsight bank. The same memories are readable from Claude Code, Cline, the API, or any other integration.
 
 ## Why Spark Is Different
@@ -62,7 +62,7 @@ No proxy, no tunnel, no infrastructure. The Cloud endpoint is already an OAuth-c
 
 ### With self-hosted Hindsight
 
-If you run Hindsight yourself, there's one wrinkle: Spark only speaks **OAuth 2.1** to MCP servers. A raw `hindsight-embed` MCP server with a static token won't satisfy that handshake. The integration ships a Cloudflare Worker, [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy), that acts as the OAuth authorization server Spark expects and bridges the authenticated request to your Hindsight API token:
+If you run Hindsight yourself, there's one wrinkle: Spark only speaks **OAuth 2.1** to MCP servers. A raw `hindsight-embed` MCP server with a static token won't satisfy that handshake. The integration ships a Cloudflare Worker, [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy), that acts as the OAuth authorization server Spark expects and bridges the authenticated request to your Hindsight API token:
 
 ```
 Gemini Spark (Google Cloud)
@@ -91,7 +91,7 @@ For most people, Cloud removes all of this. The proxy exists for teams that need
 ### Option 2: Self-hosted
 
 1. Deploy a Hindsight instance and run the `hindsight-embed` MCP server pointed at it, exposed on a public HTTPS endpoint.
-2. Deploy the [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy), since Spark only speaks OAuth 2.1 to MCP servers.
+2. Deploy the [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy), since Spark only speaks OAuth 2.1 to MCP servers.
 3. Register the proxy URL in Spark's MCP config (below).
 
 ### Register Hindsight in Spark
@@ -128,7 +128,7 @@ tools:
         preference, or decision worth remembering.
 ```
 
-For self-hosting, swap the endpoint for your `cloudflare-oauth-proxy` URL. Both example files live in the [integration directory](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/gemini-spark): [`mcp_config.example.json`](https://github.com/vectorize-io/hindsight/blob/main/hindsight-integrations/gemini-spark/mcp_config.example.json) and [`manifest.example.yaml`](https://github.com/vectorize-io/hindsight/blob/main/hindsight-integrations/gemini-spark/manifest.example.yaml).
+For self-hosting, swap the endpoint for your `cloudflare-oauth-proxy` URL. Both example files live in the [integration directory](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/gemini-spark): [`mcp_config.example.json`](https://github.com/vectorize-io/arckhe-hindsight/blob/main/hindsight-integrations/gemini-spark/mcp_config.example.json) and [`manifest.example.yaml`](https://github.com/vectorize-io/arckhe-hindsight/blob/main/hindsight-integrations/gemini-spark/manifest.example.yaml).
 
 A note on the manifest: its shape follows the developer guidance Google published with Antigravity 2.0. Once the formal schema lands, the manifest field names may need a small adjustment. The MCP config for the desktop client is the more stable of the two today.
 
@@ -174,6 +174,6 @@ Then start a fresh conversation and ask Spark what it knows about your TypeScrip
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
 - **Integration docs:** [Gemini Spark + Hindsight](/sdks/integrations/gemini-spark)
-- **Source:** [vectorize-io/hindsight/hindsight-integrations/gemini-spark](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/gemini-spark)
-- **OAuth proxy:** [cloudflare-oauth-proxy](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy)
+- **Source:** [vectorize-io/arckhe-hindsight/hindsight-integrations/gemini-spark](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/gemini-spark)
+- **OAuth proxy:** [cloudflare-oauth-proxy](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy)
 - **Why MCP for memory:** [Native OAuth for MCP Clients](https://hindsight.vectorize.io/blog/2026/03/27/mcp-oauth-native)

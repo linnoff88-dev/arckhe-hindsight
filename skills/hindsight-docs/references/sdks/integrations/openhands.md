@@ -36,4 +36,4 @@ hindsight-openhands init --api-token YOUR_HINDSIGHT_API_KEY --bank-id my-project
 | `hindsight-openhands status` | Show whether the server + rule are configured |
 | `hindsight-openhands uninstall` | Remove the server + rule |
 
-See the [package README](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/openhands) for full configuration options.
+See the [package README](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/openhands) for full configuration options.

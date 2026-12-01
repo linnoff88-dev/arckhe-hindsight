@@ -13,7 +13,7 @@
  *            cadence, and again on session.idle — only the idle pass can see the agent's reply.
  *
  * The recall/inject/seed/write-back logic is a harness-agnostic RuntimeCore; the opencode adapter
- * binds it to opencode's plugin API. All configuration comes from ~/.hindsight/coding-agent.json
+ * binds it to opencode's plugin API. All configuration comes from ~/.arckhe-hindsight/coding-agent.json
  * (no environment variables) — see core/config.ts for the shape and defaults.
  *
  * The body lives in harness/plugin-entry.ts, shared with the Kilo entry (src/kilo.ts) — Kilo CLI is

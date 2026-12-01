@@ -78,4 +78,4 @@ Get an LLM-synthesized answer over the bank. Returns `text`.
 
 ## Source
 
-- GitHub: [`hindsight-integrations/dify`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/dify)
+- GitHub: [`hindsight-integrations/dify`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/dify)

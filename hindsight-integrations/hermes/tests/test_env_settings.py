@@ -1,5 +1,5 @@
 """Settings a profile can give through its environment (``.env``) when it has no
-``hindsight/config.json``: the retain label, both status-line indicators and synchronous recall."""
+``arckhe-hindsight/config.json``: the retain label, both status-line indicators and synchronous recall."""
 
 import hindsight_hermes as plugin
 from conftest import SECRETS, FakeClient

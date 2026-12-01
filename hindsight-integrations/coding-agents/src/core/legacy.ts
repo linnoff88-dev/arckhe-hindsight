@@ -86,7 +86,7 @@ export function legacyClaudePluginWarning(key: string): string {
 /**
  * The old per-agent plugins that shipped a user config, and its filename.
  *
- * Only these two ever adopted the `~/.hindsight/<agent>.json` convention — the other superseded
+ * Only these two ever adopted the `~/.arckhe-hindsight/<agent>.json` convention — the other superseded
  * integrations (Cursor CLI, Copilot CLI, opencode, Cline) have no such file, so there is no
  * endpoint of theirs to carry. Both use IDENTICAL key names, which is why one reader serves both.
  */

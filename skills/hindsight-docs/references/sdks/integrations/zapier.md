@@ -94,4 +94,4 @@ Instant triggers (REST Hooks) that fire when a memory event completes in a bank:
 
 ## Source
 
-- GitHub: [`hindsight-integrations/zapier`](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/zapier)
+- GitHub: [`hindsight-integrations/zapier`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/zapier)

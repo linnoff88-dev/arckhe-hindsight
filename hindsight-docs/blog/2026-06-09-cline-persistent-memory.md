@@ -55,7 +55,7 @@ Task completes ─ TaskComplete ──► retain(accumulated transcript + summar
 Task cancelled ─ TaskCancel ────► retain(partial transcript)
 ```
 
-One Cline-specific detail worth knowing: **Cline doesn't hand hooks a transcript.** Each hook gets the task ID and the current event payload, not the running conversation. The integration accumulates each task's prompts in `~/.hindsight/cline/state/` as it goes, and the end-of-task hook reads that back to retain the full transcript at once. The model never sees this bookkeeping; it just sees memories show up in context when relevant.
+One Cline-specific detail worth knowing: **Cline doesn't hand hooks a transcript.** Each hook gets the task ID and the current event payload, not the running conversation. The integration accumulates each task's prompts in `~/.arckhe-hindsight/cline/state/` as it goes, and the end-of-task hook reads that back to retain the full transcript at once. The model never sees this bookkeeping; it just sees memories show up in context when relevant.
 
 ## Installing
 
@@ -89,7 +89,7 @@ Cline hooks run on **macOS and Linux only**. They use Python 3 (any modern syste
 
 ## Hindsight Cloud (Recommended)
 
-The fastest path is Hindsight Cloud: no daemon to keep alive, memory syncs across machines, and the extraction work happens server-side. That matters more for Cline than for a server-side agent. Cline lives in VS Code, which most developers use across a laptop, a desktop, and sometimes a remote dev box; Cloud means the same memory bank shows up everywhere without copying files around. Because extraction runs server-side, you also don't have to thread an LLM API key into the hook environment (the retain hook would otherwise need one to call the extraction model), and there's no `hindsight-api` process you have to remember to start before opening VS Code. The installer's `--api-url` and `--api-token` flags configure it in one step. Your connection settings land in `~/.hindsight/cline.json`, which is stable across reinstalls:
+The fastest path is Hindsight Cloud: no daemon to keep alive, memory syncs across machines, and the extraction work happens server-side. That matters more for Cline than for a server-side agent. Cline lives in VS Code, which most developers use across a laptop, a desktop, and sometimes a remote dev box; Cloud means the same memory bank shows up everywhere without copying files around. Because extraction runs server-side, you also don't have to thread an LLM API key into the hook environment (the retain hook would otherwise need one to call the extraction model), and there's no `hindsight-api` process you have to remember to start before opening VS Code. The installer's `--api-url` and `--api-token` flags configure it in one step. Your connection settings land in `~/.arckhe-hindsight/cline.json`, which is stable across reinstalls:
 
 ```json
 {
@@ -137,7 +137,7 @@ With Hindsight, the same task opens with recalled context: that `auth_v2` is dep
 
 ## Per-Project Memory
 
-By default all Cline tasks share a single bank (`cline`). To give each project its own isolated bank, switch to dynamic bank IDs in `~/.hindsight/cline.json`:
+By default all Cline tasks share a single bank (`cline`). To give each project its own isolated bank, switch to dynamic bank IDs in `~/.arckhe-hindsight/cline.json`:
 
 ```json
 {
@@ -170,7 +170,7 @@ See [Shared Memory for AI Coding Agents](https://hindsight.vectorize.io/blog/202
 
 ## Key Configuration Options
 
-Settings live in `~/.hindsight/cline.json` (personal overrides) or the installed `settings.json` (defaults). Every setting can also be set via `HINDSIGHT_*` environment variables.
+Settings live in `~/.arckhe-hindsight/cline.json` (personal overrides) or the installed `settings.json` (defaults). Every setting can also be set via `HINDSIGHT_*` environment variables.
 
 | Setting         | Default                  | What it does                                            |
 | --------------- | ------------------------ | ------------------------------------------------------- |
@@ -230,6 +230,6 @@ echo '{"hookName":"UserPromptSubmit","prompt":"how do we authenticate?","taskId"
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
 - **Integration docs:** [Cline + Hindsight](/sdks/integrations/cline)
-- **Source:** [vectorize-io/hindsight/hindsight-integrations/cline](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/cline)
+- **Source:** [vectorize-io/arckhe-hindsight/hindsight-integrations/cline](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cline)
 - **Team memory:** [Shared Memory for AI Coding Agents](https://hindsight.vectorize.io/blog/2026/03/31/team-shared-memory-ai-coding-agents)
 - **Windows alternative:** [Hermes Agent with Hindsight](https://hindsight.vectorize.io/blog/2026/06/01/hermes-hindsight-windows-setup)

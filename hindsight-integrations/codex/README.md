@@ -27,7 +27,7 @@ curl -fsSL https://hindsight.vectorize.io/get-codex | bash
 ```
 
 The installer:
-1. Downloads scripts to `~/.hindsight/codex/scripts/`
+1. Downloads scripts to `~/.arckhe-hindsight/codex/scripts/`
 2. Writes `~/.codex/hooks.json` with absolute paths to the scripts
 3. Adds `codex_hooks = true` to `~/.codex/config.toml`
 
@@ -39,9 +39,9 @@ curl -fsSL https://hindsight.vectorize.io/get-codex | bash -s -- --uninstall
 
 ## Configuration
 
-The default config is written to `~/.hindsight/codex/settings.json` on first install.
+The default config is written to `~/.arckhe-hindsight/codex/settings.json` on first install.
 
-For personal overrides (stable across updates), create `~/.hindsight/codex.json`:
+For personal overrides (stable across updates), create `~/.arckhe-hindsight/codex.json`:
 
 ```json
 {

@@ -16,9 +16,9 @@ to switch over while keeping the same memory bank.
 Long-term memory with knowledge graph, entity resolution, and multi-strategy retrieval. Supports cloud, local embedded, and local external modes.
 
 A [Hermes Agent](https://github.com/NousResearch/hermes-agent) memory-provider plugin, installed from
-the Hermes plugin catalog. It used to ship inside Hermes as `plugins/memory/hindsight/`; Nous Research
+the Hermes plugin catalog. It used to ship inside Hermes as `plugins/memory/arckhe-hindsight/`; Nous Research
 moved every memory provider out of the core tree, so it is now maintained by the Hindsight team in
-[vectorize-io/hindsight](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/hermes)
+[vectorize-io/hindsight](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/hermes)
 and the catalog pins it from there.
 
 [View Changelog →](../../changelog/integrations/hermes.md)
@@ -63,7 +63,7 @@ CUDA wheels torch pulls there) that cloud-mode users would pay for nothing.
 internally — `hindsight_embed.get_embed_manager()` plus `hindsight_client.Hindsight` — instead of
 importing it. **Existing embedded users keep everything**: the profile decides the daemon, so the
 database (`~/.pg0/instances/hindsight-embed-<profile>/`) and the profile env
-(`~/.hindsight/profiles/<profile>.env`) are the same files, read the same way. No migration step, no
+(`~/.arckhe-hindsight/profiles/<profile>.env`) are the same files, read the same way. No migration step, no
 re-setup.
 
 The plugin no longer calls `tools.lazy_deps.install_specs` from anywhere. On package-manager Hermes
@@ -74,7 +74,7 @@ import missing (NousResearch/hermes-agent#126494, fixed upstream in af26acab73 t
 
 ## Coming from the built-in provider
 
-Hindsight used to ship inside Hermes as `plugins/memory/hindsight/`. Nous Research removed that copy
+Hindsight used to ship inside Hermes as `plugins/memory/arckhe-hindsight/`. Nous Research removed that copy
 on 2026-09-23 and the provider now installs from the catalog instead. **You do not need to do
 anything** — and your memories are not affected.
 
@@ -88,9 +88,9 @@ disk, looks the name up in the plugin catalog and installs it at the reviewed co
 ```
 
 Your data never lived in the Hermes tree: memories are in your Hindsight bank — Hindsight Cloud, or
-for `local_embedded` the profile directory `~/.hindsight/profiles/<profile>` and its embedded
+for `local_embedded` the profile directory `~/.arckhe-hindsight/profiles/<profile>` and its embedded
 PostgreSQL instance. Moving the provider code does not touch any of it, and your
-`~/.hermes/hindsight/config.json` is read exactly as before.
+`~/.hermes/arckhe-hindsight/config.json` is read exactly as before.
 
 If the migration can't run — offline, or the catalog fetch fails — Hermes prints the manual
 one-liner rather than starting silently without memory:
@@ -128,7 +128,7 @@ with "already exists"; `plugins update` is the command that re-pins.
 For a version you choose and freeze, install with an explicit commit:
 
 ```bash
-hermes plugins install vectorize-io/hindsight/hindsight-integrations/hermes \
+hermes plugins install vectorize-io/arckhe-hindsight/hindsight-integrations/hermes \
   --force --ref <40-character-commit-sha>
 ```
 
@@ -138,9 +138,9 @@ the trailing `\` at the end of the first one or join them into a single line, si
 by anything other than a newline is also a parse error.
 
 `--ref` takes a full 40-character commit SHA and **rejects tag names**, so take the SHA from the
-release notes of the [release](https://github.com/vectorize-io/hindsight/releases) you want rather
+release notes of the [release](https://github.com/vectorize-io/arckhe-hindsight/releases) you want rather
 than typing `v1.1.0`. The copy button beside a commit on
-[the plugin's history](https://github.com/vectorize-io/hindsight/commits/main/hindsight-integrations/hermes)
+[the plugin's history](https://github.com/vectorize-io/arckhe-hindsight/commits/main/hindsight-integrations/hermes)
 gives you the full SHA; the abbreviated one shown on screen is too short.
 
 A `--ref` install is marked pinned, and `hermes plugins update hindsight` deliberately refuses to
@@ -151,7 +151,7 @@ move it — install again with a new `--ref` when you want a different version.
 For fixes before they reach the catalog. Install from the source path rather than the catalog name:
 
 ```bash
-hermes plugins install vectorize-io/hindsight/hindsight-integrations/hermes
+hermes plugins install vectorize-io/arckhe-hindsight/hindsight-integrations/hermes
 hermes plugins update hindsight    # now a git pull of our main branch
 ```
 
@@ -192,7 +192,7 @@ Hermes spins up a local Hindsight daemon with built-in PostgreSQL. Requires an L
 Supports any OpenAI-compatible LLM endpoint (llama.cpp, vLLM, LM Studio, etc.) — pick `openai_compatible` as the provider and enter the base URL.
 
 Daemon startup logs: `~/.hermes/logs/hindsight-embed.log`
-Daemon runtime logs: `~/.hindsight/profiles/<profile>.log`
+Daemon runtime logs: `~/.arckhe-hindsight/profiles/<profile>.log`
 
 To open the Hindsight web UI (local embedded mode only):
 ```bash
@@ -205,12 +205,12 @@ Points the plugin at an existing Hindsight instance you're already running (Dock
 
 ## Config
 
-Each Hermes profile has its own config file: `$HERMES_HOME/hindsight/config.json` (`~/.hermes/hindsight/config.json`
+Each Hermes profile has its own config file: `$HERMES_HOME/arckhe-hindsight/config.json` (`~/.hermes/arckhe-hindsight/config.json`
 for the default profile). `hermes memory setup` writes it. The plugin reads the first of these that exists and is
 not empty:
 
-1. `$HERMES_HOME/hindsight/config.json` — this profile only
-2. `~/.hindsight/config.json` — shared by every profile
+1. `$HERMES_HOME/arckhe-hindsight/config.json` — this profile only
+2. `~/.arckhe-hindsight/config.json` — shared by every profile
 3. Environment variables (see Environment Variables)
 
 A profile has exactly one config. To give one profile different banks per repository, workspace, platform or user,
@@ -238,19 +238,19 @@ Some keys also accept an older name: `apiKey` for `api_key`, `budget` for `recal
 | `mirror_to_own_bank` | `false` | Also write to `bank_id` when the template resolves to a different bank, so a profile keeps its own memory while working in project banks. |
 | `additional_banks` | — | Extra banks to write to and recall from, in priority order. |
 | `recall_additional_banks` | — | Extra banks to recall from but never write to, searched after the write banks. Alias `recallAdditionalBanks`, the name the Claude Code integration uses. A bank also listed in `additional_banks` stays writable. |
-| `trusted_project_dirs` | — | Absolute folders whose git repositories may choose their own bank with a `.hindsight/config.toml`. Empty by default, so a cloned repository cannot redirect your memory. |
+| `trusted_project_dirs` | — | Absolute folders whose git repositories may choose their own bank with a `.arckhe-hindsight/config.toml`. Empty by default, so a cloned repository cannot redirect your memory. |
 | `bank_mission` | — | Read but not applied to the bank. To set a bank's reflect mission, use the bank's config (control plane or `PATCH /v1/default/banks/{bank_id}/config`). |
 | `bank_retain_mission` | — | Read but not applied to the bank. To set a bank's retain mission, use the bank's config, as above. |
 
 #### Multiple banks
 
-The primary bank is chosen in this order: a `.hindsight/config.toml` in a trusted repository, then `bank_id_template`, then `HINDSIGHT_BANK_ID` or `bank_id`. Writes go to the primary, then `bank_id` when `mirror_to_own_bank` is on, then each `additional_banks` entry. Recall searches the same banks and then each `recall_additional_banks` entry, all at once, each with the configured budget and `recall_max_tokens`; results are merged in that order and deduplicated by text. Reflect uses the primary bank only.
+The primary bank is chosen in this order: a `.arckhe-hindsight/config.toml` in a trusted repository, then `bank_id_template`, then `HINDSIGHT_BANK_ID` or `bank_id`. Writes go to the primary, then `bank_id` when `mirror_to_own_bank` is on, then each `additional_banks` entry. Recall searches the same banks and then each `recall_additional_banks` entry, all at once, each with the configured budget and `recall_max_tokens`; results are merged in that order and deduplicated by text. Reflect uses the primary bank only.
 
 The three list settings take a JSON list or comma-separated text; use the JSON form for a value that contains a comma.
 
 A failing extra bank is skipped for five minutes, with one warning when it goes down and one info line when it answers again; recall and writes cool down separately, and a bank misses the writes made while its writes are cooling down. An extra bank that has not answered after 80% of `timeout` counts as failing, so it never costs the primary its results. A failing primary bank fails the call exactly as it does with a single bank, and a write stops there, before any extra bank is touched.
 
-A repository that is itself inside one of the `trusted_project_dirs` (a linked worktree is judged by where the worktree is) can name its bank in `.hindsight/config.toml` at its root or in any folder below it:
+A repository that is itself inside one of the `trusted_project_dirs` (a linked worktree is judged by where the worktree is) can name its bank in `.arckhe-hindsight/config.toml` at its root or in any folder below it:
 
 ```toml
 bank_id = "acme-billing"
@@ -283,12 +283,12 @@ The lookup stops at the repository root. Only `bank_id` is read.
 >
 > Per [Hindsight's docs](../../developer/observations.md), observations are the **consolidated** knowledge layer Hindsight builds on top of raw facts: deduplicated beliefs grounded in evidence, refined as new facts arrive, with proof counts and freshness signals. Raw `world` / `experience` facts are the individual supporting evidence that feeds them. For per-turn context injection, observations are denser per token and avoid feeding the model multiple raw facts that one observation already summarizes.
 >
-> Restore the broad recall with `"recall_types": "observation,world,experience"` (string or JSON list) in `~/.hermes/hindsight/config.json`. This applies to **both** auto-recall and the `hindsight_recall` tool — both read the same `recall_types` setting (the tool schema has no per-call `types` argument), so narrowing the default narrows both paths.
+> Restore the broad recall with `"recall_types": "observation,world,experience"` (string or JSON list) in `~/.hermes/arckhe-hindsight/config.json`. This applies to **both** auto-recall and the `hindsight_recall` tool — both read the same `recall_types` setting (the tool schema has no per-call `types` argument), so narrowing the default narrows both paths.
 
 > **Tip — `recall_min_scores` against off-topic recall.** Recall ranks, it does not judge relevance: a question
 > unrelated to anything stored still comes back with up to `recall_max_tokens` of the least-bad memories. The
 > `reranker` score separates the two cleanly — on a small bank relevant hits scored 0.7-0.97 and unrelated ones
-> 0.0-0.1 — so `"recall_min_scores": {"reranker": 0.25}` in `~/.hermes/hindsight/config.json` turns that noise
+> 0.0-0.1 — so `"recall_min_scores": {"reranker": 0.25}` in `~/.hermes/arckhe-hindsight/config.json` turns that noise
 > into an empty recall. The server only guarantees `reranker` and `final` floors; a `semantic` or `keyword` floor
 > prunes just its own retrieval arm there, and a result found by another arm still comes back with a `null` score
 > for that stage. The plugin therefore also checks every floor against the scores each result reports, and rejects
@@ -334,12 +334,12 @@ The lookup stops at the repository root. Only `bank_id` is read.
 | `llm_model` | — | Model name (e.g. `gpt-4o-mini`, `qwen/qwen3.5-9b`). The setup wizard suggests one per provider. |
 | `llm_base_url` | — | Endpoint URL for `openai_compatible` (e.g. `http://192.168.1.10:8080/v1`). Falls back to `HINDSIGHT_API_LLM_BASE_URL`. |
 | `llm_api_key` | — | LLM API key. Usually left out of the file: the setup wizard stores it in `$HERMES_HOME/.env` as `HINDSIGHT_LLM_API_KEY`. |
-| `profile` | `hermes` | Name of the local daemon profile: its data, log and env file under `~/.hindsight/profiles/` are named after it. Give two Hermes profiles different values to keep their local memory apart. |
+| `profile` | `hermes` | Name of the local daemon profile: its data, log and env file under `~/.arckhe-hindsight/profiles/` are named after it. Give two Hermes profiles different values to keep their local memory apart. |
 | `idle_timeout` | `300` | Seconds of inactivity before the daemon stops; `0` keeps it running. Falls back to `HINDSIGHT_IDLE_TIMEOUT`. |
 | `port_health_grace_timeout` | `30` | Seconds to wait for a slow daemon health check before restarting it. Raise on busy or low-resource machines. `HINDSIGHT_EMBED_PORT_HEALTH_GRACE_TIMEOUT` wins when set. |
 
 The embedded daemon is a subprocess that cannot see the per-turn secret
-scope, so it reads the key from `~/.hindsight/profiles/<profile>.env`
+scope, so it reads the key from `~/.arckhe-hindsight/profiles/<profile>.env`
 (materialized owner-only at setup and on config change). Key resolution
 order is explicit config → secret scope → the on-disk profile env, and the
 rewrite path is fail-closed: a build with no key never clobbers a profile
@@ -449,7 +449,7 @@ process, and first use downloads it if no `hindsight-api` binary is present yet.
 
 ```bash
 cat ~/.hermes/logs/hindsight-embed.log     # startup
-cat ~/.hindsight/profiles/<profile>.log    # daemon runtime
+cat ~/.arckhe-hindsight/profiles/<profile>.log    # daemon runtime
 ```
 
 **Recall returns nothing** — memories need at least one retain cycle, and extraction is an LLM call.

@@ -71,7 +71,7 @@ api:
   # affinity: {}
 
   # Persistent volume for local model cache (reranker, embeddings)
-  # Models are downloaded to /home/hindsight/.cache on first use.
+  # Models are downloaded to /home/arckhe-hindsight/.cache on first use.
   # Without persistence, models are re-downloaded on every pod restart.
   #
   # For production, prefer baking models into a custom image instead of

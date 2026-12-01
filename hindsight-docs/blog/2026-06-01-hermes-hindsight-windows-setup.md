@@ -140,10 +140,10 @@ The Hindsight v0.5.5 release added [native Windows support for embedded mode](/b
 
 A few things to watch for, distilled from the Windows CI runs and user reports:
 
-- **UTF-8 encoding** — Hermes and Hindsight log status with checkmarks and box-drawing characters (✓, ─, │) that crash Windows's default `cp1252` codec. If you see a `UnicodeEncodeError` on first run, set `PYTHONUTF8=1` and `PYTHONIOENCODING=utf-8` in your PowerShell profile. The Hindsight [Windows smoke test](https://github.com/vectorize-io/hindsight/blob/main/.github/workflows/windows-smoke.yml) sets both on every run for the same reason.
-- **First-boot Postgres init time** (Local Embedded only) — 60–90 seconds on a cold Windows machine while `pg0` unpacks Postgres and runs `initdb`. Logs land at `~/.hindsight/profiles/<profile>.log`.
+- **UTF-8 encoding** — Hermes and Hindsight log status with checkmarks and box-drawing characters (✓, ─, │) that crash Windows's default `cp1252` codec. If you see a `UnicodeEncodeError` on first run, set `PYTHONUTF8=1` and `PYTHONIOENCODING=utf-8` in your PowerShell profile. The Hindsight [Windows smoke test](https://github.com/vectorize-io/arckhe-hindsight/blob/main/.github/workflows/windows-smoke.yml) sets both on every run for the same reason.
+- **First-boot Postgres init time** (Local Embedded only) — 60–90 seconds on a cold Windows machine while `pg0` unpacks Postgres and runs `initdb`. Logs land at `~/.arckhe-hindsight/profiles/<profile>.log`.
 - **Long file paths** — if your home directory or workspace lives deep in the tree, enable `LongPathsEnabled` in the registry. Hindsight itself stays under the 260-char limit, but some Python wheel installs don't.
-- **Antivirus on the daemon** — Windows Defender occasionally flags the embedded Postgres binary on first unpack. Add `~/.hindsight/` to the exclusion list if you hit slow startup or quarantine warnings.
+- **Antivirus on the daemon** — Windows Defender occasionally flags the embedded Postgres binary on first unpack. Add `~/.arckhe-hindsight/` to the exclusion list if you hit slow startup or quarantine warnings.
 
 ---
 
