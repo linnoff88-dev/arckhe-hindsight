@@ -1,6 +1,6 @@
 # Hindsight — memory for agents that learns
 
-[![Hindsight — memory that learns](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Hindsight — memory that learns](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-hindsight/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Hindsight is a long-term memory system for AI agents, created by Vectorize and o
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-hindsight/
 
 ## About this repository
 

@@ -1,6 +1,6 @@
 # Hindsight — memoria para agentes que aprende
 
-[![Hindsight — memoria que aprende](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Hindsight — memoria que aprende](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-hindsight/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Hindsight es un sistema de memoria de largo plazo para agentes de IA, creado por
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-hindsight/guia/es/**
 
 ## Sobre este repositorio
 

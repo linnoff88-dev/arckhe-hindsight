@@ -54,7 +54,7 @@
   --chart-1: #2C82F5;
   --chart-2: #10B981;
   --chart-3: #8B5CF6;
-  --chart-4: #F59E0B;
+  --chart-4: #6C67BD;
   --chart-5: #EC4899;
 
   /* Chip treatment — used by components/ui/facet-chip.tsx, the only place tags,
@@ -143,7 +143,7 @@
      values, operation dots). Distinct from #10B981, which is the Experience
      chart series — different token, don't conflate them. */
   --hs-success: #00BC7D;
-  --hs-warning: #F59E0B;
+  --hs-warning: #6C67BD;
   --hs-danger: #D4183D;
   --hs-info: #0074D9;
   --hs-neutral: #6C7586;
@@ -154,7 +154,7 @@
   --hs-chart-world: #2C82F5;
   --hs-chart-experience: #10B981;
   --hs-chart-observations: #8B5CF6;
-  --hs-chart-temporal: #F59E0B;
+  --hs-chart-temporal: #6C67BD;
   --hs-chart-semantic: #009296;
   --hs-chart-entity: #EC4899;
 }
@@ -184,7 +184,7 @@
   --chart-1: #2C82F5;
   --chart-2: #10B981;
   --chart-3: #8B5CF6;
-  --chart-4: #F59E0B;
+  --chart-4: #6C67BD;
   --chart-5: #EC4899;
 
   /* Chip treatment on the dark surface (see :root for rationale). */
