@@ -1,6 +1,6 @@
 # Hindsight — memória para agentes que aprende
 
-[![Hindsight — memória que aprende](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-hindsight/guia/)
+[![Hindsight — memória que aprende](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-hindsight/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -36,4 +36,4 @@ O provedor `claude-code` usa a sua assinatura Claude Pro/Max (uso pessoal e loca
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-hindsight) · conteúdo aberto e gratuito sobre IA na prática
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-hindsight/guia/index.html) · conteúdo aberto e gratuito sobre IA na prática
