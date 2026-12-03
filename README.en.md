@@ -36,4 +36,4 @@ The `claude-code` provider uses your Claude Pro/Max subscription (personal, loca
 
 ---
 
-[ARCKHÉ AI](https://ARCKHÉ AI) · open, free content about practical AI
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · open, free content about practical AI

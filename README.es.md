@@ -36,4 +36,4 @@ El proveedor `claude-code` usa tu suscripción Claude Pro/Max (uso personal y lo
 
 ---
 
-[ARCKHÉ AI](https://ARCKHÉ AI) · contenido abierto y gratuito sobre IA en la práctica
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · contenido abierto y gratuito sobre IA en la práctica
