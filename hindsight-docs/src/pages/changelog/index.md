@@ -7,7 +7,7 @@ import PageHero from '@site/src/components/PageHero';
 <PageHero title="Changelog" subtitle="User-facing changes only. Internal maintenance and infrastructure updates are omitted." />
 
 This page covers the Hindsight core (API, CLI, control plane). Each integration is released on its own
-cadence and has its own changelog — find it on the [integration's page](/integrations).
+cadence and has its own changelog — find it on the [integration's page](/).
 
 ## [1.0.0](https://github.com/vectorize-io/arckhe-hindsight/releases/tag/v1.0.0)
 
@@ -1909,7 +1909,7 @@ This release alters high-volume tables (`memory_units_bm25`). Migrations run on 
 
 ## [0.4.0](https://github.com/vectorize-io/arckhe-hindsight/releases/tag/v0.4.0)
 
-**Observations**, **Mental Models**, new **Agentic Reflect** and Directives, read the [announcement](/blog/learning-capabilities).
+**Observations**, **Mental Models**, new **Agentic Reflect** and Directives, read the [announcement](/).
 
 **Features**
 

@@ -5,11 +5,11 @@ slug: "2026/08/26/knowledge-base-mcp-tools"
 date: 2026-08-26T12:00
 tags: [hindsight, knowledge-pages, mcp, agent-memory, knowledge-base, self-updating-docs]
 description: "Hindsight 0.9.2 turns the knowledge base into a native MCP surface: seven agent-facing tools to browse, search, create, update, and prune its own wiki, over the same connection it already uses to retain and recall."
-image: /img/blog/knowledge-base-mcp-tools.png
+image: /
 hide_table_of_contents: true
 ---
 
-![The Hindsight knowledge base as a native MCP surface: seven agent-facing tools to read, search, and maintain a self-healing wiki over the same connection an agent uses to retain and recall](/img/blog/knowledge-base-mcp-tools.png)
+![The Hindsight knowledge base as a native MCP surface: seven agent-facing tools to read, search, and maintain a self-healing wiki over the same connection an agent uses to retain and recall](/)
 
 A [Hindsight](https://hindsight.vectorize.io) knowledge base is the readable, self-healing wiki sitting on top of your agent's memory: pages that distill what the agent knows into something a human can skim, and that rebuild themselves as the underlying memory changes.
 

@@ -8,7 +8,7 @@ description: "Add long-term memory to Cursor with Hindsight. Automatically recal
 
 Biomimetic long-term memory for [Cursor](https://cursor.com) using [Hindsight](https://vectorize.io/hindsight). Automatically recalls relevant project context at session start and retains conversation transcripts after each task — adapted to Cursor's hook-based plugin architecture with MCP for on-demand tools.
 
-[View Changelog →](/changelog/integrations/cursor)
+[View Changelog →](/)
 
 ## How It Works
 

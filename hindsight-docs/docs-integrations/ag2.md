@@ -8,7 +8,7 @@ description: "Add long-term persistent memory to your AG2 (AutoGen) agents with 
 
 Persistent long-term memory for [AG2](https://ag2.ai) agents (community AutoGen fork). Give your agents retain/recall/reflect tools that persist across conversations.
 
-[View Changelog →](/changelog/integrations/ag2)
+[View Changelog →](/)
 
 ## Features
 

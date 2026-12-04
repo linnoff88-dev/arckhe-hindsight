@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, autogen, agents, memory]
 description: "Add AutoGen memory with Hindsight using the hindsight-autogen tools, so your AssistantAgent can retain, recall, and reflect on long-term memory across conversations."
-image: /img/guides/guide-autogen-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add AutoGen Memory with Hindsight](/img/guides/guide-autogen-memory-with-hindsight.svg)
+![Guide: Add AutoGen Memory with Hindsight](/)
 
 If you want **AutoGen memory with Hindsight**, the cleanest setup is the `hindsight-autogen` package. It gives you `FunctionTool` instances for retain, recall, and reflect that plug directly into AutoGen's `AssistantAgent(tools=[...])`. That means your agent can store what it learns, search it back later, and reason over it — across conversations instead of losing everything when the run ends.
 

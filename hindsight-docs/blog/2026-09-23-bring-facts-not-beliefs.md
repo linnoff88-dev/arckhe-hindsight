@@ -5,11 +5,11 @@ slug: "2026/09/23/bring-facts-not-beliefs"
 date: 2026-09-23T15:00
 tags: [hindsight, agent-memory, migration, consolidation, observations, import]
 description: "When you migrate a memory history, its duplicate conclusions come with it. The fix is to import the source material and let your bank rebuild the beliefs itself."
-image: /img/blog/bring-facts-not-beliefs.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Bring the facts, not the beliefs: import source material and let consolidation rebuild the conclusions](/img/blog/bring-facts-not-beliefs.png)
+![Bring the facts, not the beliefs: import source material and let consolidation rebuild the conclusions](/)
 
 Someone wrote up their migration onto Hindsight recently, and one line stuck with me:
 

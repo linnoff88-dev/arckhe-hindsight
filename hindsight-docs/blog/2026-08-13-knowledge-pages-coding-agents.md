@@ -5,11 +5,11 @@ slug: "2026/08/13/knowledge-pages-coding-agents"
 date: 2026-08-13T12:00
 tags: [hindsight, knowledge-pages, claude-code, coding-agents, agent-memory, self-updating-docs]
 description: "With Hindsight's Coding Agents integration, Claude Code surveys your repo, builds a self-healing wiki of it, keeps it current, and reads it before every task."
-image: /img/blog/knowledge-pages-coding-agents.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Knowledge Pages for coding agents: Claude Code surveys your repo, builds a self-healing wiki from its memory, and reads it before every task](/img/blog/knowledge-pages-coding-agents.png)
+![Knowledge Pages for coding agents: Claude Code surveys your repo, builds a self-healing wiki from its memory, and reads it before every task](/)
 
 Your coding agent is brilliant and amnesiac. It reasons about a task beautifully, then closes the session and forgets that this repo uses `pnpm`, that errors are typed Result values, and that you already ruled out a separate vector database last month. Every session relearns the codebase from scratch.
 
@@ -37,7 +37,7 @@ That is why pages heal themselves rather than rot: they are the rendering, not t
 
 Here is the part that makes this automatic rather than a chore. Install the integration and, on the next session in a cold repo, an **exploration agent runs a read-only survey** under your own harness's CLI. It maps the codebase and seeds the initial pages: a component map, core concepts, conventions and patterns, key decisions and rationale, and active initiatives. From that moment on, Hindsight maintains them.
 
-![The Knowledge view: the pages Claude Code seeded and now maintains — Architecture, Conventions, Decisions, Open initiatives — each synthesized from the repo's memory](/img/blog/knowledge-pages-tree.png)
+![The Knowledge view: the pages Claude Code seeded and now maintains — Architecture, Conventions, Decisions, Open initiatives — each synthesized from the repo's memory](/)
 
 You did not write any of these. The agent surveyed the repo, and Hindsight synthesized the pages from what it found. Each carries a green dot when it is freshly built, and the whole tree is searchable.
 
@@ -50,7 +50,7 @@ As you keep working, two things happen without you asking:
 
 Open one and it reads like something a careful teammate wrote, except nobody did.
 
-![A rendered Knowledge Page — "System architecture" — synthesized from the repo's observations into clean prose and marked updated moments after the latest consolidation](/img/blog/knowledge-pages-rendered.png)
+![A rendered Knowledge Page — "System architecture" — synthesized from the repo's observations into clean prose and marked updated moments after the latest consolidation](/)
 
 The "updated" timestamp is the tell: the page refreshed itself the moment new memory landed. Your architecture doc stays honest as the codebase evolves, with zero upkeep, and there is an Edit button for the rare time you want to steer it.
 
@@ -58,7 +58,7 @@ The "updated" timestamp is the tell: the page refreshed itself the moment new me
 
 You never author the body. A page is defined by a **name** and a **source query** — the question Hindsight re-asks after every consolidation to rebuild the page from memory.
 
-![The page editor: a Name field and a "Source query" — the question that rebuilds this page from memory — plus optional tags](/img/blog/knowledge-pages-edit.png)
+![The page editor: a Name field and a "Source query" — the question that rebuilds this page from memory — plus optional tags](/)
 
 Change the question and the content re-synthesizes. This is also the manual lever behind the automatic behavior: the survey and `hindsight_capture_initiative` create pages with sensible questions for you, but you can add your own ("What is our deploy and rollback procedure?") and Hindsight keeps it answered from then on. You curate by asking better questions, not by writing and maintaining prose.
 
@@ -76,7 +76,7 @@ So a session does not start cold. Before the agent writes a line, it can pull th
 
 Pages are one view. The bank's Home gives you the other: a **memory constellation** that plots every memory and the links between them, colored by how they connect — semantic, temporal, entity, and causal — beside the pages and the documents that fed them.
 
-![The bank overview: a memory constellation of the repo's memories and links, colored by connection type, beside the Knowledge pages and recent documents](/img/blog/knowledge-pages-overview.png)
+![The bank overview: a memory constellation of the repo's memories and links, colored by connection type, beside the Knowledge pages and recent documents](/)
 
 This is the same memory the agent recalls and reflects over, made visible. When an answer looks thin, the constellation tells you whether the memory is missing or just unretrieved.
 

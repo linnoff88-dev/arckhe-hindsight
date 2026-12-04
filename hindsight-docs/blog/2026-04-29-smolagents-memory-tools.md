@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-29T15:00:00Z
 tags: [integrations, agents, smolagents, memory, guide, tutorial]
 description: "Add persistent memory to SmolAgents with Hindsight. Retain facts, recall context, and reflect on agent decisions across sessions."
-image: /img/blog/smolagents-memory-tools.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Agent Memory in SmolAgents: Retain, Recall, and Reflect](/img/blog/smolagents-memory-tools.png)
+![Agent Memory in SmolAgents: Retain, Recall, and Reflect](/)
 
 SmolAgents builds lightweight, practical agents that reason step-by-step. But agents without memory are stuck repeating work. Hindsight now integrates with SmolAgents as a set of tools that let your agents **retain observations, recall relevant context, and reflect on their own reasoning**—across sessions and tasks. This turns single-shot agents into learning systems.
 
@@ -274,6 +274,6 @@ Each task builds on the previous one. The agent recalls what it learned, applies
 
 - [Hindsight Cloud](https://hindsight.vectorize.io)
 - [SmolAgents Documentation](https://github.com/huggingface/smolagents)
-- [Hindsight Recall API](/developer/api/recall)
-- [Hindsight Retain API](/developer/api/retain)
-- [Hindsight SmolAgents Integration README](/sdks/integrations/smolagents)
+- [Hindsight Recall API](/)
+- [Hindsight Retain API](/)
+- [Hindsight SmolAgents Integration README](/)

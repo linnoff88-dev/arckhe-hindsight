@@ -5,13 +5,13 @@ slug: "2026/07/28/migrate-agent-memory-off-vector-database"
 date: 2026-07-28T12:00
 tags: [hindsight, agent-memory, vector-database, migration, pinecone, chroma, tutorial]
 description: "A practical guide to migrating agent memory off a vector database like Pinecone or Chroma to Hindsight: what to export, how to map it, and what you gain."
-image: /img/blog/migrate-agent-memory-vector-database.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Migrating agent memory from a vector database to Hindsight: export text and metadata, retain in batches, gain entities and observations](/img/blog/migrate-agent-memory-vector-database.png)
+![Migrating agent memory from a vector database to Hindsight: export text and metadata, retain in batches, gain entities and observations](/)
 
-If you built agent memory the way most tutorials tell you to, it lives in a vector database. You embed each message, upsert it into Pinecone or Chroma with some metadata, and query by cosine similarity at runtime. It works, until it doesn't: the same person shows up under three slightly different names, last month's decision ranks the same as today's, and duplicate facts pile up because nothing ever reconciles them. We [made the case](/blog/2026/05/12/case-against-external-vector-dbs-agent-memory) that a vector database is the wrong default for agent memory in the first place. This post is the other half: if you already have one, how do you get out?
+If you built agent memory the way most tutorials tell you to, it lives in a vector database. You embed each message, upsert it into Pinecone or Chroma with some metadata, and query by cosine similarity at runtime. It works, until it doesn't: the same person shows up under three slightly different names, last month's decision ranks the same as today's, and duplicate facts pile up because nothing ever reconciles them. We [made the case](/) that a vector database is the wrong default for agent memory in the first place. This post is the other half: if you already have one, how do you get out?
 
 The short version is that you do not migrate vectors. You migrate the text, and let [Hindsight](https://vectorize.io/hindsight) rebuild everything else.
 
@@ -63,7 +63,7 @@ So the mapping is not row-to-row. It is:
 | Topic / category metadata | `tags` for filtered recall |
 | Timestamp metadata | `event_date`, so temporal ranking works |
 
-The practical consequence: if your Pinecone index used a `user_id` metadata field to keep tenants apart, that field becomes the bank, not a filter. Per-user isolation stops being a query-time `where` clause you have to remember and becomes a structural boundary. If you are unsure how finely to slice, we wrote a [field guide on bank strategy](/blog/2026/07/16/bank-strategy-agent-memory).
+The practical consequence: if your Pinecone index used a `user_id` metadata field to keep tenants apart, that field becomes the bank, not a filter. Per-user isolation stops being a query-time `where` clause you have to remember and becomes a structural boundary. If you are unsure how finely to slice, we wrote a [field guide on bank strategy](/).
 
 ## Step 3: export the text, not the vectors
 
@@ -143,6 +143,6 @@ Yes. Banks are created lazily and `retain` is additive, so you can move one tena
 
 ## Further reading
 
-- [Inside retain()](/blog/2026/07/13/inside-retain-agent-memory): what happens to each record the moment you retain it.
-- [recall vs reflect](/blog/2026/07/24/recall-vs-reflect): the two ways to read the memory once it is moved.
-- [Your 1M-token context window is not memory](/blog/2026/07/22/context-window-is-not-memory): why you retrieve a small slice instead of pasting everything.
+- [Inside retain()](/): what happens to each record the moment you retain it.
+- [recall vs reflect](/): the two ways to read the memory once it is moved.
+- [Your 1M-token context window is not memory](/): why you retrieve a small slice instead of pasting everything.

@@ -8,7 +8,7 @@ Changelog for [`hindsight-devin-desktop`](https://pypi.org/project/hindsight-dev
 
 For the source code, see [`hindsight-integrations/devin-desktop`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/devin-desktop).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.2.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/devin-desktop/v0.2.1)
 

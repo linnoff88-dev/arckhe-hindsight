@@ -4,11 +4,11 @@ description: Learn how to add long-term memory to LangGraph and LangChain agents
 authors: [DK09876]
 date: 2026-03-24T12:00
 tags: [langgraph, langchain, integrations, agents, memory, tutorial]
-image: /img/blog/langgraph-longterm-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Adding Long-Term Memory to LangGraph and LangChain Agents](/img/blog/langgraph-longterm-memory.png)
+![Adding Long-Term Memory to LangGraph and LangChain Agents](/)
 
 LangGraph agents are stateful by design — checkpointers save graph state between steps, and the Store API persists data across threads. But neither gives agents true long-term memory: the ability to extract meaning from conversations, build up knowledge over time, and recall it semantically when relevant.
 
@@ -256,4 +256,4 @@ Long-term memory unlocks a different class of agent behavior. A few patterns we'
 
 In all three cases, the agent gets meaningfully better the longer it runs — not just because of a longer context window, but because Hindsight distills conversations into structured knowledge it can retrieve precisely when relevant.
 
-Full docs: [LangGraph integration](/sdks/integrations/langgraph) | [GitHub](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/langgraph)
+Full docs: [LangGraph integration](/) | [GitHub](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/langgraph)

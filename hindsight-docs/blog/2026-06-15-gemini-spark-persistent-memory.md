@@ -5,11 +5,11 @@ slug: "2026/06/15/gemini-spark-persistent-memory"
 date: 2026-06-15T12:00
 tags: [gemini-spark, memory, persistent-memory, hindsight, agents, mcp, tutorial]
 description: "Add persistent long-term memory to Google's Gemini Spark assistant with Hindsight. No plugin host, no hooks. Spark calls Hindsight's recall and retain tools over MCP, with Hindsight Cloud or a self-hosted OAuth proxy."
-image: /img/blog/gemini-spark-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Gemini Spark Persistent Memory with Hindsight](/img/blog/gemini-spark-persistent-memory.png)
+![Gemini Spark Persistent Memory with Hindsight](/)
 
 [Gemini Spark](https://gemini.google/overview/agent/spark/) is Google's always-on agentic assistant. It plans, calls tools, and works across your day. What it doesn't do on its own is carry anything from one conversation into the next. Ask it to remember a decision today and it's gone tomorrow.
 
@@ -173,7 +173,7 @@ Then start a fresh conversation and ask Spark what it knows about your TypeScrip
 ## Next Steps
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
-- **Integration docs:** [Gemini Spark + Hindsight](/sdks/integrations/gemini-spark)
+- **Integration docs:** [Gemini Spark + Hindsight](/)
 - **Source:** [vectorize-io/arckhe-hindsight/hindsight-integrations/gemini-spark](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/gemini-spark)
 - **OAuth proxy:** [cloudflare-oauth-proxy](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy)
 - **Why MCP for memory:** [Native OAuth for MCP Clients](https://hindsight.vectorize.io/blog/2026/03/27/mcp-oauth-native)

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-16
 tags: [how-to, mcp, local, memory]
 description: "Run Hindsight as a local MCP server with embedded PostgreSQL so Claude, Cursor, and other MCP clients get persistent memory without extra infra."
-image: /img/blog/guide-run-hindsight-as-a-local-mcp-server.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Run Hindsight as a Local MCP Server](/img/blog/guide-run-hindsight-as-a-local-mcp-server.png)
+![Guide: Run Hindsight as a Local MCP Server](/)
 
 If you want to **run Hindsight as a local MCP server**, the good news is that the setup is smaller than it sounds. Hindsight can run locally with an embedded PostgreSQL database, expose an MCP endpoint on your machine, and give tools like Claude Code, Claude Desktop, Cursor, and Windsurf persistent memory without a separate external database.
 

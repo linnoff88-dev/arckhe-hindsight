@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-06-02T15:00:00Z
 tags: [how-to, hermes, sales, memory]
 description: "Set up Hermes with Hindsight for sales research so the agent remembers accounts, stakeholders, objections, and deal context across sessions."
-image: /img/guides/guide-hermes-sales-research-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Use Hermes for Sales Research with Persistent Memory](/img/guides/guide-hermes-sales-research-memory-with-hindsight.svg)
+![Guide: Use Hermes for Sales Research with Persistent Memory](/)
 
 If you want **Hermes for sales research**, persistent memory is what makes it useful after the first session. Without memory, every account brief starts from zero. With Hindsight, Hermes can retain account facts, stakeholder notes, past objections, buying signals, and the decisions you made last time you looked at the deal.
 
@@ -152,5 +152,5 @@ No. It complements them by giving Hermes a working memory layer during research 
 ## Next Steps
 
 - Start with [the Hermes integration docs](https://hindsight.vectorize.io/sdks/integrations/hermes)
-- Read [single bank vs multi-bank with Hindsight](/guides/2026/04/16/comparison-single-bank-vs-multi-bank-hindsight)
+- Read [single bank vs multi-bank with Hindsight](/)
 - Use [Hindsight Cloud](https://hindsight.vectorize.io) if you want account memory across devices and teammates

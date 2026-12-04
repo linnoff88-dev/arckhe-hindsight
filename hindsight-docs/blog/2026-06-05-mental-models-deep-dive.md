@@ -5,11 +5,11 @@ slug: "2026/06/05/mental-models-deep-dive"
 date: 2026-06-05T16:00
 tags: [hindsight, memory, mental-models, agents, deep-dive, tutorial]
 description: "Mental models are the top tier of Hindsight's learning hierarchy — persistent, self-refreshing understandings of the topics your agent asks about every session. A walkthrough from the schema up."
-image: /img/blog/mental-models-deep-dive.png
+image: /
 hide_table_of_contents: true
 ---
 
-![How Hindsight Learns — Mental Models](/img/blog/mental-models-deep-dive.png)
+![How Hindsight Learns — Mental Models](/)
 
 Hindsight learns in three stages. **Raw facts** are what was said — individual memories extracted from the agent's conversations. **Observations** are what Hindsight has noticed across many facts — auto-consolidated patterns and conclusions. **Mental models** are what Hindsight has come to *understand* — stable, named documents that evolve every time the bank gets new evidence. They sit at the top of the retrieval hierarchy because that's where the learning lives.
 
@@ -338,7 +338,7 @@ All client methods have async (`a*`-prefix) variants. The MCP server exposes the
 
 Mental models have evolved across releases. The major milestones:
 
-- **v0.4.0** (2026-01-28) — Mental models shipped. [Launch post](/blog/learning-capabilities).
+- **v0.4.0** (2026-01-28) — Mental models shipped. [Launch post](/).
 - **v0.5.0** (2026-04-07) — Bank Template Hub. Mental models can be defined in portable template manifests and matched by `id` on import.
 - **v0.5.2** (2026-04-15) — Recall controls on the trigger API: tune `fact_types`, `tags_match`, `include_chunks`, `recall_max_tokens` per-model.
 - **v0.5.3** (2026-04-17) — **Delta mode** shipped. Refreshes emit structured operations instead of regenerating from scratch.
@@ -369,7 +369,7 @@ The performance win — instant retrieval, no per-turn synthesis — is the side
 **Further reading:**
 
 - [Mental Models API reference](https://hindsight.vectorize.io/developer/api/mental-models) — the official doc, with the full schema and endpoint reference
-- [Using Entity Labels to Automatically Tag Memories](/blog/2026/06/02/entity-labels-automatic-memory-tagging) — controlled-vocabulary tagging, which often determines what your mental models can see
-- [What's new in Hindsight 0.5.3](/blog/2026/04/17/version-0-5-3) — delta-mode refresh launch
-- [What's new in Hindsight 0.7.0](/blog/2026/05/27/version-0-7-0) — clear endpoint, history hardening
+- [Using Entity Labels to Automatically Tag Memories](/) — controlled-vocabulary tagging, which often determines what your mental models can see
+- [What's new in Hindsight 0.5.3](/) — delta-mode refresh launch
+- [What's new in Hindsight 0.7.0](/) — clear endpoint, history hardening
 - [What Is Agent Memory?](https://vectorize.io/what-is-agent-memory/) — foundational concepts

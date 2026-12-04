@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-09T09:00
 tags: [agno, integrations, agents, memory, persistent-memory, python, tutorial]
 description: "Agno agents start each run fresh. hindsight-agno adds HindsightTools and memory_instructions so they can retain, recall, and reflect across sessions."
-image: /img/blog/agno-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Agno Persistent Memory: Long-Term Memory for Agno Agents](/img/blog/agno-persistent-memory.png)
+![Agno Persistent Memory: Long-Term Memory for Agno Agents](/)
 
 If you have built an agent with [Agno](https://docs.agno.com/), you know the framework handles multimodal inputs, team coordination, and structured outputs well. What it does not handle is memory between runs. Every `agent.run()` starts with an empty context window. The agent has no idea what the user said last week, what preferences they shared, or what it has already researched.
 
@@ -308,6 +308,6 @@ Skip the memory layer for one-shot agents that never interact with the same user
 
 - **Hindsight Cloud**: [Sign up free](https://ui.hindsight.vectorize.io)
 - **Try it locally**: `pip install hindsight-all hindsight-agno agno` and run the example above
-- **Config reference**: [Agno integration docs](/sdks/integrations/agno)
-- **Explore other integrations**: [Pydantic AI](/sdks/integrations/pydantic-ai), [LangGraph](/sdks/integrations/langgraph), [CrewAI](/sdks/integrations/crewai)
+- **Config reference**: [Agno integration docs](/)
+- **Explore other integrations**: [Pydantic AI](/), [LangGraph](/), [CrewAI](/)
 - **Inspect the knowledge graph**: Use the [Hindsight Cloud dashboard](https://ui.hindsight.vectorize.io) to browse extracted facts, entities, and relationships

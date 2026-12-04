@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-06-02T15:00:00Z
 tags: [how-to, hermes, memory, fine-tuning]
 description: "Use Hindsight to give Hermes long-term memory for facts, preferences, and project context without retraining or fine-tuning the model."
-image: /img/guides/guide-hermes-long-term-memory-without-fine-tuning.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Give Hermes Long-Term Memory Without Fine-Tuning](/img/guides/guide-hermes-long-term-memory-without-fine-tuning.svg)
+![Guide: Give Hermes Long-Term Memory Without Fine-Tuning](/)
 
 A lot of people reach for fine-tuning when what they really want is **memory**.
 
@@ -133,6 +133,6 @@ Yes, if you back it with a shared Hindsight setup.
 
 ## Next Steps
 
-- Read [what agent memory really means](/guides/2026/04/23/guide-what-agent-memory-really-means)
+- Read [what agent memory really means](/)
 - Review [Hermes integration docs](https://hindsight.vectorize.io/sdks/integrations/hermes)
 - Start with [Hindsight Cloud](https://hindsight.vectorize.io) if you want the shortest path to long-term memory

@@ -5,11 +5,11 @@ slug: "2026/09/18/what-hindsight-learned-this-summer"
 date: 2026-09-18T14:00
 tags: [hindsight, agent-memory, release, knowledge-pages, coding-agents, roundup]
 description: "Six releases in eight weeks, from 0.8.5 to 0.10.0. The biggest things Hindsight learned to do this summer, grouped by what they let you build."
-image: /img/blog/what-hindsight-learned-this-summer.png
+image: /
 hide_table_of_contents: true
 ---
 
-![What Hindsight learned this summer: six releases, from 0.8.5 to 0.10.0](/img/blog/what-hindsight-learned-this-summer.png)
+![What Hindsight learned this summer: six releases, from 0.8.5 to 0.10.0](/)
 
 Between late July and mid-September, Hindsight shipped six releases: 0.8.5, 0.8.6, 0.9.0, 0.9.1, 0.9.2 and 0.10.0. Each one got its own release notes, which is great if you read every one and less great if you didn't.
 

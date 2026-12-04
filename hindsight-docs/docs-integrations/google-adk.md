@@ -15,7 +15,7 @@ Persistent long-term memory for [Google ADK](https://adk.dev/) agents via Hindsi
 [Sign up free](https://ui.hindsight.vectorize.io) for a Hindsight Cloud API key. The integration points at production by default — no local server to manage.
 :::
 
-[View Changelog →](/changelog/integrations/google-adk)
+[View Changelog →](/)
 
 ## Installation
 

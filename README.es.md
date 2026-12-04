@@ -1,6 +1,6 @@
 # Hindsight — memoria para agentes que aprende
 
-[![Hindsight — memoria que aprende](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-hindsight/guia/es/)
+[![Hindsight — memoria que aprende](https://linnoff88-dev.github.io/arckhe-hindsight/guia/)](https://linnoff88-dev.github.io/arckhe-hindsight/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

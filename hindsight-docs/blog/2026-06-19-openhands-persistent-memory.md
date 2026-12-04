@@ -5,11 +5,11 @@ slug: "2026/06/19/openhands-persistent-memory"
 date: 2026-06-19T12:00
 tags: [openhands, opendevin, mcp, memory, persistent-memory, hindsight, agents, tutorial]
 description: "Add persistent long-term memory to OpenHands (formerly OpenDevin) with Hindsight. One command wires the Hindsight MCP server into config.toml and drops a recall/retain rule into AGENTS.md, so the agent recalls relevant context at the start of every task and retains durable facts as it works."
-image: /img/blog/openhands-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![OpenHands persistent memory with Hindsight](/img/blog/openhands-persistent-memory.png)
+![OpenHands persistent memory with Hindsight](/)
 
 [OpenHands](https://github.com/OpenHands/OpenHands) (formerly OpenDevin) is one of the most capable open-source coding agents — it reads your repo, runs commands, edits files, and ships changes. But every task starts from a blank slate. The architectural decision you explained last week, the convention you corrected it on yesterday, the library you told it to never use — all gone the moment the task ends.
 
@@ -121,5 +121,5 @@ Each repo gets its own isolated memory — decisions and conventions for `acme-a
 ## Next Steps
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
-- **Integration docs:** [OpenHands + Hindsight](/sdks/integrations/openhands)
+- **Integration docs:** [OpenHands + Hindsight](/)
 - **Source:** [vectorize-io/arckhe-hindsight/hindsight-integrations/openhands](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/openhands)

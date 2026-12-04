@@ -8,7 +8,7 @@ Changelog for [`@vectorize-io/hindsight-eliza`](https://www.npmjs.com/package/@v
 
 For the source code, see [`hindsight-integrations/eliza`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/eliza).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.0](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/eliza/v0.1.0)
 

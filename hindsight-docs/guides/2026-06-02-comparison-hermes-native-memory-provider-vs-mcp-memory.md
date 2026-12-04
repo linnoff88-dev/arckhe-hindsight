@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-06-02T15:00:00Z
 tags: [comparison, hermes, mcp, memory]
 description: "Compare Hermes native Hindsight memory provider with the MCP route: setup friction, tool surface, recall behavior, and when each path makes sense."
-image: /img/guides/comparison-hermes-native-memory-provider-vs-mcp-memory.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Comparison: Hermes Native Memory Provider vs MCP Memory with Hindsight](/img/guides/comparison-hermes-native-memory-provider-vs-mcp-memory.svg)
+![Comparison: Hermes Native Memory Provider vs MCP Memory with Hindsight](/)
 
 If you want **Hermes persistent memory with Hindsight**, you have two real integration paths: Hermes's **native memory provider** and the **MCP route**. Both work. They just optimize for different things.
 
@@ -149,5 +149,5 @@ The native provider. It is the best default unless you already know you need MCP
 ## Next Steps
 
 - Start with [the Hermes integration docs](https://hindsight.vectorize.io/sdks/integrations/hermes)
-- Compare a broader framework-level tradeoff in [SDK memory vs MCP memory with Hindsight](/guides/2026/04/16/comparison-mcp-vs-sdk-memory-with-hindsight)
+- Compare a broader framework-level tradeoff in [SDK memory vs MCP memory with Hindsight](/)
 - Use [Hindsight Cloud](https://hindsight.vectorize.io) if you want the shortest setup path

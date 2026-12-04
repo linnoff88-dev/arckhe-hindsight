@@ -3,12 +3,12 @@ title: "Adding Persistent Memory to OpenAI Codex with Hindsight"
 authors: [benfrank241]
 date: 2026-04-08T09:00
 tags: [codex, openai, memory, persistent-memory, hindsight, tutorial, coding-agents, python]
-image: /img/blog/adding-memory-to-codex-with-hindsight.png
+image: /
 description: "Give OpenAI Codex persistent memory across sessions with Hindsight. Auto-recall injects context before every prompt. Auto-retain extracts facts when sessions end."
 hide_table_of_contents: true
 ---
 
-![Adding Persistent Memory to OpenAI Codex with Hindsight](/img/blog/adding-memory-to-codex-with-hindsight.png)
+![Adding Persistent Memory to OpenAI Codex with Hindsight](/)
 
 ## TL;DR
 
@@ -205,6 +205,6 @@ A few things worth knowing before you commit.
 
 - **Hindsight Cloud**: [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
 - **Install**: `curl -fsSL https://hindsight.vectorize.io/get-codex | bash`
-- **Config reference**: [Codex integration docs](/sdks/integrations/codex)
+- **Config reference**: [Codex integration docs](/)
 - **Team memory**: [Shared Memory for AI Coding Agents](https://hindsight.vectorize.io/blog/2026/03/31/team-shared-memory-ai-coding-agents)
 - **Cookbook**: [applications/codex-memory](https://github.com/vectorize-io/hindsight-cookbook/tree/main/applications/codex-memory)

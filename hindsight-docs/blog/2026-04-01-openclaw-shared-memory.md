@@ -3,12 +3,12 @@ title: "Your OpenClaw Agents Are Strangers to Each Other. Hindsight Changes That
 authors: [benfrank241]
 date: 2026-04-01T09:00
 tags: [openclaw, memory, hindsight, tutorial]
-image: /img/blog/openclaw-shared-memory.png
+image: /
 description: "When you run multiple OpenClaw instances, each one learns independently. Here's how to give every instance in your team a shared memory bank so what one learns, all know."
 hide_table_of_contents: true
 ---
 
-![Your OpenClaw Agents Are Strangers to Each Other. Hindsight Changes That.](/img/blog/openclaw-shared-memory.png)
+![Your OpenClaw Agents Are Strangers to Each Other. Hindsight Changes That.](/)
 
 You're running more than one OpenClaw instance. Maybe one handles customer support, one serves your dev team, one is a personal assistant. Each instance is doing its job — having conversations, picking up context, learning what matters. But by default, none of that learning is shared. One instance figures something out; every other instance starts from zero.
 
@@ -22,7 +22,7 @@ Hindsight solves this with shared memory banks — a single store that every ins
 
 ## Why Instances Learn in Silos
 
-The [hindsight-openclaw plugin](/sdks/integrations/openclaw) creates separate memory banks by default. Each instance derives its own bank ID from its configuration:
+The [hindsight-openclaw plugin](/) creates separate memory banks by default. Each instance derives its own bank ID from its configuration:
 
 ```
 Instance A  →  bank: openclaw-instance-a
@@ -40,7 +40,7 @@ This default makes sense when you want full isolation. But when your instances a
 
 The shared bank requires an external Hindsight server that all instances can reach. The fastest option is [Hindsight Cloud](https://ui.hindsight.vectorize.io) — sign up, create a bank, and get an API URL and token.
 
-If you need full data control, you can [self-host Hindsight](/developer/installation) on your own infrastructure instead.
+If you need full data control, you can [self-host Hindsight](/) on your own infrastructure instead.
 
 ### Step 2: Configure an LLM provider for extraction
 
@@ -184,7 +184,7 @@ Both patterns require an external Hindsight server so all instances can connect 
 | **Self-hosted** | Deploy on your own infra via Docker | Fully yours | Privacy-sensitive setups |
 | **Local per-machine** | Run `hindsight-embed` on each device | Local only | Single instance only, not shareable |
 
-For most teams, Hindsight Cloud is the right starting point. Create an account, generate an API token, deploy the config across your instances. For setups requiring full data control, the [self-hosted deployment](/developer/installation) gives you that.
+For most teams, Hindsight Cloud is the right starting point. Create an account, generate an API token, deploy the config across your instances. For setups requiring full data control, the [self-hosted deployment](/) gives you that.
 
 ---
 
@@ -201,4 +201,4 @@ The more your instances interact, the more the shared bank accumulates. Every in
 
 ---
 
-*Set up the integration: [OpenClaw](/sdks/integrations/openclaw) · [Memory banks reference](/developer/api/memory-banks)*
+*Set up the integration: [OpenClaw](/) · [Memory banks reference](/)*

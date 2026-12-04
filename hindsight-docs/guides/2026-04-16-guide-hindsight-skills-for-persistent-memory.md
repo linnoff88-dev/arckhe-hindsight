@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-16
 tags: [how-to, skills, coding-agents, memory]
 description: "Use Hindsight Skills for persistent memory in Claude Code, OpenCode, or Codex so user preferences and project lessons survive across sessions."
-image: /img/blog/guide-hindsight-skills-for-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Use Hindsight Skills for Persistent Memory](/img/blog/guide-hindsight-skills-for-persistent-memory.png)
+![Guide: Use Hindsight Skills for Persistent Memory](/)
 
 If you want **Hindsight Skills for persistent memory**, the goal is to install a reusable skill into your coding assistant so it can retain lessons, recall relevant context before work begins, and reflect across what it has learned over time. Instead of relying on one giant static prompt, the assistant gets a repeatable memory workflow that compounds across sessions.
 

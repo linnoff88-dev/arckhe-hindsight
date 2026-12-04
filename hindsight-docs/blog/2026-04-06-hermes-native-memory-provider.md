@@ -4,20 +4,20 @@ authors: [benfrank241]
 date: 2026-04-06
 tags: [hermes, memory, hindsight, integration, release]
 description: "Hermes Agent now supports pluggable memory providers. Here's why Hindsight is the backend to use, and how to set it up in two minutes."
-image: /img/blog/hermes-native-memory-provider.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hindsight is now a native memory provider in Hermes Agent](/img/blog/hermes-native-memory-provider.png)
+![Hindsight is now a native memory provider in Hermes Agent](/)
 
 :::info Setup has changed since this post
 Hindsight is no longer bundled with Hermes. Nous Research moved every memory provider out of the
 Hermes core tree, so new installs now run `hermes plugins install hindsight` before
 `hermes memory setup`. Existing setups migrate themselves. See
-[What Changes Now That Hindsight Is a Hermes Plugin](/blog/2026/10/01/hindsight-hermes-plugin-what-changed).
+[What Changes Now That Hindsight Is a Hermes Plugin](/).
 :::
 
-Hermes Agent now ships with a pluggable memory provider system. Hindsight is one of the supported backends, and it's the one that leads on [the benchmark that actually tests memory at scale](/blog/2026/04/02/beam-sota).
+Hermes Agent now ships with a pluggable memory provider system. Hindsight is one of the supported backends, and it's the one that leads on [the benchmark that actually tests memory at scale](/).
 
 <!-- truncate -->
 
@@ -41,7 +41,7 @@ Hermes ships with a built-in memory tool that saves notes to local markdown file
 
 Hindsight solves this with persistent memory across conversations. You mention a product launch deadline once. A week later, in a new session on a different topic, Hermes already knows it. You didn't repeat yourself. You didn't paste in context. It was recalled automatically.
 
-Of all the supported memory providers, Hindsight is the only one with published results on [BEAM](/blog/2026/04/02/beam-sota), the benchmark that tests memory at 10 million tokens, where context stuffing is physically impossible. Hindsight scores 64.1% at that tier. The next-best published result is 40.6%.
+Of all the supported memory providers, Hindsight is the only one with published results on [BEAM](/), the benchmark that tests memory at 10 million tokens, where context stuffing is physically impossible. Hindsight scores 64.1% at that tier. The next-best published result is 40.6%.
 
 ---
 
@@ -91,7 +91,7 @@ The `memory_mode` setting controls whether auto-recall is active and whether exp
 
 ## Migrating from the Old Plugin
 
-If you previously installed `hindsight-hermes` as a pip plugin (the approach from our [earlier guide](/blog/2026/03/17/hermes-agent-memory)), uninstall it first:
+If you previously installed `hindsight-hermes` as a pip plugin (the approach from our [earlier guide](/)), uninstall it first:
 
 ```bash
 uv pip uninstall hindsight-hermes --python $HOME/.hermes/hermes-agent/venv/bin/python
@@ -127,8 +127,8 @@ For persistent memory across machines or shared across multiple Hermes instances
 
 ## Get Started
 
-- **Hermes integration docs**: [/sdks/integrations/hermes](/sdks/integrations/hermes)
-- **BEAM benchmark results**: [Hindsight Is #1 on BEAM](/blog/2026/04/02/beam-sota)
-- **Quick start**: [/developer/api/quickstart](/developer/api/quickstart)
+- **Hermes integration docs**: [/](/)
+- **BEAM benchmark results**: [Hindsight Is #1 on BEAM](/)
+- **Quick start**: [/](/)
 - **GitHub**: [github.com/vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
 - **Cloud**: [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-04T15:00:00Z
 tags: [how-to, smolagents, agent-frameworks, memory]
 description: "Add SmolAgents persistent memory with Hindsight using native Tool subclasses, optional memory instructions, and stable bank IDs for repeat runs."
-image: /img/guides/guide-smolagents-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add SmolAgents Persistent Memory with Hindsight](/img/guides/guide-smolagents-memory-with-hindsight.png)
+![Guide: Add SmolAgents Persistent Memory with Hindsight](/)
 
 If you want **SmolAgents persistent memory with Hindsight**, the cleanest setup is to create Hindsight tools for retain, recall, and reflect, then optionally pre inject recalled memories into the system prompt with `memory_instructions()`. That gives SmolAgents long term memory without changing the rest of the agent loop.
 

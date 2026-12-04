@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-04T15:00:00Z
 tags: [how-to, pipecat, voice-ai, memory]
 description: "Add Pipecat voice agent memory with Hindsight using HindsightMemoryService to recall context before replies and retain completed turns across calls."
-image: /img/guides/guide-pipecat-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Pipecat Voice Agent Memory with Hindsight](/img/guides/guide-pipecat-memory-with-hindsight.png)
+![Guide: Add Pipecat Voice Agent Memory with Hindsight](/)
 
 If you want **Pipecat voice agent memory with Hindsight**, the cleanest setup is to insert `HindsightMemoryService` between the user aggregator and the LLM service in your pipeline. That lets Pipecat recall relevant context before each turn and retain completed turns after the response, which is exactly what a voice agent needs for continuity across calls.
 

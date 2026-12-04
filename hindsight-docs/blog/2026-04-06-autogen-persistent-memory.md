@@ -4,11 +4,11 @@ authors: [DK09876]
 date: 2026-04-06
 tags: [autogen, integrations, agents, memory, python, microsoft, tutorial]
 description: "AutoGen agents lose all state when a session ends. hindsight-autogen adds three tools — retain, recall, reflect — that give your agents persistent memory across sessions."
-image: /img/blog/autogen-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Persistent Memory for AutoGen Agents with Hindsight](/img/blog/autogen-persistent-memory.png)
+![Persistent Memory for AutoGen Agents with Hindsight](/)
 
 AutoGen is Microsoft's open-source framework for building multi-agent systems: conversable agents, group chats, tool use, code execution. But when a session ends, every agent in the conversation forgets everything. `hindsight-autogen` fixes that by giving AutoGen agents persistent memory through three callable tools.
 
@@ -182,7 +182,7 @@ Be explicit: persistent memory isn't always the right tool.
 
 **vs. raw vector stores (Pinecone, Weaviate, Chroma):** A vector store gives you embedding similarity search. Hindsight runs four parallel retrieval strategies (semantic, BM25, graph traversal, temporal) with cross-encoder reranking, plus it extracts entities, resolves coreferences, and builds a knowledge graph. It's a memory engine, not a database. For independent benchmark results on what that architecture achieves at scale, see [Hindsight on BEAM](https://hindsight.vectorize.io/blog/2026/04/02/beam-sota).
 
-**vs. other framework integrations:** If you're using LlamaIndex, LangGraph, CrewAI, or Pydantic AI instead of AutoGen, Hindsight has dedicated integrations for each: [LlamaIndex](/sdks/integrations/llamaindex), [LangGraph](/sdks/integrations/langgraph), [CrewAI](/sdks/integrations/crewai), [Pydantic AI](/sdks/integrations/pydantic-ai).
+**vs. other framework integrations:** If you're using LlamaIndex, LangGraph, CrewAI, or Pydantic AI instead of AutoGen, Hindsight has dedicated integrations for each: [LlamaIndex](/), [LangGraph](/), [CrewAI](/), [Pydantic AI](/).
 
 ## Recap
 
@@ -196,4 +196,4 @@ Be explicit: persistent memory isn't always the right tool.
 - **Try it locally:** `pip install hindsight-all hindsight-autogen autogen-agentchat "autogen-ext[openai]"` and run the example above
 - **Use Hindsight Cloud:** Skip self-hosting with a [free account](https://ui.hindsight.vectorize.io)
 - **Benchmark results:** [Why Hindsight leads on BEAM at 10M tokens](https://hindsight.vectorize.io/blog/2026/04/02/beam-sota)
-- **Explore other integrations:** [LlamaIndex](/sdks/integrations/llamaindex), [LangGraph](/sdks/integrations/langgraph), [Pydantic AI](/sdks/integrations/pydantic-ai), [CrewAI](/sdks/integrations/crewai)
+- **Explore other integrations:** [LlamaIndex](/), [LangGraph](/), [Pydantic AI](/), [CrewAI](/)

@@ -8,7 +8,7 @@ description: "Add persistent long-term memory to any Flowise chatflow or agent w
 
 Persistent memory for [Flowise](https://flowiseai.com) chatflows and agents via [Hindsight](https://hindsight.vectorize.io). Three Tool nodes — **Hindsight Retain**, **Hindsight Recall**, **Hindsight Reflect** — drop into any flow alongside your other LangChain tools.
 
-[View Changelog →](/changelog/integrations/flowise)
+[View Changelog →](/)
 
 ## Why this matters
 
@@ -46,7 +46,7 @@ pnpm start  # opens http://localhost:3000
 [Sign up free](https://ui.hindsight.vectorize.io) — no infrastructure to run. Skip straight to creating your credential below.
 :::
 
-1. **Sign up** at [Hindsight Cloud](https://ui.hindsight.vectorize.io) (free tier) or [self-host](/developer/installation)
+1. **Sign up** at [Hindsight Cloud](https://ui.hindsight.vectorize.io) (free tier) or [self-host](/)
 2. **Get an API key** from the Hindsight dashboard
 3. **In Flowise**, create a new credential of type **Hindsight API**:
    - **API URL** — defaults to `https://api.hindsight.vectorize.io` (Cloud); change for self-hosted

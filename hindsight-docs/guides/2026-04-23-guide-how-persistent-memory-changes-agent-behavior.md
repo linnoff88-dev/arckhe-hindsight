@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, behavior, guide]
 description: "See how persistent memory changes agent behavior by improving continuity, reducing repetition, and making agents more adaptive across sessions."
-image: /img/guides/guide-how-persistent-memory-changes-agent-behavior.png
+image: /
 hide_table_of_contents: true
 ---
 
-![How Persistent Memory Changes Agent Behavior](/img/guides/guide-how-persistent-memory-changes-agent-behavior.png)
+![How Persistent Memory Changes Agent Behavior](/)
 
 If you are trying to understand **how persistent memory changes agent behavior**, start with the workflow instead of the buzzwords. Persistent memory does not just help an agent remember facts. It changes the agent's behavior because the system can act on prior preferences, prior mistakes, and prior outcomes. That shift is why memory feels qualitative, not cosmetic. An agent with durable recall can stop acting like each task exists in isolation and start behaving like work accumulates. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

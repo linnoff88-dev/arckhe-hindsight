@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [cli, linux, arm64, guide]
 description: "使用新的发布资产在 Linux ARM64 上运行 Hindsight CLI，然后在 Pi 或 ARM 主机上配置配置文件、API 访问和日常内存命令。"
-image: /img/guides/guide-run-hindsight-cli-on-linux-arm64.png
+image: /
 hide_table_of_contents: true
 ---
 
-![在 Linux ARM64 上运行 Hindsight CLI 而无需解决方法](/img/guides/guide-run-hindsight-cli-on-linux-arm64.png)
+![在 Linux ARM64 上运行 Hindsight CLI 而无需解决方法](/)
 
 如果您想**在 Linux ARM64 上运行 Hindsight CLI**，设置最终变得简单了。最新的发布流程现在提供了一流的 `hindsight-linux-arm64` 资产，这意味着 Raspberry Pi 盒子、Graviton 实例和小型 ARM 服务器不再需要本地重建或非官方复制步骤只是为了让 CLI 运行。如果您在工作时想要周围的文档，请保持打开 [CLI 参考](https://hindsight.vectorize.io/sdks/cli)、[安装指南](https://hindsight.vectorize.io/sdks/developer/installation)、[快速入门指南](https://hindsight.vectorize.io/sdks/developer/quickstart) 和 [文档首页](https://hindsight.vectorize.io)。
 

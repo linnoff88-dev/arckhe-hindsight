@@ -5,11 +5,11 @@ slug: "2026/09/16/stop-growing-your-system-prompt"
 date: 2026-09-16T13:00
 tags: [agent-memory, context, system-prompt, retrieval, rag, agents]
 description: "The default fix for an agent that forgets is to put more in the prompt. It works until it doesn't, and the way it fails is quiet: unconditional context that costs every turn and gets less relevant as it grows."
-image: /img/blog/stop-growing-your-system-prompt.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Stop growing your always-on context: unconditional context costs every turn and gets less relevant as it grows](/img/blog/stop-growing-your-system-prompt.png)
+![Stop growing your always-on context: unconditional context costs every turn and gets less relevant as it grows](/)
 
 Every agent starts with a small system prompt, though these days it's more often a `CLAUDE.md` or an `AGENTS.md` than a string in your code. Call the whole thing the always-on context: the instructions your agent reads on every single turn, wherever they physically live. Then it gets something wrong, and you add a line. Then it gets something else wrong, and you add a paragraph. Six weeks later the prompt is two thousand tokens of accumulated correction, nobody remembers why half of it is there, and deleting any of it feels risky.
 
@@ -109,6 +109,6 @@ For a script you'll run twice, put it in the prompt. For a codebase you'll be in
 
 ## Learn more
 
-- [Knowledge Pages for Coding Agents](/blog/2026/08/13/knowledge-pages-coding-agents) — a curated knowledge layer that maintains itself
-- [Cross-Encoder Reranking: The Last Stage of Agent Memory Recall](/blog/2026/08/28/cross-encoder-reranking-agent-memory) — how a bounded retrieval budget gets spent
-- [Knowledge Graphs vs. Vector Search for Agent Memory](/blog/2026/08/24/knowledge-graphs-vs-vector-search-agent-memory) — why retrieval runs several arms at once
+- [Knowledge Pages for Coding Agents](/) — a curated knowledge layer that maintains itself
+- [Cross-Encoder Reranking: The Last Stage of Agent Memory Recall](/) — how a bounded retrieval budget gets spent
+- [Knowledge Graphs vs. Vector Search for Agent Memory](/) — why retrieval runs several arms at once

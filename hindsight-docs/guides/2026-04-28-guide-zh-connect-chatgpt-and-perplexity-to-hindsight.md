@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [integrations, chatgpt, perplexity, guide]
 description: "使用 MCP、OAuth 和自定义指令将 ChatGPT 和 Perplexity 连接到 Hindsight，使两个工具都能保留上下文而不是从零开始。"
-image: /img/guides/guide-connect-chatgpt-and-perplexity-to-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![将 ChatGPT 和 Perplexity 连接到 Hindsight 内存](/img/guides/guide-connect-chatgpt-and-perplexity-to-hindsight.png)
+![将 ChatGPT 和 Perplexity 连接到 Hindsight 内存](/)
 
 如果您想**将 ChatGPT 和 Perplexity 连接到 Hindsight**，这两个工具的连接路径现在已清晰记录。新的官方集成指南展示了相同的核心模式：添加远程 MCP 连接器、在浏览器中完成 OAuth、然后给模型明确的指令来保留和回忆有用的上下文。在设置时，请保持打开[ChatGPT 集成指南](https://hindsight.vectorize.io/sdks/integrations/chatgpt)、[Perplexity 集成指南](https://hindsight.vectorize.io/sdks/integrations/perplexity)、[MCP 服务器文档](https://hindsight.vectorize.io/sdks/developer/mcp-server)和[文档首页](https://hindsight.vectorize.io)。
 

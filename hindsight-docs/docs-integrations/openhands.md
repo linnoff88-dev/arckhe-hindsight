@@ -8,7 +8,7 @@ description: "Add long-term memory to OpenHands (formerly OpenDevin) with Hindsi
 
 Long-term memory for [OpenHands](https://github.com/OpenHands/OpenHands) (formerly OpenDevin), powered by [Hindsight](https://vectorize.io/hindsight). One command connects OpenHands to the Hindsight MCP server and adds a recall/retain rule — so the agent recalls relevant memory at the start of a task and retains durable facts as it works.
 
-[View Changelog →](/changelog/integrations/openhands)
+[View Changelog →](/)
 
 ## How It Works
 

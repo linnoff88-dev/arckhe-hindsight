@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, strands, multi-agent, memory]
 description: "Decide between per-agent memory banks (isolation) and a shared bank (institutional memory) when several Strands Agents collaborate, using Hindsight's native @tool retain, recall, and reflect."
-image: /img/guides/guide-strands-per-agent-vs-shared-memory.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Per-Agent vs Shared Memory Banks in Strands Agents](/img/guides/guide-strands-per-agent-vs-shared-memory.svg)
+![Guide: Per-Agent vs Shared Memory Banks in Strands Agents](/)
 
 When you build a multi-agent system with the Strands Agents SDK, the biggest memory decision is **per-agent vs shared memory** banks: does each agent keep a private bank, or do several agents write into one shared bank? Hindsight scopes every memory operation to a `bank_id`, so this choice is just which value you pass to `create_hindsight_tools(bank_id=...)` for each agent — but it decides whether your agents stay isolated or build institutional memory together.
 

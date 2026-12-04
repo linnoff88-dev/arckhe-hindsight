@@ -5,11 +5,11 @@ slug: "2026/06/29/entity-resolution-agent-memory"
 date: 2026-06-29T12:00
 tags: [hindsight, entity-resolution, agent-memory, memory, retrieval, knowledge-graph, deep-dive]
 description: "How agent memory decides that Sarah, Sarah Chen, and she are one person, and why Hindsight resolves entities with a co-occurrence graph, not embeddings."
-image: /img/blog/entity-resolution-agent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Entity Resolution in Agent Memory with Hindsight](/img/blog/entity-resolution-agent-memory.png)
+![Entity Resolution in Agent Memory with Hindsight](/)
 
 Most agent memory systems reach for an embedding model or an LLM the moment they have to decide whether two mentions point at the same person. Hindsight doesn't. It resolves entities with three cheap, inspectable signals: how similar the names are, which other entities they show up next to, and how recently each was seen.
 
@@ -85,11 +85,11 @@ No embedding could have done that from the names alone, because the names are id
 
 ## How Resolved Entities Power Retrieval
 
-Resolution would be academic if it didn't change what the agent recalls. It powers entity-link expansion, the entity arm of Hindsight's parallel [hybrid retrieval](/blog/2026/03/27/parallel-hybrid-search).
+Resolution would be academic if it didn't change what the agent recalls. It powers entity-link expansion, the entity arm of Hindsight's parallel [hybrid retrieval](/).
 
 When a query surfaces a set of seed facts, Hindsight collects the entities in those facts and follows them out to every other fact that mentions the same entities, scoring candidates by how many entities they share with the seeds. Ask "what's the status of the Acme renewal," land on a few seed facts, and the expansion pulls in every other fact touching Acme-Alex, the renewal, and the SOC 2 review, even ones that never used the word "status."
 
-This is why resolution quality compounds. Each correctly resolved mention thickens the links between facts, so retrieval reaches more of the relevant history with less prompting. It also runs alongside semantic, causal, and [time-aware](/blog/2026/03/12/spreading-activation-memory-graphs) links rather than replacing them, so a missed entity match is often covered by another strategy.
+This is why resolution quality compounds. Each correctly resolved mention thickens the links between facts, so retrieval reaches more of the relevant history with less prompting. It also runs alongside semantic, causal, and [time-aware](/) links rather than replacing them, so a missed entity match is often covered by another strategy.
 
 ## How to Make Sure Entities Resolve
 
@@ -186,5 +186,5 @@ Not automatically. Co-occurrence links strengthen between them, which helps retr
 
 - [What is agent memory?](https://vectorize.io/what-is-agent-memory): the foundational concepts behind extraction, resolution, and recall.
 - [Best AI agent memory systems](https://vectorize.io/articles/best-ai-agent-memory-systems): how the major frameworks compare.
-- [How we solved memory conflicts in Hindsight](/blog/2026/02/09/resolving-memory-conflicts): what happens when resolved facts disagree.
-- [Automatic entity tagging with entity labels](/blog/2026/06/02/entity-labels-automatic-memory-tagging): the controlled-vocabulary side of entities.
+- [How we solved memory conflicts in Hindsight](/): what happens when resolved facts disagree.
+- [Automatic entity tagging with entity labels](/): the controlled-vocabulary side of entities.

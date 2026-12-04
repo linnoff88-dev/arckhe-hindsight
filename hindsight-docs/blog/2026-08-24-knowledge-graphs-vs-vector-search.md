@@ -5,11 +5,11 @@ slug: "2026/08/24/knowledge-graphs-vs-vector-search-agent-memory"
 date: 2026-08-24T12:00
 tags: [hindsight, agent-memory, knowledge-graph, vector-search, retrieval, deep-dive]
 description: "Should your agent's memory be a vector store or a knowledge graph? They solve different halves of the problem. Here is where each one wins, where each breaks, and why agent memory needs both."
-image: /img/blog/knowledge-graphs-vs-vector-search.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Knowledge graphs vs. vector search for agent memory: two retrieval models that solve different halves of the problem](/img/blog/knowledge-graphs-vs-vector-search.png)
+![Knowledge graphs vs. vector search for agent memory: two retrieval models that solve different halves of the problem](/)
 
 Almost every "add memory to your agent" guide reaches for a vector database on the first line. A smaller, louder camp says the opposite: real memory is a knowledge graph, and embeddings are a toy. Both camps are half right, and the half they are missing is the half that breaks in production.
 

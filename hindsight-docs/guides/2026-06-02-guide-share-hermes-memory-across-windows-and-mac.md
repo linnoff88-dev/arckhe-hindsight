@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-06-02T15:00:00Z
 tags: [how-to, hermes, windows, mac, memory]
 description: "Use Hindsight Cloud to share one Hermes memory workflow across Windows and Mac without re-explaining the same context on each machine."
-image: /img/guides/guide-share-hermes-memory-across-windows-and-mac.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Share Hermes Memory Across Windows and Mac](/img/guides/guide-share-hermes-memory-across-windows-and-mac.svg)
+![Guide: Share Hermes Memory Across Windows and Mac](/)
 
 A lot of real workflows are mixed-platform now. You might use Hermes on a Windows workstation during the day, then pick up the same thread on a Mac laptop later. Without a shared memory backend, those feel like two separate assistants.
 
@@ -120,6 +120,6 @@ Yes. Mixed-platform engineering teams are a strong use case.
 
 ## Next Steps
 
-- Read [give Hermes cross-device memory with Hindsight Cloud](/guides/2026/06/02/guide-hermes-cross-device-memory-with-hindsight-cloud)
-- Read [Hermes Agent on Windows: Set Up Persistent Memory with Hindsight](/blog/2026/06/01/hermes-hindsight-windows-setup)
+- Read [give Hermes cross-device memory with Hindsight Cloud](/)
+- Read [Hermes Agent on Windows: Set Up Persistent Memory with Hindsight](/)
 - Start with [the Hermes integration docs](https://hindsight.vectorize.io/sdks/integrations/hermes)

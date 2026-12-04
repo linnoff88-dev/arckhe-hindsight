@@ -4,17 +4,17 @@ authors: [benfrank241]
 date: 2026-05-25
 tags: [hermes, coding, memory, agents, tutorial, hindsight]
 description: "Hermes Agent with Hindsight remembers your codebase across sessions, conventions, past bugs, architectural decisions. Setup in 2 minutes."
-image: /img/blog/hermes-coding-assistant-codebase-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Building a Hermes Coding Assistant That Remembers Your Codebase](/img/blog/hermes-coding-assistant-codebase-memory.png)
+![Building a Hermes Coding Assistant That Remembers Your Codebase](/)
 
 :::info Setup has changed since this post
 Hindsight is no longer bundled with Hermes. Nous Research moved every memory provider out of the
 Hermes core tree, so new installs now run `hermes plugins install hindsight` before
 `hermes memory setup`. Existing setups migrate themselves. See
-[What Changes Now That Hindsight Is a Hermes Plugin](/blog/2026/10/01/hindsight-hermes-plugin-what-changed).
+[What Changes Now That Hindsight Is a Hermes Plugin](/).
 :::
 
 Every AI coding session starts from zero.
@@ -86,7 +86,7 @@ For coding work, `hybrid` is the right default. You get automatic recall on ever
 
 For deployment: if you work across machines or share memory with a team, use cloud. If you want everything local with no external dependencies, local mode runs an embedded PostgreSQL daemon in the background. First startup takes about a minute while the database initializes; subsequent starts are fast. Startup logs land at `~/.hermes/logs/hindsight-embed.log`.
 
-> **Migrating from the older `hindsight-hermes` plugin?** Uninstall it first (`uv pip uninstall hindsight-hermes --python $HOME/.hermes/hermes-agent/venv/bin/python`), then run the setup wizard. The native provider replaces everything the plugin did. Full details in [Hindsight is now a native memory provider in Hermes Agent](/blog/2026/04/06/hermes-native-memory-provider).
+> **Migrating from the older `hindsight-hermes` plugin?** Uninstall it first (`uv pip uninstall hindsight-hermes --python $HOME/.hermes/hermes-agent/venv/bin/python`), then run the setup wizard. The native provider replaces everything the plugin did. Full details in [Hindsight is now a native memory provider in Hermes Agent](/).
 
 ---
 
@@ -231,6 +231,6 @@ Set it up with `hermes memory setup`, or start with the [Hindsight integration d
 
 **Further reading:**
 - [What Is Agent Memory?](https://vectorize.io/what-is-agent-memory/), foundational concepts behind how AI agents retain context
-- [Hindsight Is Now a Native Memory Provider in Hermes Agent](/blog/2026/04/06/hermes-native-memory-provider), setup guide, memory modes, and config reference
-- [Adding Persistent Memory to Codex with Hindsight](/blog/2026/04/08/adding-memory-to-codex-with-hindsight), the same pattern applied to OpenAI Codex
+- [Hindsight Is Now a Native Memory Provider in Hermes Agent](/), setup guide, memory modes, and config reference
+- [Adding Persistent Memory to Codex with Hindsight](/), the same pattern applied to OpenAI Codex
 - [Best AI Agent Memory Systems in 2026](https://vectorize.io/articles/best-ai-agent-memory-systems/), comparison of all major agent memory frameworks

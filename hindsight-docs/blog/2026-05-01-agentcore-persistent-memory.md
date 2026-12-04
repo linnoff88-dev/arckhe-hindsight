@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-01T16:00:00Z
 tags: [integrations, aws, agentcore, bedrock, agents, memory, guide, tutorial]
 description: "Add persistent memory to AWS AgentCore agents with Hindsight. Agents remember context, decisions, and learnings across multi-turn conversations and sessions."
-image: /img/blog/agentcore-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Multi-Turn Agent Memory with AWS AgentCore: Remember Across Sessions](/img/blog/agentcore-persistent-memory.png)
+![Multi-Turn Agent Memory with AWS AgentCore: Remember Across Sessions](/)
 
 <!-- truncate -->
 
@@ -375,6 +375,6 @@ Both options work identically with the AgentCore integration—the adapter doesn
 
 - [Hindsight Cloud](https://hindsight.vectorize.io)
 - [AWS Bedrock Agents Documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/agents.html)
-- [Hindsight AgentCore Integration README](/sdks/integrations/agentcore)
-- [Hindsight Retain API](/developer/api/retain)
-- [Hindsight Recall API](/developer/api/recall)
+- [Hindsight AgentCore Integration README](/)
+- [Hindsight Retain API](/)
+- [Hindsight Recall API](/)

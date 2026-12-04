@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, prompts, memory, guide]
 description: "Why reliable AI agents need more than prompts, especially when long-lived tasks require memory, retrieval, and stronger operational structure."
-image: /img/guides/guide-why-reliable-ai-agents-need-more-than-prompts.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Why Reliable AI Agents Need More Than Prompts](/img/guides/guide-why-reliable-ai-agents-need-more-than-prompts.png)
+![Why Reliable AI Agents Need More Than Prompts](/)
 
 If you are trying to understand **why reliable AI agents need more than prompts**, start with the workflow instead of the buzzwords. Prompts matter, but prompt quality alone does not create reliable agents. Reliability comes from the whole system: memory, retrieval, tools, routing, and the ability to preserve context over time. That is why well-prompted agents can still feel fragile. The prompt may be good, while the architecture around it is still losing the information the task depends on. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

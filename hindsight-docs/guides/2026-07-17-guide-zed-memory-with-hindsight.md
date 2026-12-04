@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, zed, coding-agents, memory]
 description: "Add Zed memory with Hindsight by wiring the Agent Panel to the Hindsight MCP server, so the assistant recalls relevant memory before a task and retains durable facts as it goes."
-image: /img/guides/guide-zed-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Zed Memory with Hindsight](/img/guides/guide-zed-memory-with-hindsight.svg)
+![Guide: Add Zed Memory with Hindsight](/)
 
 If you want **Zed memory with Hindsight**, the cleanest setup is the `hindsight-zed` package. One command wires Zed's Agent Panel to the Hindsight MCP server and adds a rule telling the agent to use it, so the assistant recalls relevant memory at the start of a task and retains durable facts as it goes. That gives the Zed AI assistant long-term memory instead of starting every conversation from scratch.
 

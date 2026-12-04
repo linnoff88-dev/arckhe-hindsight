@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, cursor, coding-agents, memory]
 description: "Add Cursor memory with Hindsight using the hindsight-cursor plugin, so each session recalls relevant project context at start and retains the conversation after each task."
-image: /img/guides/guide-cursor-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Cursor Memory with Hindsight](/img/guides/guide-cursor-memory-with-hindsight.svg)
+![Guide: Add Cursor Memory with Hindsight](/)
 
 If you want **Cursor memory with Hindsight**, the cleanest setup is the `hindsight-cursor` plugin. A single `hindsight-cursor init` command installs plugin hooks that recall relevant project memory at session start and retain the conversation after each task, plus an MCP integration that gives the agent explicit `recall`, `retain`, and `reflect` tools mid-session. That gives Cursor long-term memory across coding sessions instead of forcing every new session to rediscover the same project context.
 

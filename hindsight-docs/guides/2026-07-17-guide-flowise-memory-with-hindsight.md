@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, flowise, agents, memory]
 description: "Add Flowise memory with Hindsight using three Tool nodes — Retain, Recall, Reflect — so any chatflow or agent can store, recall, and reason over long-term memory."
-image: /img/guides/guide-flowise-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Flowise Memory with Hindsight](/img/guides/guide-flowise-memory-with-hindsight.svg)
+![Guide: Add Flowise Memory with Hindsight](/)
 
 If you want **Flowise memory with Hindsight**, the setup is three Tool nodes — **Hindsight Retain**, **Hindsight Recall**, and **Hindsight Reflect** — that drop into any chatflow or agent flow alongside your other LangChain tools. Each node returns a LangChain `DynamicStructuredTool`, so it slots into any agent that accepts tools, and together they give a flow long-term memory across sessions instead of staying stateless.
 

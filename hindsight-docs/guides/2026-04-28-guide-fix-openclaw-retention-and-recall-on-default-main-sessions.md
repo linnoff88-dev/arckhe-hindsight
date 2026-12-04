@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [openclaw, retention, troubleshooting, guide]
 description: "Fix OpenClaw retention on default main sessions by aligning bank granularity defaults, validating config, and checking new skip logs when recall seems missing."
-image: /img/guides/guide-fix-openclaw-retention-and-recall-on-default-main-sessions.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Fix OpenClaw Retention and Recall on Default Main Sessions](/img/guides/guide-fix-openclaw-retention-and-recall-on-default-main-sessions.png)
+![Fix OpenClaw Retention and Recall on Default Main Sessions](/)
 
 If you need to **fix OpenClaw retention and recall on default main sessions**, the recent OpenClaw integration update is the one to know. It fixes a subtle default mismatch that could make `agent:main:main` sessions get skipped even though the runtime's default bank granularity already implied they should be retained. The result looked like missing memory, but the root problem was configuration logic. Keep [the OpenClaw integration docs](https://hindsight.vectorize.io/sdks/integrations/openclaw), [the configuration guide](https://hindsight.vectorize.io/sdks/developer/configuration), [the recall API guide](https://hindsight.vectorize.io/sdks/api/recall), and [the docs home](https://hindsight.vectorize.io) nearby while you verify the fix.
 

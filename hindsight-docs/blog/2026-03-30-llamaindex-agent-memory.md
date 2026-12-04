@@ -4,11 +4,11 @@ description: LlamaIndex agents reset memory every session. Learn how to add pers
 authors: [DK09876]
 date: 2026-03-30T12:00
 tags: [llamaindex, integrations, agents, memory, python, tutorial]
-image: /img/blog/llamaindex-agent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Teaching the Llama to Remember](/img/blog/llamaindex-agent-memory.png)
+![Teaching the Llama to Remember](/)
 
 You've built a LlamaIndex agent that answers questions brilliantly. Then the session ends and it forgets everything, your user's name, their preferences, the context you spent three turns establishing. The next session starts from zero.
 

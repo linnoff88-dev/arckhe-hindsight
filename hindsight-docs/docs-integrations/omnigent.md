@@ -121,6 +121,6 @@ Most of these harnesses already have a native Hindsight integration, ideal when 
 
 ## Further Reading
 
-- [One memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): point multiple harnesses at the same bank.
-- [Inside retain()](/blog/2026/07/13/inside-retain-agent-memory): what happens when the agent calls `hindsight_retain`.
+- [One memory for every AI tool](/): point multiple harnesses at the same bank.
+- [Inside retain()](/): what happens when the agent calls `hindsight_retain`.
 - [Omnigent on GitHub](https://github.com/omnigent-ai/omnigent): the meta-harness source and examples.

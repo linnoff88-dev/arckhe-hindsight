@@ -4,11 +4,11 @@ description: "Hindsight — the agent memory that learns — is the fastest-grow
 slug: "2026/06/09/fastest-growing-oss-ai-memory"
 date: 2026-06-09T12:00
 authors: [cdbartholomew]
-image: "/img/blog/fastest-growing-oss-ai-memory.png"
+image: "/"
 tags: [release]
 ---
 
-![Hindsight is the fastest-growing open-source AI memory project ever](/img/blog/fastest-growing-oss-ai-memory.png)
+![Hindsight is the fastest-growing open-source AI memory project ever](/)
 
 # Hindsight Is the Fastest-Growing Open-Source AI Memory Project Ever
 
@@ -80,7 +80,7 @@ And note the contrast in *shape*. The bought-star project's growth was a single 
 
 The picture is starkest in absolute time. Hindsight is the red line in the bottom-right corner — a near-vertical climb to 16,000 stars, the steepest slope on the chart, while every older and larger project rises gradually:
 
-[![GitHub star-history comparison showing Hindsight with the steepest slope of any agent-memory project, despite being the youngest line by years](/img/blog/star-history-comparison.png)](https://star-history.com/#vectorize-io/hindsight&mem0ai/mem0&supermemoryai/supermemory&letta-ai/letta&getzep/graphiti&topoteretes/cognee&Date)
+[![GitHub star-history comparison showing Hindsight with the steepest slope of any agent-memory project, despite being the youngest line by years](/)](https://star-history.com/#vectorize-io/hindsight&mem0ai/mem0&supermemoryai/supermemory&letta-ai/letta&getzep/graphiti&topoteretes/cognee&Date)
 
 ---
 

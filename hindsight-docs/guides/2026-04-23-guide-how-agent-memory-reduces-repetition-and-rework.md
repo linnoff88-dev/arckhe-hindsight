@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, workflow, guide]
 description: "How agent memory reduces repetition and rework by carrying forward facts, choices, and preferences that users should not have to repeat every session."
-image: /img/guides/guide-how-agent-memory-reduces-repetition-and-rework.png
+image: /
 hide_table_of_contents: true
 ---
 
-![How Agent Memory Reduces Repetition and Rework](/img/guides/guide-how-agent-memory-reduces-repetition-and-rework.png)
+![How Agent Memory Reduces Repetition and Rework](/)
 
 If you are trying to understand **how agent memory reduces repetition and rework**, start with the workflow instead of the buzzwords. One of the cleanest business cases for memory is simple: people get tired of repeating themselves. They do not want to restate preferences, recap the project, or correct the same mistakes every session. Memory reduces that waste when the system retains the right details and recalls them before the next task starts. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

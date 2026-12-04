@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, langgraph, memory]
 description: "LangGraph's checkpointer keeps short-term state inside a thread; Hindsight adds long-term memory that carries knowledge across threads, sessions, and users."
-image: /img/guides/guide-langgraph-state-vs-long-term-memory.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: LangGraph Short-Term State vs Long-Term Memory with Hindsight](/img/guides/guide-langgraph-state-vs-long-term-memory.svg)
+![Guide: LangGraph Short-Term State vs Long-Term Memory with Hindsight](/)
 
 LangGraph's checkpointer gives your graph **short-term state**: it persists the messages and values of a single thread so a conversation survives a crash, a pause, or a human-in-the-loop interrupt. But that state is scoped to one thread. Start a new thread — or serve a different user — and the graph begins from nothing. The checkpointer never carries what it learned in thread A into thread B.
 

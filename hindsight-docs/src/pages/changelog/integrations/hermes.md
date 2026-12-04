@@ -8,7 +8,7 @@ Changelog for [`hindsight`](https://github.com/vectorize-io/arckhe-hindsight/tre
 
 For the source code, see [`hindsight-integrations/hermes`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/hermes).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [1.2.2](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/hermes/v1.2.2)
 

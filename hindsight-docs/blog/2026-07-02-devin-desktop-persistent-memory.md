@@ -5,11 +5,11 @@ slug: "2026/07/02/devin-desktop-persistent-memory"
 date: 2026-07-02T13:00
 tags: [hindsight, devin-desktop, devin, windsurf, codeium, memory, persistent-memory, mcp, tutorial]
 description: "Add persistent memory to Devin Desktop (formerly Windsurf): a remote MCP server plus one always-on rule that recalls at task start and retains as you work."
-image: /img/blog/devin-desktop-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Devin Desktop Persistent Memory with Hindsight](/img/blog/devin-desktop-persistent-memory.png)
+![Devin Desktop Persistent Memory with Hindsight](/)
 
 [Devin Desktop](https://devin.ai) is the editor Cognition rebranded from Windsurf (formerly Codeium) in June 2026. The name changed; the gap didn't. Devin reads your codebase and holds a plan within a session, but it carries nothing across sessions. Close the editor, reopen it tomorrow, and the agent is a fresh model again, with no memory of the decision you talked through last week or the convention you set on Tuesday.
 
@@ -126,5 +126,5 @@ Yes. Pass `--api-url` (or set `HINDSIGHT_API_URL`) to point at your server. For 
 
 - [What is agent memory?](https://vectorize.io/what-is-agent-memory): the foundational concepts behind recall, retention, and memory banks.
 - [Best AI agent memory systems](https://vectorize.io/articles/best-ai-agent-memory-systems): how the major agent memory frameworks compare.
-- [Cursor persistent memory](/blog/2026/06/12/cursor-persistent-memory): the hook-based sibling integration for the Cursor editor and CLI.
-- [One memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): point Devin and your other agents at the same bank.
+- [Cursor persistent memory](/): the hook-based sibling integration for the Cursor editor and CLI.
+- [One memory for every AI tool](/): point Devin and your other agents at the same bank.

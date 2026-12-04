@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [consolidation, memory, operations, guide]
 description: "通过调整回忆预算、源事实限制和大型库上的 FlashRank 内存设置，减少 Hindsight 合并内存扇出。"
-image: /img/guides/guide-reduce-hindsight-consolidation-memory-fan-out.png
+image: /
 hide_table_of_contents: true
 ---
 
-![安全地减少 Hindsight 合并内存扇出](/img/guides/guide-reduce-hindsight-consolidation-memory-fan-out.png)
+![安全地减少 Hindsight 合并内存扇出](/)
 
 如果您需要**减少 Hindsight 合并内存扇出**，最近的默认值是一个真正的改进。合并过去能够在内部回忆期间放大内存使用，特别是在大型库上，其中源事实补水和重新排列器行为可能会使 RSS 保持比预期更高。新默认值使该路径更加受限。在调整时，请保持打开 [配置指南](https://hindsight.vectorize.io/sdks/developer/configuration)、[观察指南](https://hindsight.vectorize.io/sdks/developer/observations)、[安装指南](https://hindsight.vectorize.io/sdks/developer/installation) 和 [文档首页](https://hindsight.vectorize.io)。
 

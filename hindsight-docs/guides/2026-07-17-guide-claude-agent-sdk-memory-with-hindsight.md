@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, claude-agent-sdk, agents, memory]
 description: "Add Claude Agent SDK memory with Hindsight using the hindsight-claude-agent-sdk package, so agents recall relevant memories every turn and retain what they learn."
-image: /img/guides/guide-claude-agent-sdk-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Claude Agent SDK Memory with Hindsight](/img/guides/guide-claude-agent-sdk-memory-with-hindsight.svg)
+![Guide: Add Claude Agent SDK Memory with Hindsight](/)
 
 If you want **Claude Agent SDK memory with Hindsight**, the `hindsight-claude-agent-sdk` package gives you two ways to add persistent long-term memory to Anthropic's Claude Agent SDK. You can expose retain/recall/reflect as MCP tools so the agent decides when to use memory, or you can wire up hooks that inject relevant memories before every turn and retain conversation content afterward — with no explicit tool calls.
 

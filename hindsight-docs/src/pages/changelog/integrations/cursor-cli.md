@@ -8,7 +8,7 @@ Changelog for [`hindsight-cursor-cli`](https://pypi.org/project/hindsight-cursor
 
 For the source code, see [`hindsight-integrations/cursor-cli`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cursor-cli).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.3.0](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/cursor-cli/v0.3.0)
 

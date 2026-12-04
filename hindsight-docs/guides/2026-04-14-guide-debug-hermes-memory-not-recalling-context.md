@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-14
 tags: [how-to, hermes, memory, troubleshooting]
 description: "Debug Hermes memory when it stops recalling context. Check mode, health, hooks, logs, and retention timing so auto-recall starts working again."
-image: /img/blog/guide-debug-hermes-memory-not-recalling-context.png
+image: /
 hide_table_of_contents: true
 ---
 
-![How to Fix Hermes Memory When It Stops Recalling Context](/img/blog/guide-debug-hermes-memory-not-recalling-context.png)
+![How to Fix Hermes Memory When It Stops Recalling Context](/)
 
 If you are trying to **debug Hermes memory not recalling context**, the fastest way to think about it is this: one of five things is usually wrong. Hermes is in the wrong memory mode, the backend is unhealthy, the native hooks are not active, the new memory has not finished retaining yet, or the model is still using the wrong memory path.
 

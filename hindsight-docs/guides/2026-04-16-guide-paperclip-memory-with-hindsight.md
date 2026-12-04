@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-16
 tags: [how-to, paperclip, agents, memory]
 description: "Add Paperclip memory with Hindsight so agents can retain, recall, and reflect across heartbeats and sessions instead of starting cold each run."
-image: /img/blog/guide-paperclip-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Paperclip Memory with Hindsight](/img/blog/guide-paperclip-memory-with-hindsight.png)
+![Guide: Add Paperclip Memory with Hindsight](/)
 
 If you want **Paperclip memory with Hindsight**, the key move is to wrap the Paperclip heartbeat loop with Hindsight recall before execution and Hindsight retain after execution. That gives a Paperclip agent durable memory across heartbeats, instead of forcing every run to start cold.
 

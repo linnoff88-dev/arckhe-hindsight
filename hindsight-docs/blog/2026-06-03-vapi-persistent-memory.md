@@ -5,11 +5,11 @@ slug: "2026/06/03/vapi-persistent-memory"
 date: 2026-06-03T12:00
 tags: [memory, voice, ai, vapi, phone, agents, webhook, tutorial, hindsight]
 description: "Add persistent long-term memory to Vapi voice AI calls with one webhook. Recall caller history at call start, retain the transcript at call end — no per-turn integration needed."
-image: /img/blog/vapi-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Voice Agents That Remember: Vapi + Hindsight](/img/blog/vapi-persistent-memory.png)
+![Voice Agents That Remember: Vapi + Hindsight](/)
 
 [Vapi](https://vapi.ai) makes it remarkably easy to ship a production phone agent — managed STT, streaming TTS, telephony, transfers, and an LLM loop, all behind a single dashboard and API. The part it leaves to you is the memory.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-06-02T15:00:00Z
 tags: [comparison, hermes, memory, scale]
 description: "Compare Hermes built-in memory with Hindsight when usage grows beyond a single machine and a handful of hand-written notes."
-image: /img/guides/comparison-hermes-built-in-memory-vs-hindsight-at-scale.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Comparison: Hermes Built-In Memory vs Hindsight at Scale](/img/guides/comparison-hermes-built-in-memory-vs-hindsight-at-scale.svg)
+![Comparison: Hermes Built-In Memory vs Hindsight at Scale](/)
 
 Hermes already has memory. The real question is whether Hermes's **built-in memory** is enough for your workflow, or whether you need an external memory system like **Hindsight** once usage starts to scale.
 
@@ -130,6 +130,6 @@ Yes. That is a sensible path for many teams.
 
 ## Next Steps
 
-- Read [Hindsight is now a native memory provider in Hermes Agent](/blog/2026/04/06/hermes-native-memory-provider)
-- Review [Hermes memory bank strategy for production](/guides/2026/04/20/guide-hermes-memory-bank-strategy-for-production)
+- Read [Hindsight is now a native memory provider in Hermes Agent](/)
+- Review [Hermes memory bank strategy for production](/)
 - Start with [Hindsight Cloud](https://hindsight.vectorize.io) if you want the shortest path to shared or cross-device memory

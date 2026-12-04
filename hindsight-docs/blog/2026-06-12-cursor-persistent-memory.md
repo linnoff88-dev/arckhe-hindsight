@@ -5,11 +5,11 @@ slug: "2026/06/12/cursor-persistent-memory"
 date: 2026-06-12T12:00
 tags: [cursor, cursor-cli, memory, persistent-memory, hindsight, coding-agents, tutorial]
 description: "Two new Hindsight integrations give Cursor persistent long-term memory: one for the Cursor editor (with a workaround for the broken sessionStart additionalContext channel in Cursor 3.x) and one for Cursor CLI. Both can share the same memory bank."
-image: /img/blog/cursor-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Cursor Persistent Memory with Hindsight](/img/blog/cursor-persistent-memory.png)
+![Cursor Persistent Memory with Hindsight](/)
 
 [Cursor](https://cursor.com) has two surfaces a developer actually uses: the editor and the [Cursor CLI](https://cursor.com/docs/cli). Both run agents. Neither remembers anything between sessions. Today there are two new Hindsight integrations that fix that, and (this is the interesting part) they can both write to and read from the same memory bank. Switch from the editor to the CLI mid-task and the agent already knows what you decided yesterday.
 
@@ -185,9 +185,9 @@ If you want both surfaces to share a bank, set the same `bankId` in `~/.arckhe-h
 ## Next Steps
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
-- **Editor integration docs:** [Cursor + Hindsight](/sdks/integrations/cursor)
-- **CLI integration docs:** [Cursor CLI + Hindsight](/sdks/integrations/cursor-cli)
+- **Editor integration docs:** [Cursor + Hindsight](/)
+- **CLI integration docs:** [Cursor CLI + Hindsight](/-cli)
 - **Sources:**
   [`hindsight-integrations/cursor`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cursor),
   [`hindsight-integrations/cursor-cli`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cursor-cli)
-- **Hindsight API reference:** [API quickstart](/developer/api/quickstart)
+- **Hindsight API reference:** [API quickstart](/)

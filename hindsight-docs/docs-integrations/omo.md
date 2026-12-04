@@ -6,7 +6,7 @@ description: "Add persistent memory to oh-my-openagent (OMO) with Hindsight. Fiv
 
 # OMO (oh-my-openagent)
 
-[View Changelog →](/changelog/integrations/omo)
+[View Changelog →](/)
 
 Persistent memory for [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) (OMO) using [Hindsight](https://vectorize.io/hindsight). Five lifecycle hooks automatically recall relevant context before each prompt and retain conversations after each turn — no changes to your OMO workflow required.
 

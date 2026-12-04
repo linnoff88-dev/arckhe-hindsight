@@ -5,17 +5,17 @@ slug: "2026/06/01/hermes-hindsight-windows"
 date: 2026-06-01T12:00
 tags: [hermes, windows, coding, memory, agents, tutorial, hindsight]
 description: "Nous Research just announced Hermes Agent native on Windows. Here's how to add persistent codebase memory with Hindsight — no Docker, no WSL, PowerShell start to finish."
-image: /img/blog/hermes-hindsight-windows.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hermes Agent on Windows with Hindsight](/img/blog/hermes-hindsight-windows.png)
+![Hermes Agent on Windows with Hindsight](/)
 
 :::info Setup has changed since this post
 Hindsight is no longer bundled with Hermes. Nous Research moved every memory provider out of the
 Hermes core tree, so new installs now run `hermes plugins install hindsight` before
 `hermes memory setup`. Existing setups migrate themselves. See
-[What Changes Now That Hindsight Is a Hermes Plugin](/blog/2026/10/01/hindsight-hermes-plugin-what-changed).
+[What Changes Now That Hindsight Is a Hermes Plugin](/).
 :::
 
 Yesterday, Nous Research [announced that Hermes Agent is now natively supported on Windows](https://x.com/NousResearch/status/2061236625925886252). Here's how to give it persistent codebase memory.
@@ -24,7 +24,7 @@ If Windows is your daily driver, the gap has been real — WSL workarounds, Mac-
 
 [Hermes Agent](https://github.com/NousResearch/hermes-agent) with Hindsight runs natively on Windows. No Docker. No WSL. PowerShell from start to finish. Embedded PostgreSQL handles the storage layer, the daemon spawns as a normal Windows process, and your codebase memory compounds across sessions the same way it does on every other platform.
 
-This post is the Windows-specific companion to [Building a Hermes Coding Assistant That Remembers Your Codebase](/blog/2026/05/25/hermes-coding-assistant-codebase-memory). Same workflow, same compounding memory — different setup steps.
+This post is the Windows-specific companion to [Building a Hermes Coding Assistant That Remembers Your Codebase](/). Same workflow, same compounding memory — different setup steps.
 
 On the Hindsight side, we've been verifying the Windows path for weeks: a [daily Windows smoke test](https://github.com/vectorize-io/arckhe-hindsight/blob/main/.github/workflows/windows-smoke.yml) runs the full API + embedded Postgres + Python client stack on `windows-latest` every morning at 06:00 UTC. Now that Hermes is native too, the pair is ready out of the gate.
 
@@ -139,7 +139,7 @@ A quick decision tree:
 - **Solo dev, codebase-sensitive or offline-heavy:** Local Embedded. Memory bank stays on your machine, works on flights and air-gapped networks (you still need the network for the LLM call itself).
 - **Team with a shared Hindsight server:** Local External. Point each developer's Hermes at the same Hindsight instance and share a bank ID — institutional codebase knowledge accumulates across the team.
 
-The Hindsight v0.5.5 release added [native Windows support for embedded mode](/blog/2026/04/28/version-0-5-5), and every subsequent release has been verified on Windows. The [v0.4.21 native Windows post](/blog/2026/03/30/version-0-4-21) has the original walkthrough for running without Docker.
+The Hindsight v0.5.5 release added [native Windows support for embedded mode](/), and every subsequent release has been verified on Windows. The [v0.4.21 native Windows post](/) has the original walkthrough for running without Docker.
 
 ---
 
@@ -165,8 +165,8 @@ Set it up with `hermes memory setup`, or start with the [Hindsight Windows insta
 ---
 
 **Further reading:**
-- [Building a Hermes Coding Assistant That Remembers Your Codebase](/blog/2026/05/25/hermes-coding-assistant-codebase-memory) — the platform-agnostic version of this post
+- [Building a Hermes Coding Assistant That Remembers Your Codebase](/) — the platform-agnostic version of this post
 - [What Is Agent Memory?](https://vectorize.io/what-is-agent-memory/) — foundational concepts
-- [Hindsight v0.4.21 — Native Windows Support](/blog/2026/03/30/version-0-4-21) — the original Windows release
-- [Hindsight v0.5.5 — Windows embedded-mode polish](/blog/2026/04/28/version-0-5-5) — local pg0 on Windows
+- [Hindsight v0.4.21 — Native Windows Support](/) — the original Windows release
+- [Hindsight v0.5.5 — Windows embedded-mode polish](/) — local pg0 on Windows
 - [Best AI Agent Memory Systems in 2026](https://vectorize.io/articles/best-ai-agent-memory-systems/) — full landscape comparison

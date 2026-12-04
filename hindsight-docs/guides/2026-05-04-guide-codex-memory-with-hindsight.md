@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-04T15:00:00Z
 tags: [how-to, codex, coding-agents, memory]
 description: "Add Codex CLI persistent memory with Hindsight using hook based recall, automatic retain, and project scoped bank IDs that survive across sessions."
-image: /img/guides/guide-codex-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Codex CLI Persistent Memory with Hindsight](/img/guides/guide-codex-memory-with-hindsight.png)
+![Guide: Add Codex CLI Persistent Memory with Hindsight](/)
 
 If you want **Codex CLI persistent memory with Hindsight**, the fastest path is to install the Hindsight hook bundle, point Codex at Hindsight Cloud or a local daemon, and let the session hooks handle recall and retain automatically. That gives Codex continuity across coding sessions without making you re explain the same repo habits and project context every time.
 

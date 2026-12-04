@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, zcode, coding-agents, memory]
 description: "Add ZCode memory with Hindsight using the hindsight-zcode hooks, so ZCode recalls relevant context before each prompt and retains each turn automatically."
-image: /img/guides/guide-zcode-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add ZCode Memory with Hindsight](/img/guides/guide-zcode-memory-with-hindsight.svg)
+![Guide: Add ZCode Memory with Hindsight](/)
 
 If you want **ZCode memory with Hindsight**, the cleanest setup is the `hindsight-zcode` hooks. ZCode — Z.ai's GLM desktop coding agent — embeds the Claude Code agent runtime, so Python hook scripts can recall relevant memory before each prompt and retain each turn after the agent responds. That gives ZCode long-term memory across sessions instead of forcing every new conversation to rediscover the same project context.
 

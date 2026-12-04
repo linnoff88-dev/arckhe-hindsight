@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, cline, coding-agents, memory]
 description: "Add Cline memory with Hindsight using lifecycle hooks that recall context before each task and retain what happened after — no MCP required."
-image: /img/guides/guide-cline-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Cline Memory with Hindsight](/img/guides/guide-cline-memory-with-hindsight.svg)
+![Guide: Add Cline Memory with Hindsight](/)
 
 If you want **Cline memory with Hindsight**, the cleanest setup is the `hindsight-cline` installer, which wires Hindsight into Cline's lifecycle hooks. The hooks recall relevant memory before each task and retain what happened when a task ends. That gives Cline long-term memory across sessions instead of forcing every new task to rediscover the same project context.
 

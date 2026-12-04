@@ -5,11 +5,11 @@ slug: "2026/09/03/hindsight-cloud-enterprise-features"
 date: 2026-09-03T20:00
 tags: [hindsight-cloud, enterprise, security, sso, mfa, audit, memory-defense, agent-memory]
 description: "Every enterprise capability in Hindsight Cloud, and the failure each one prevents: single sign-on, MFA enforcement, role-based access, scoped API keys, audit logging, Memory Defense, webhooks, and bring-your-own-cloud or on-premise deployment."
-image: /img/blog/hindsight-cloud-enterprise-features.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Enterprise features in Hindsight Cloud: single sign-on, MFA enforcement, role-based access, scoped API keys, audit logging, Memory Defense, and bring-your-own-cloud](/img/blog/hindsight-cloud-enterprise-features.png)
+![Enterprise features in Hindsight Cloud: single sign-on, MFA enforcement, role-based access, scoped API keys, audit logging, Memory Defense, and bring-your-own-cloud](/)
 
 Most enterprise feature lists are indistinguishable from each other. SSO, audit logs, roles, private deployment — everyone ships them, everyone lists them, and the list tells you nothing about whether any of it actually holds.
 
@@ -186,7 +186,7 @@ Yes, through webhooks. Completed retains and consolidations raise events, payloa
 
 ## Learn more
 
-- [What's New in Hindsight Cloud: June–August Updates](/blog/2026/09/01/hindsight-cloud-june-august-updates) — the most recent Cloud roundup
-- [Per-User Memory for AI Products: Multi-Tenant Patterns](/blog/2026/08/04/per-user-multi-tenant-agent-memory) — the bank strategy behind scoped keys
-- [Cross-Encoder Reranking: The Last Stage of Agent Memory Recall](/blog/2026/08/28/cross-encoder-reranking-agent-memory) — how recall decides what an agent sees
-- [Knowledge Graphs vs. Vector Search for Agent Memory](/blog/2026/08/24/knowledge-graphs-vs-vector-search-agent-memory) — why retrieval runs several arms at once
+- [What's New in Hindsight Cloud: June–August Updates](/) — the most recent Cloud roundup
+- [Per-User Memory for AI Products: Multi-Tenant Patterns](/) — the bank strategy behind scoped keys
+- [Cross-Encoder Reranking: The Last Stage of Agent Memory Recall](/) — how recall decides what an agent sees
+- [Knowledge Graphs vs. Vector Search for Agent Memory](/) — why retrieval runs several arms at once

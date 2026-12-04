@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, google-adk, agents, memory]
 description: "Add Google ADK memory with Hindsight using the hindsight-google-adk package, so agents automatically retain sessions and recall relevant memory through ADK's own memory service."
-image: /img/guides/guide-google-adk-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Google ADK Memory with Hindsight](/img/guides/guide-google-adk-memory-with-hindsight.svg)
+![Guide: Add Google ADK Memory with Hindsight](/)
 
 If you want **Google ADK memory with Hindsight**, the cleanest setup is the `hindsight-google-adk` package. It implements ADK's `BaseMemoryService`, so you pass it to `Runner(memory_service=...)` and sessions are retained automatically when they end, while agents that call `search_memory` get matching results back from Hindsight. That gives ADK agents long-term memory across sessions instead of starting cold every time.
 

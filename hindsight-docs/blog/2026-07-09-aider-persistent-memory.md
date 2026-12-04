@@ -5,11 +5,11 @@ slug: "2026/07/09/aider-persistent-memory"
 date: 2026-07-09T12:00
 tags: [hindsight, aider, integration, memory, persistent-memory, pair-programming, tutorial]
 description: "Aider is a sharp terminal pair programmer that forgets everything when it exits. hindsight-aider wraps the command so it recalls your project's decisions before each session and retains what it learns after."
-image: /img/blog/aider-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Persistent memory for the Aider pair-programming CLI with Hindsight](/img/blog/aider-persistent-memory.png)
+![Persistent memory for the Aider pair-programming CLI with Hindsight](/)
 
 [Aider](https://aider.chat) is one of the best terminal AI pair programmers there is. It edits real files, makes its own git commits, and stays out of your way. But like every coding agent, it is brilliant inside a single session and a blank slate between them. Quit Aider, come back tomorrow, and it has forgotten that this repo uses `uv` not `pip`, that you decided against the ORM last week, and that your tests live next to the code they cover.
 
@@ -77,7 +77,7 @@ Configuration resolves from `~/.arckhe-hindsight/aider.json` or environment vari
 
 ## One memory per repo
 
-By default the bank is your **git repo name**, not an Aider-specific label. That is deliberate. Point Aider and your other Hindsight editor integrations at the same repo and they share one memory, so a decision you make in [Cursor](/blog/2026/06/12/cursor-persistent-memory) or [Zed](/blog/2026/07/07/zed-persistent-memory) is there when you open Aider, and vice versa. That is the idea behind [one memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): the project remembers, no matter which agent you happen to be driving.
+By default the bank is your **git repo name**, not an Aider-specific label. That is deliberate. Point Aider and your other Hindsight editor integrations at the same repo and they share one memory, so a decision you make in [Cursor](/) or [Zed](/) is there when you open Aider, and vice versa. That is the idea behind [one memory for every AI tool](/): the project remembers, no matter which agent you happen to be driving.
 
 ## Verify it works
 
@@ -106,5 +106,5 @@ A static file captures what you thought to write down and never updates itself. 
 
 - [What is agent memory?](https://vectorize.io/what-is-agent-memory): the concepts behind recall and retention.
 - [Best AI agent memory systems](https://vectorize.io/articles/best-ai-agent-memory-systems): how the major memory frameworks compare.
-- [Cursor persistent memory](/blog/2026/06/12/cursor-persistent-memory): the same idea for the AI-first editor.
-- [One memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): point Aider and your other agents at the same bank.
+- [Cursor persistent memory](/): the same idea for the AI-first editor.
+- [One memory for every AI tool](/): point Aider and your other agents at the same bank.

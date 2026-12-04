@@ -5,11 +5,11 @@ slug: "2026/07/27/agent-memory-use-cases"
 date: 2026-07-27T12:00
 tags: [hindsight, agent-memory, use-cases, persistent-memory, deep-dive]
 description: "The real agent memory use cases teams build on Hindsight, from coding agents to customer-facing products to automations, each with a concrete example."
-image: /img/blog/agent-memory-use-cases.png
+image: /
 hide_table_of_contents: true
 ---
 
-![The patterns teams build with agent memory: coding, products, voice, chat, frameworks, automations](/img/blog/agent-memory-use-cases.png)
+![The patterns teams build with agent memory: coding, products, voice, chat, frameworks, automations](/)
 
 "Agent memory" sounds abstract until you notice it is the same fix applied to a dozen different problems. Any time an agent should remember something past the current session, and today starts from a blank slate, that is a memory-shaped hole. [Hindsight](https://vectorize.io/hindsight) fills it with the same three operations everywhere: `retain` to write, `recall` to read, `reflect` to reason. What changes from one use case to the next is not the primitive, it is who the memory belongs to and where it surfaces.
 
@@ -27,7 +27,7 @@ Hindsight plugs into most of the popular ones already: Aider, Zed, Cursor, Claud
 
 The moment your product serves more than one person, memory becomes a data-model decision, not a feature toggle. Each user needs their own isolated memory, and those memories must never leak across tenants. That is a per-user bank, and getting the boundary right up front matters.
 
-One builder wrote up doing exactly this: [multi-user AI memory in a financial product from day one](/blog/2026/04/13/hindsight-financial-ai-memory-customer-story), where every user's history is scoped to their own bank so the assistant remembers their situation without ever seeing anyone else's. This is the pattern behind any assistant that needs to remember *you* specifically, across every session you have with it.
+One builder wrote up doing exactly this: [multi-user AI memory in a financial product from day one](/), where every user's history is scoped to their own bank so the assistant remembers their situation without ever seeing anyone else's. This is the pattern behind any assistant that needs to remember *you* specifically, across every session you have with it.
 
 ## 3. Support and account assistants
 
@@ -57,7 +57,7 @@ The value is that you do not build a memory system. You call `retain` and `recal
 
 When you run a crew of agents, a planner, a researcher, a reviewer, the interesting behavior comes from them building on each other. Point them at one shared bank and a fact the researcher retains is available to the reviewer on recall. The memory becomes the team's shared understanding rather than each agent's private notebook.
 
-The counterpoint is isolation: agents that should *not* share context get their own banks. Which agents share a bank is the whole design decision, and we wrote a [field guide on getting it right](/blog/2026/07/16/bank-strategy-agent-memory).
+The counterpoint is isolation: agents that should *not* share context get their own banks. Which agents share a bank is the whole design decision, and we wrote a [field guide on getting it right](/).
 
 ## 8. Automations that react to memory
 
@@ -71,6 +71,6 @@ If you have an agent that starts from zero every session, you have a use case. T
 
 ## Further reading
 
-- [recall vs reflect](/blog/2026/07/24/recall-vs-reflect): the two ways your agent reads its memory.
-- [One memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): why the store lives outside any single agent.
-- [Inside retain()](/blog/2026/07/13/inside-retain-agent-memory): what happens to every fact your agent stores.
+- [recall vs reflect](/): the two ways your agent reads its memory.
+- [One memory for every AI tool](/): why the store lives outside any single agent.
+- [Inside retain()](/): what happens to every fact your agent stores.

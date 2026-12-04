@@ -5,17 +5,17 @@ slug: "2026/06/01/hermes-hindsight-windows-setup"
 date: 2026-06-01T18:00
 tags: [hermes, windows, memory, agents, tutorial, hindsight]
 description: "Nous Research just shipped Hermes Agent native on Windows. Here's how to give it persistent memory with Hindsight — one command, three modes, no Docker or WSL."
-image: /img/blog/hermes-hindsight-windows-setup.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hermes Agent on Windows with Hindsight](/img/blog/hermes-hindsight-windows-setup.png)
+![Hermes Agent on Windows with Hindsight](/)
 
 :::info Setup has changed since this post
 Hindsight is no longer bundled with Hermes. Nous Research moved every memory provider out of the
 Hermes core tree, so new installs now run `hermes plugins install hindsight` before
 `hermes memory setup`. Existing setups migrate themselves. See
-[What Changes Now That Hindsight Is a Hermes Plugin](/blog/2026/10/01/hindsight-hermes-plugin-what-changed).
+[What Changes Now That Hindsight Is a Hermes Plugin](/).
 :::
 
 Earlier this week, Nous Research [announced that Hermes Agent is now natively supported on Windows](https://x.com/NousResearch/status/2061236625925886252). Here's how to give it persistent memory.
@@ -132,7 +132,7 @@ A quick decision tree:
 - **Solo, privacy-sensitive or offline-heavy:** Local Embedded. Memory bank stays on your machine, works on flights and air-gapped networks (you still need the network for the LLM call itself).
 - **Team with a shared Hindsight server:** Local External. Point each user's Hermes at the same Hindsight instance and share a bank ID — institutional knowledge accumulates across the team.
 
-The Hindsight v0.5.5 release added [native Windows support for embedded mode](/blog/2026/04/28/version-0-5-5), and every subsequent release has been verified on Windows. The [v0.4.21 native Windows post](/blog/2026/03/30/version-0-4-21) has the original walkthrough for running without Docker.
+The Hindsight v0.5.5 release added [native Windows support for embedded mode](/), and every subsequent release has been verified on Windows. The [v0.4.21 native Windows post](/) has the original walkthrough for running without Docker.
 
 ---
 
@@ -159,7 +159,7 @@ Set it up with `hermes memory setup`, or start with the [Hindsight Windows insta
 
 **Further reading:**
 - [Hermes Coding Assistant on Windows](https://hindsight.vectorize.io/blog/2026/06/01/hermes-hindsight-windows) — the codebase-memory companion to this post
-- [Building a Hermes Coding Assistant That Remembers Your Codebase](/blog/2026/05/25/hermes-coding-assistant-codebase-memory) — the platform-agnostic coding version
+- [Building a Hermes Coding Assistant That Remembers Your Codebase](/) — the platform-agnostic coding version
 - [What Is Agent Memory?](https://vectorize.io/what-is-agent-memory/) — foundational concepts
-- [Hindsight v0.4.21 — Native Windows Support](/blog/2026/03/30/version-0-4-21) — the original Windows release
+- [Hindsight v0.4.21 — Native Windows Support](/) — the original Windows release
 - [Best AI Agent Memory Systems in 2026](https://vectorize.io/articles/best-ai-agent-memory-systems/) — full landscape comparison

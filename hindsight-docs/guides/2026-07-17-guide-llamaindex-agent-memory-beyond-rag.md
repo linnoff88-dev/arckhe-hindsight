@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, llamaindex, rag, memory]
 description: "LlamaIndex RAG retrieves what your documents say; Hindsight adds the agent memory layer that remembers what past sessions learned and what each user prefers."
-image: /img/guides/guide-llamaindex-agent-memory-beyond-rag.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Beyond RAG — Adding Agent Memory to LlamaIndex](/img/guides/guide-llamaindex-agent-memory-beyond-rag.svg)
+![Guide: Beyond RAG — Adding Agent Memory to LlamaIndex](/)
 
 LlamaIndex is best known for RAG: building an index over your documents and retrieving the passages that answer a question. That is retrieval over a fixed corpus of knowledge. **Agent memory** is a different thing — it is what happened in past sessions, which decisions were made, and what this particular user prefers. RAG answers "what do the docs say"; memory answers "what did we learn, and what does this user want."
 

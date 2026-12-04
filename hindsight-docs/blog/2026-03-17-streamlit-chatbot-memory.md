@@ -5,10 +5,10 @@ authors: [benfrank241]
 date: 2026-03-17T12:00
 tags: [streamlit, tutorial, python, memory, chatbot, web-ui]
 slug: python-chatbot-memory-streamlit
-image: /img/blog/streamlit-chatbot-memory.png
+image: /
 ---
 
-![I Built a Chatbot That Never Forgets — In 80 Lines of Python](/img/blog/streamlit-chatbot-memory.png)
+![I Built a Chatbot That Never Forgets — In 80 Lines of Python](/)
 
 Build a web chatbot with persistent memory using Streamlit and Hindsight. ~80 lines of Python, no frontend framework. Memory survives restarts, and a sidebar shows what the agent remembers.
 
@@ -25,7 +25,7 @@ Build a web chatbot with persistent memory using Streamlit and Hindsight. ~80 li
 
 ## The Problem: Terminal Chatbots Don't Ship
 
-You built a chatbot with memory using [OpenAI and Hindsight](/blog/2026/03/05/add-memory-to-openai-application). It works in a terminal:
+You built a chatbot with memory using [OpenAI and Hindsight](/). It works in a terminal:
 
 ```python
 user_input = input("You: ")
@@ -64,7 +64,7 @@ st.sidebar → show recalled facts + reflect button
 Three layers:
 
 - **`st.session_state`** — per-tab, ephemeral conversation history (lost on browser close)
-- **[Hindsight](https://hindsight.vectorize.io)** — persistent memory across restarts (facts, entities, [knowledge graph](/blog/2026/03/12/spreading-activation-memory-graphs))
+- **[Hindsight](https://hindsight.vectorize.io)** — persistent memory across restarts (facts, entities, [knowledge graph](/))
 - **OpenAI** — generates responses with memory-augmented context
 
 ---
@@ -412,6 +412,6 @@ Streamlit handles the UI. Hindsight handles the memory. OpenAI handles the gener
 - **Show the knowledge graph** — use `include_entities=True` on recall and render entity connections
 - **Deploy with Streamlit Community Cloud** — add `OPENAI_API_KEY` and `HINDSIGHT_API_URL` as secrets
 - **Try [Hindsight Cloud](https://ui.hindsight.vectorize.io)** for deployment without self-hosting the memory server
-- **Customize agent reasoning** — use [disposition traits](/blog/2026/03/13/disposition-aware-agents) to make your chatbot more empathetic, skeptical, or literal
+- **Customize agent reasoning** — use [disposition traits](/) to make your chatbot more empathetic, skeptical, or literal
 
 A chatbot with memory is useful. A chatbot with memory you can inspect is a development tool.

@@ -5,11 +5,11 @@ slug: "2026/08/12/agent-plugins-persistent-memory"
 date: 2026-08-12T12:00
 tags: [hindsight, agent-plugins, mcp, agent-memory, persistent-memory, vercel]
 description: "Agent Plugins is the new vendor-neutral standard for packaging Skills and MCP servers. Hindsight ships one portable plugin that gives Codex, Cursor, Copilot, Kiro, and VS Code long-term memory."
-image: /img/blog/agent-plugins-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hindsight as an Agent Plugin: one portable bundle brings recall, retain, and reflect to every compatible client](/img/blog/agent-plugins-persistent-memory.png)
+![Hindsight as an Agent Plugin: one portable bundle brings recall, retain, and reflect to every compatible client](/)
 
 On August 6, Vercel, OpenAI, Amazon, Cursor, and GitHub announced [Agent Plugins](https://agent-plugins.org): a vendor-neutral standard for packaging agent extensions so you build once and run across every compatible client. Until now, every tool wanted its own config format. A skill you wrote for one agent did not move to the next, and neither did the MCP servers you wired up.
 

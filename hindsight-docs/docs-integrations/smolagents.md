@@ -8,7 +8,7 @@ description: "Add long-term memory to HuggingFace SmolAgents with Hindsight reta
 
 Persistent memory tools for [SmolAgents](https://github.com/huggingface/smolagents) agents via Hindsight. Give your agents long-term memory with retain, recall, and reflect — using SmolAgents' native Tool pattern.
 
-[View Changelog →](/changelog/integrations/smolagents)
+[View Changelog →](/)
 
 ## Features
 
@@ -66,7 +66,7 @@ tools = create_hindsight_tools(
 )
 ```
 
-See the [installation guide](/developer/installation) for self-hosting setup.
+See the [installation guide](/) for self-hosting setup.
 
 ## With Memory Instructions
 

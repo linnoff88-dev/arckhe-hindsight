@@ -4,11 +4,11 @@ authors: [DK09876]
 date: 2026-04-17
 tags: [openai, integrations, agents, memory, python, tutorial]
 description: "OpenAI Agents SDK agents lose all state when a run ends. hindsight-openai-agents adds three tools and auto-injected memory instructions that give your agents persistent memory across sessions."
-image: /img/blog/openai-agents-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![OpenAI Agents persistent memory with Hindsight](/img/blog/openai-agents-persistent-memory.png)
+![OpenAI Agents persistent memory with Hindsight](/)
 
 OpenAI's Agents SDK gives you a clean abstraction for building tool-using agents — define an `Agent`, give it tools, run it with `Runner.run()`. But when the run ends, the agent forgets everything. `hindsight-openai-agents` fixes that by giving OpenAI agents persistent memory through three callable tools and auto-injected memory instructions.
 
@@ -67,7 +67,7 @@ export HINDSIGHT_API_LLM_API_KEY=YOUR_OPENAI_KEY
 hindsight-api
 ```
 
-Runs locally at `http://localhost:8888` with embedded Postgres, embeddings, and reranking. See the [self-hosting quickstart](/developer/api/quickstart) for full setup instructions.
+Runs locally at `http://localhost:8888` with embedded Postgres, embeddings, and reranking. See the [self-hosting quickstart](/) for full setup instructions.
 
 Or skip self-hosting entirely — [Hindsight Cloud](https://ui.hindsight.vectorize.io) is ready in seconds with no infrastructure to manage.
 
@@ -184,7 +184,7 @@ def create_agent_for_user(user_id: str) -> Agent:
     )
 ```
 
-Each bank is fully isolated — no cross-user data leakage. For more patterns, see the [per-user memory cookbook](/cookbook/recipes/per-user-memory).
+Each bank is fully isolated — no cross-user data leakage. For more patterns, see the [per-user memory cookbook](/cookbook).
 
 ---
 
@@ -253,9 +253,9 @@ Same `bank_id` means shared memory. The triage agent gets the user's full contex
 
 **vs. Sessions / SQLiteSession:** The Agents SDK's `Session` protocol persists conversation messages across runs. That's a message log — it doesn't extract facts, doesn't generalize, and grows linearly with every conversation. Hindsight extracts structured facts, deduplicates, and retrieves only what's relevant.
 
-**vs. raw vector stores (Pinecone, Weaviate, Chroma):** A vector store gives you embedding similarity search. Hindsight runs four parallel retrieval strategies (semantic, BM25, graph traversal, temporal) with cross-encoder reranking, plus entity resolution and a knowledge graph. It's a memory engine, not a database. See [benchmark results](/blog/2026/04/02/beam-sota).
+**vs. raw vector stores (Pinecone, Weaviate, Chroma):** A vector store gives you embedding similarity search. Hindsight runs four parallel retrieval strategies (semantic, BM25, graph traversal, temporal) with cross-encoder reranking, plus entity resolution and a knowledge graph. It's a memory engine, not a database. See [benchmark results](/).
 
-**vs. other framework integrations:** If you're using AutoGen, LlamaIndex, LangGraph, CrewAI, or Pydantic AI instead of OpenAI Agents SDK, Hindsight has dedicated integrations for each — see [AutoGen](/sdks/integrations/autogen), [LlamaIndex](/sdks/integrations/llamaindex), and [others](/sdks/integrations/crewai).
+**vs. other framework integrations:** If you're using AutoGen, LlamaIndex, LangGraph, CrewAI, or Pydantic AI instead of OpenAI Agents SDK, Hindsight has dedicated integrations for each — see [AutoGen](/), [LlamaIndex](/), and [others](/).
 
 ---
 
@@ -274,6 +274,6 @@ Same `bank_id` means shared memory. The triage agent gets the user's full contex
 
 - **Try it locally:** `pip install hindsight-all hindsight-openai-agents openai-agents` and run the example above
 - **Use Hindsight Cloud:** Skip self-hosting with a [free account](https://ui.hindsight.vectorize.io)
-- **Quickstart:** Get a Hindsight server running in minutes with the [developer quickstart](/developer/api/quickstart)
+- **Quickstart:** Get a Hindsight server running in minutes with the [developer quickstart](/)
 - **Explore the cookbook:** [Memory patterns across agent frameworks](/cookbook)
-- **Other integrations:** [AutoGen](/sdks/integrations/autogen), [LlamaIndex](/sdks/integrations/llamaindex), [LangGraph](/sdks/integrations/langgraph), [Pydantic AI](/sdks/integrations/pydantic-ai), [CrewAI](/sdks/integrations/crewai)
+- **Other integrations:** [AutoGen](/), [LlamaIndex](/), [LangGraph](/), [Pydantic AI](/), [CrewAI](/)

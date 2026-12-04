@@ -5,11 +5,11 @@ slug: "2026/10/09/grok-bot-agent-memory"
 date: 2026-10-09T12:00
 tags: [hindsight, grok-bot, xai, cursor, agent-memory, multi-agent, mcp, integrations]
 description: "Claude Code already knows your repo. ChatGPT already knows your preferences. With Hindsight, a Grok Bot can read those banks instead of making you explain it all again."
-image: /img/blog/grok-bot-agent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![A Grok Bot reading the memory banks that Claude Code, ChatGPT and your other tools already wrote](/img/blog/grok-bot-agent-memory.png)
+![A Grok Bot reading the memory banks that Claude Code, ChatGPT and your other tools already wrote](/)
 
 You spent three weeks with Claude Code in a repository. It knows why the retry logic looks the way it does, which migration broke staging in August, and that you do not want another abstraction layer.
 

@@ -93,7 +93,7 @@ Because resolution keys off name similarity, close variants merge automatically.
 
 **Why it matters:** You can ask "What do I know about Alice?" and get everything, even if she was mentioned as "Alice Chen" in some conversations.
 
-Resolution is a judgement call, so it can go the other way too: on a bank with a lot of history, a short new name that resembles an existing entity — and that turns up alongside entities the existing one is already associated with — can be absorbed into it instead of becoming its own entity. If you see facts about a new person attached to an unrelated entity, [How entity resolution decides](/developer/configuration#how-entity-resolution-decides) explains what is being compared and which setting makes matching stricter.
+Resolution is a judgement call, so it can go the other way too: on a bank with a lot of history, a short new name that resembles an existing entity — and that turns up alongside entities the existing one is already associated with — can be absorbed into it instead of becoming its own entity. If you see facts about a new person attached to an unrelated entity, [How entity resolution decides](/) explains what is being compared and which setting makes matching stricter.
 
 ### Context-Aware Disambiguation
 
@@ -105,7 +105,7 @@ You can define a controlled vocabulary of `key:value` classification labels (e.g
 
 Unlike regular entities, label entities never merge by name similarity — distinct label values must stay distinct, so they resolve by exact match only and are excluded from fuzzy name matching altogether.
 
-See [entity_labels in the bank config](/developer/api/memory-banks#entity-labels) for full configuration details.
+See [entity_labels in the bank config](/) for full configuration details.
 
 ---
 
@@ -175,7 +175,7 @@ Tags enable visibility scoping—useful when one memory bank serves multiple use
 - **Document tags**: Apply tags to all items in a batch
 - **Tag filtering**: Filter during recall/reflect by tags
 
-See [Retain API](./api/retain) for code examples and [Recall API](./api/recall) for filtering options.
+See [Retain API](https://linnoff88-dev.github.io/arckhe-hindsight/) for code examples and [Recall API](https://linnoff88-dev.github.io/arckhe-hindsight/) for filtering options.
 
 ---
 
@@ -212,7 +212,7 @@ For finer control, you can also change the **extraction mode**:
 | `verbose` | When you need richer facts with full context and relationships |
 | `custom` | When you want to write your own extraction rules entirely |
 
-Set `retain_mission` and `retain_extraction_mode` via the [bank config API](/developer/api/memory-banks#retain-configuration) or the [`HINDSIGHT_API_RETAIN_MISSION`](/developer/configuration#retain) environment variable.
+Set `retain_mission` and `retain_extraction_mode` via the [bank config API](/) or the [`HINDSIGHT_API_RETAIN_MISSION`](/) environment variable.
 
 ### When a mission excludes everything in a document
 
@@ -222,8 +222,8 @@ This is a normal outcome, not an error: the retain succeeds and the operation is
 
 | Where | What to look for |
 |-------|------------------|
-| [`retain.completed` webhook](/developer/api/webhooks#retaincompleted) | `data.memory_unit_count: 0` |
-| [Metrics](/developer/monitoring#retain-metrics) | `hindsight.retain.documents.total{outcome="no_facts"}` |
+| [`retain.completed` webhook](/) | `data.memory_unit_count: 0` |
+| [Metrics](/) | `hindsight.retain.documents.total{outcome="no_facts"}` |
 
 You can also audit after the fact: `GET /documents` returns `memory_unit_count` per document, so filtering for `0` lists everything currently unreachable.
 
@@ -248,7 +248,7 @@ After `retain()` completes, Hindsight automatically triggers **observation conso
 
 This happens asynchronously — your `retain()` call returns immediately while consolidation runs in the background.
 
-See [Observations](./observations) for details on how consolidation works.
+See [Observations](https://linnoff88-dev.github.io/arckhe-hindsight/) for details on how consolidation works.
 
 ---
 
@@ -282,7 +282,7 @@ See [Memory Defense](./memory-defense/index.md) for the full guide.
 
 ## Next Steps
 
-- [**Observations**](./observations) — How knowledge is consolidated after retain
-- [**Recall**](./retrieval) — How multi-strategy search retrieves relevant memories
-- [**Reflect**](./reflect) — How the agentic loop uses observations
-- [**Retain API**](./api/retain) — Code examples and parameters
+- [**Observations**](https://linnoff88-dev.github.io/arckhe-hindsight/) — How knowledge is consolidated after retain
+- [**Recall**](https://linnoff88-dev.github.io/arckhe-hindsight/) — How multi-strategy search retrieves relevant memories
+- [**Reflect**](https://linnoff88-dev.github.io/arckhe-hindsight/) — How the agentic loop uses observations
+- [**Retain API**](https://linnoff88-dev.github.io/arckhe-hindsight/) — Code examples and parameters

@@ -13,7 +13,7 @@ can call directly.
 The Hindsight memory bank for each call is the Composio session's `user_id`, so a single
 registered tool set isolates memory per user automatically.
 
-[View Changelog →](/changelog/integrations/composio)
+[View Changelog →](/)
 
 ## Features
 
@@ -88,7 +88,7 @@ tools = register_hindsight_tools(
 )
 ```
 
-See the [installation guide](/developer/installation) for self-hosting setup.
+See the [installation guide](/) for self-hosting setup.
 
 ## Selecting tools
 

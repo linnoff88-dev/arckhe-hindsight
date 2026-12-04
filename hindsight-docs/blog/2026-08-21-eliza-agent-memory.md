@@ -5,11 +5,11 @@ slug: "2026/08/21/eliza-agent-memory"
 date: 2026-08-21T12:00
 tags: [hindsight, eliza, elizaos, agent-memory, autonomous-agents, multi-tenant]
 description: "elizaOS agents run around the clock and talk to everyone. The Hindsight plugin gives them persistent, per-user long-term memory: recall before each model call, retain after each turn, fail-safe by default."
-image: /img/blog/eliza-agent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hindsight for elizaOS: a provider that recalls memories before each model call and an evaluator that retains conversations after each turn, with one memory bank per user](/img/blog/eliza-agent-memory.png)
+![Hindsight for elizaOS: a provider that recalls memories before each model call and an evaluator that retains conversations after each turn, with one memory bank per user](/)
 
 [elizaOS](https://github.com/elizaOS/eliza) agents are built to run around the clock. You define a character, wire up a few plugins, and the agent lives in a Discord server or a Telegram group or on X, answering whoever talks to it, forever. Which surfaces a problem the coding-assistant crowd rarely hits at the same scale: an always-on agent talks to *everyone*, and without long-term memory it meets each of them as a stranger, every single time.
 

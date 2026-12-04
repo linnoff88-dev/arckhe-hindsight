@@ -4,11 +4,11 @@ description: "A design analysis of how Hindsight's memory operations scale with 
 authors: [nicoloboschi]
 date: 2026-05-08T12:00
 tags: [scaling, performance, architecture, engineering, deep-dive]
-image: /img/blog/how-hindsight-scales.png
+image: /
 hide_table_of_contents: true
 ---
 
-![How Hindsight Scales](/img/blog/how-hindsight-scales.png)
+![How Hindsight Scales](/)
 
 Agent memory systems face a scaling problem that traditional databases don't. It's not just "can we store more data" — it's "does the system stay fast, accurate, and affordable as memories pile up over weeks, months, and years."
 
@@ -50,7 +50,7 @@ Fact extraction quality is independent of bank size — each chunk is processed 
 
 ## Recall — Zero LLM Calls, O(log N) Retrieval
 
-Recall is the read path. It runs four retrieval strategies in parallel, fuses them with Reciprocal Rank Fusion, and reranks with a cross-encoder. We covered the [full architecture in a previous post](/blog/2026/03/27/parallel-hybrid-search). Here we focus on what scales with what.
+Recall is the read path. It runs four retrieval strategies in parallel, fuses them with Reciprocal Rank Fusion, and reranks with a cross-encoder. We covered the [full architecture in a previous post](/). Here we focus on what scales with what.
 
 **The scaling thesis: recall makes zero LLM calls.** It's purely retrieval plus cross-encoder reranking. This is a deliberate architectural choice — we pay the LLM cost at retain time (fact extraction) so that recall is free of LLM API costs at any scale.
 

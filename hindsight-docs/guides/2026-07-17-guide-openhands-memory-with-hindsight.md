@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, openhands, coding-agents, memory]
 description: "Add OpenHands memory with Hindsight using the hindsight-openhands package, which wires the Hindsight MCP server into OpenHands and adds a recall/retain rule so the agent recalls memory at the start of a task and retains durable facts as it works."
-image: /img/guides/guide-openhands-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add OpenHands Memory with Hindsight](/img/guides/guide-openhands-memory-with-hindsight.svg)
+![Guide: Add OpenHands Memory with Hindsight](/)
 
 If you want **OpenHands memory with Hindsight**, the cleanest setup is the `hindsight-openhands` package. One `init` command wires the Hindsight MCP server into OpenHands' `config.toml` and adds a recall/retain rule to your project's `AGENTS.md`. That gives OpenHands long-term memory across tasks instead of forcing every new task to rediscover the same decisions and conventions.
 

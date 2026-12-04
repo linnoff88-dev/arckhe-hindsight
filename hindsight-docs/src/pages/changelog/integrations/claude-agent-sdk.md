@@ -8,7 +8,7 @@ Changelog for [`hindsight-claude-agent-sdk`](https://pypi.org/project/hindsight-
 
 For the source code, see [`hindsight-integrations/claude-agent-sdk`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/claude-agent-sdk).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.0](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/claude-agent-sdk/v0.1.0)
 

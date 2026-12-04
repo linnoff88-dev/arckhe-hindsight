@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-06-02T15:00:00Z
 tags: [comparison, hermes, windows, memory]
 description: "Choose between native Windows and WSL2 for Hermes + Hindsight: setup friction, memory workflow, shell compatibility, and when each option still makes sense."
-image: /img/guides/comparison-hermes-on-windows-vs-wsl2-for-persistent-memory.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Comparison: Hermes on Windows vs WSL2 for Persistent Memory](/img/guides/comparison-hermes-on-windows-vs-wsl2-for-persistent-memory.svg)
+![Comparison: Hermes on Windows vs WSL2 for Persistent Memory](/)
 
 Now that Hermes runs **natively on Windows**, the default setup choice has changed. Most people no longer need WSL2 just to get Hermes + Hindsight working.
 
@@ -109,6 +109,6 @@ Yes. The question is mostly which host environment fits better.
 
 ## Next Steps
 
-- Read [Hermes Agent on Windows: Set Up Persistent Memory with Hindsight](/blog/2026/06/01/hermes-hindsight-windows-setup)
-- Read [Building a Hermes Coding Assistant on Windows That Remembers Your Codebase](/blog/2026/06/01/hermes-hindsight-windows)
+- Read [Hermes Agent on Windows: Set Up Persistent Memory with Hindsight](/)
+- Read [Building a Hermes Coding Assistant on Windows That Remembers Your Codebase](/)
 - Start with [the Hermes integration docs](https://hindsight.vectorize.io/sdks/integrations/hermes)

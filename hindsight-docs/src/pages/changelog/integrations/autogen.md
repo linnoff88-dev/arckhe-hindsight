@@ -8,7 +8,7 @@ Changelog for [`hindsight-autogen`](https://pypi.org/project/hindsight-autogen/)
 
 For the source code, see [`hindsight-integrations/autogen`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/autogen).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.3](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/autogen/v0.1.3)
 

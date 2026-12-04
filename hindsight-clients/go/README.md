@@ -78,125 +78,125 @@ All URIs are relative to *http://localhost*
 
 Class | Method | HTTP request | Description
 ------------ | ------------- | ------------- | -------------
-*BanksAPI* | [**AddBankBackground**](docs/BanksAPI.md#addbankbackground) | **Post** /v1/default/banks/{bank_id}/background | Add/merge memory bank background (deprecated)
-*BanksAPI* | [**ClearObservations**](docs/BanksAPI.md#clearobservations) | **Delete** /v1/default/banks/{bank_id}/observations | Clear all observations
-*BanksAPI* | [**CreateOrUpdateBank**](docs/BanksAPI.md#createorupdatebank) | **Put** /v1/default/banks/{bank_id} | Create or update memory bank
-*BanksAPI* | [**DeleteBank**](docs/BanksAPI.md#deletebank) | **Delete** /v1/default/banks/{bank_id} | Delete memory bank
-*BanksAPI* | [**GetAgentStats**](docs/BanksAPI.md#getagentstats) | **Get** /v1/default/banks/{bank_id}/stats | Get statistics for memory bank
-*BanksAPI* | [**GetBankConfig**](docs/BanksAPI.md#getbankconfig) | **Get** /v1/default/banks/{bank_id}/config | Get bank configuration
-*BanksAPI* | [**GetBankProfile**](docs/BanksAPI.md#getbankprofile) | **Get** /v1/default/banks/{bank_id}/profile | Get memory bank profile
-*BanksAPI* | [**ListBanks**](docs/BanksAPI.md#listbanks) | **Get** /v1/default/banks | List all memory banks
-*BanksAPI* | [**ResetBankConfig**](docs/BanksAPI.md#resetbankconfig) | **Delete** /v1/default/banks/{bank_id}/config | Reset bank configuration
-*BanksAPI* | [**TriggerConsolidation**](docs/BanksAPI.md#triggerconsolidation) | **Post** /v1/default/banks/{bank_id}/consolidate | Trigger consolidation
-*BanksAPI* | [**UpdateBank**](docs/BanksAPI.md#updatebank) | **Patch** /v1/default/banks/{bank_id} | Partial update memory bank
-*BanksAPI* | [**UpdateBankConfig**](docs/BanksAPI.md#updatebankconfig) | **Patch** /v1/default/banks/{bank_id}/config | Update bank configuration
-*BanksAPI* | [**UpdateBankDisposition**](docs/BanksAPI.md#updatebankdisposition) | **Put** /v1/default/banks/{bank_id}/profile | Update memory bank disposition
-*DirectivesAPI* | [**CreateDirective**](docs/DirectivesAPI.md#createdirective) | **Post** /v1/default/banks/{bank_id}/directives | Create directive
-*DirectivesAPI* | [**DeleteDirective**](docs/DirectivesAPI.md#deletedirective) | **Delete** /v1/default/banks/{bank_id}/directives/{directive_id} | Delete directive
-*DirectivesAPI* | [**GetDirective**](docs/DirectivesAPI.md#getdirective) | **Get** /v1/default/banks/{bank_id}/directives/{directive_id} | Get directive
-*DirectivesAPI* | [**ListDirectives**](docs/DirectivesAPI.md#listdirectives) | **Get** /v1/default/banks/{bank_id}/directives | List directives
-*DirectivesAPI* | [**UpdateDirective**](docs/DirectivesAPI.md#updatedirective) | **Patch** /v1/default/banks/{bank_id}/directives/{directive_id} | Update directive
-*DocumentsAPI* | [**DeleteDocument**](docs/DocumentsAPI.md#deletedocument) | **Delete** /v1/default/banks/{bank_id}/documents/{document_id} | Delete a document
-*DocumentsAPI* | [**GetChunk**](docs/DocumentsAPI.md#getchunk) | **Get** /v1/default/chunks/{chunk_id} | Get chunk details
-*DocumentsAPI* | [**GetDocument**](docs/DocumentsAPI.md#getdocument) | **Get** /v1/default/banks/{bank_id}/documents/{document_id} | Get document details
-*DocumentsAPI* | [**ListDocuments**](docs/DocumentsAPI.md#listdocuments) | **Get** /v1/default/banks/{bank_id}/documents | List documents
-*EntitiesAPI* | [**GetEntity**](docs/EntitiesAPI.md#getentity) | **Get** /v1/default/banks/{bank_id}/entities/{entity_id} | Get entity details
-*EntitiesAPI* | [**ListEntities**](docs/EntitiesAPI.md#listentities) | **Get** /v1/default/banks/{bank_id}/entities | List entities
-*EntitiesAPI* | [**RegenerateEntityObservations**](docs/EntitiesAPI.md#regenerateentityobservations) | **Post** /v1/default/banks/{bank_id}/entities/{entity_id}/regenerate | Regenerate entity observations (deprecated)
-*MemoryAPI* | [**ClearBankMemories**](docs/MemoryAPI.md#clearbankmemories) | **Delete** /v1/default/banks/{bank_id}/memories | Clear memory bank memories
-*MemoryAPI* | [**GetGraph**](docs/MemoryAPI.md#getgraph) | **Get** /v1/default/banks/{bank_id}/graph | Get memory graph data
-*MemoryAPI* | [**GetMemory**](docs/MemoryAPI.md#getmemory) | **Get** /v1/default/banks/{bank_id}/memories/{memory_id} | Get memory unit
-*MemoryAPI* | [**ListMemories**](docs/MemoryAPI.md#listmemories) | **Get** /v1/default/banks/{bank_id}/memories/list | List memory units
-*MemoryAPI* | [**ListTags**](docs/MemoryAPI.md#listtags) | **Get** /v1/default/banks/{bank_id}/tags | List tags
-*MemoryAPI* | [**RecallMemories**](docs/MemoryAPI.md#recallmemories) | **Post** /v1/default/banks/{bank_id}/memories/recall | Recall memory
-*MemoryAPI* | [**Reflect**](docs/MemoryAPI.md#reflect) | **Post** /v1/default/banks/{bank_id}/reflect | Reflect and generate answer
-*MemoryAPI* | [**RetainMemories**](docs/MemoryAPI.md#retainmemories) | **Post** /v1/default/banks/{bank_id}/memories | Retain memories
-*MentalModelsAPI* | [**CreateMentalModel**](docs/MentalModelsAPI.md#creatementalmodel) | **Post** /v1/default/banks/{bank_id}/mental-models | Create mental model
-*MentalModelsAPI* | [**DeleteMentalModel**](docs/MentalModelsAPI.md#deletementalmodel) | **Delete** /v1/default/banks/{bank_id}/mental-models/{mental_model_id} | Delete mental model
-*MentalModelsAPI* | [**GetMentalModel**](docs/MentalModelsAPI.md#getmentalmodel) | **Get** /v1/default/banks/{bank_id}/mental-models/{mental_model_id} | Get mental model
-*MentalModelsAPI* | [**ListMentalModels**](docs/MentalModelsAPI.md#listmentalmodels) | **Get** /v1/default/banks/{bank_id}/mental-models | List mental models
-*MentalModelsAPI* | [**RefreshMentalModel**](docs/MentalModelsAPI.md#refreshmentalmodel) | **Post** /v1/default/banks/{bank_id}/mental-models/{mental_model_id}/refresh | Refresh mental model
-*MentalModelsAPI* | [**UpdateMentalModel**](docs/MentalModelsAPI.md#updatementalmodel) | **Patch** /v1/default/banks/{bank_id}/mental-models/{mental_model_id} | Update mental model
-*MonitoringAPI* | [**GetVersion**](docs/MonitoringAPI.md#getversion) | **Get** /version | Get API version and feature flags
-*MonitoringAPI* | [**HealthEndpointHealthGet**](docs/MonitoringAPI.md#healthendpointhealthget) | **Get** /health | Health check endpoint
-*MonitoringAPI* | [**MetricsEndpointMetricsGet**](docs/MonitoringAPI.md#metricsendpointmetricsget) | **Get** /metrics | Prometheus metrics endpoint
-*OperationsAPI* | [**CancelOperation**](docs/OperationsAPI.md#canceloperation) | **Delete** /v1/default/banks/{bank_id}/operations/{operation_id} | Cancel a pending async operation
-*OperationsAPI* | [**GetOperationStatus**](docs/OperationsAPI.md#getoperationstatus) | **Get** /v1/default/banks/{bank_id}/operations/{operation_id} | Get operation status
-*OperationsAPI* | [**ListOperations**](docs/OperationsAPI.md#listoperations) | **Get** /v1/default/banks/{bank_id}/operations | List async operations
+*BanksAPI* | [**AddBankBackground**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Post** /v1/default/banks/{bank_id}/background | Add/merge memory bank background (deprecated)
+*BanksAPI* | [**ClearObservations**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Delete** /v1/default/banks/{bank_id}/observations | Clear all observations
+*BanksAPI* | [**CreateOrUpdateBank**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Put** /v1/default/banks/{bank_id} | Create or update memory bank
+*BanksAPI* | [**DeleteBank**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Delete** /v1/default/banks/{bank_id} | Delete memory bank
+*BanksAPI* | [**GetAgentStats**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/stats | Get statistics for memory bank
+*BanksAPI* | [**GetBankConfig**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/config | Get bank configuration
+*BanksAPI* | [**GetBankProfile**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/profile | Get memory bank profile
+*BanksAPI* | [**ListBanks**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks | List all memory banks
+*BanksAPI* | [**ResetBankConfig**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Delete** /v1/default/banks/{bank_id}/config | Reset bank configuration
+*BanksAPI* | [**TriggerConsolidation**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Post** /v1/default/banks/{bank_id}/consolidate | Trigger consolidation
+*BanksAPI* | [**UpdateBank**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Patch** /v1/default/banks/{bank_id} | Partial update memory bank
+*BanksAPI* | [**UpdateBankConfig**](https://linnoff88-dev.github.io/arckhe-hindsight/config) | **Patch** /v1/default/banks/{bank_id}/config | Update bank configuration
+*BanksAPI* | [**UpdateBankDisposition**](https://linnoff88-dev.github.io/arckhe-hindsight/disposition) | **Put** /v1/default/banks/{bank_id}/profile | Update memory bank disposition
+*DirectivesAPI* | [**CreateDirective**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Post** /v1/default/banks/{bank_id}/directives | Create directive
+*DirectivesAPI* | [**DeleteDirective**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Delete** /v1/default/banks/{bank_id}/directives/{directive_id} | Delete directive
+*DirectivesAPI* | [**GetDirective**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/directives/{directive_id} | Get directive
+*DirectivesAPI* | [**ListDirectives**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/directives | List directives
+*DirectivesAPI* | [**UpdateDirective**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Patch** /v1/default/banks/{bank_id}/directives/{directive_id} | Update directive
+*DocumentsAPI* | [**DeleteDocument**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Delete** /v1/default/banks/{bank_id}/documents/{document_id} | Delete a document
+*DocumentsAPI* | [**GetChunk**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/chunks/{chunk_id} | Get chunk details
+*DocumentsAPI* | [**GetDocument**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/documents/{document_id} | Get document details
+*DocumentsAPI* | [**ListDocuments**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/documents | List documents
+*EntitiesAPI* | [**GetEntity**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/entities/{entity_id} | Get entity details
+*EntitiesAPI* | [**ListEntities**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/entities | List entities
+*EntitiesAPI* | [**RegenerateEntityObservations**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Post** /v1/default/banks/{bank_id}/entities/{entity_id}/regenerate | Regenerate entity observations (deprecated)
+*MemoryAPI* | [**ClearBankMemories**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Delete** /v1/default/banks/{bank_id}/memories | Clear memory bank memories
+*MemoryAPI* | [**GetGraph**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/graph | Get memory graph data
+*MemoryAPI* | [**GetMemory**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/memories/{memory_id} | Get memory unit
+*MemoryAPI* | [**ListMemories**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/memories/list | List memory units
+*MemoryAPI* | [**ListTags**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/tags | List tags
+*MemoryAPI* | [**RecallMemories**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Post** /v1/default/banks/{bank_id}/memories/recall | Recall memory
+*MemoryAPI* | [**Reflect**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Post** /v1/default/banks/{bank_id}/reflect | Reflect and generate answer
+*MemoryAPI* | [**RetainMemories**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Post** /v1/default/banks/{bank_id}/memories | Retain memories
+*MentalModelsAPI* | [**CreateMentalModel**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Post** /v1/default/banks/{bank_id}/mental-models | Create mental model
+*MentalModelsAPI* | [**DeleteMentalModel**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Delete** /v1/default/banks/{bank_id}/mental-models/{mental_model_id} | Delete mental model
+*MentalModelsAPI* | [**GetMentalModel**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/mental-models/{mental_model_id} | Get mental model
+*MentalModelsAPI* | [**ListMentalModels**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/mental-models | List mental models
+*MentalModelsAPI* | [**RefreshMentalModel**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Post** /v1/default/banks/{bank_id}/mental-models/{mental_model_id}/refresh | Refresh mental model
+*MentalModelsAPI* | [**UpdateMentalModel**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Patch** /v1/default/banks/{bank_id}/mental-models/{mental_model_id} | Update mental model
+*MonitoringAPI* | [**GetVersion**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /version | Get API version and feature flags
+*MonitoringAPI* | [**HealthEndpointHealthGet**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /health | Health check endpoint
+*MonitoringAPI* | [**MetricsEndpointMetricsGet**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /metrics | Prometheus metrics endpoint
+*OperationsAPI* | [**CancelOperation**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Delete** /v1/default/banks/{bank_id}/operations/{operation_id} | Cancel a pending async operation
+*OperationsAPI* | [**GetOperationStatus**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/operations/{operation_id} | Get operation status
+*OperationsAPI* | [**ListOperations**](https://linnoff88-dev.github.io/arckhe-hindsight/) | **Get** /v1/default/banks/{bank_id}/operations | List async operations
 
 
 ## Documentation For Models
 
- - [AddBackgroundRequest](docs/AddBackgroundRequest.md)
- - [AsyncOperationSubmitResponse](docs/AsyncOperationSubmitResponse.md)
- - [BackgroundResponse](docs/BackgroundResponse.md)
- - [BankConfigResponse](docs/BankConfigResponse.md)
- - [BankConfigUpdate](docs/BankConfigUpdate.md)
- - [BankListItem](docs/BankListItem.md)
- - [BankListResponse](docs/BankListResponse.md)
- - [BankProfileResponse](docs/BankProfileResponse.md)
- - [BankStatsResponse](docs/BankStatsResponse.md)
- - [Budget](docs/Budget.md)
- - [CancelOperationResponse](docs/CancelOperationResponse.md)
- - [ChunkData](docs/ChunkData.md)
- - [ChunkIncludeOptions](docs/ChunkIncludeOptions.md)
- - [ChunkResponse](docs/ChunkResponse.md)
- - [ConsolidationResponse](docs/ConsolidationResponse.md)
- - [CreateBankRequest](docs/CreateBankRequest.md)
- - [CreateDirectiveRequest](docs/CreateDirectiveRequest.md)
- - [CreateMentalModelRequest](docs/CreateMentalModelRequest.md)
- - [CreateMentalModelResponse](docs/CreateMentalModelResponse.md)
- - [DeleteDocumentResponse](docs/DeleteDocumentResponse.md)
- - [DeleteResponse](docs/DeleteResponse.md)
- - [DirectiveListResponse](docs/DirectiveListResponse.md)
- - [DirectiveResponse](docs/DirectiveResponse.md)
- - [DispositionTraits](docs/DispositionTraits.md)
- - [DocumentResponse](docs/DocumentResponse.md)
- - [EntityDetailResponse](docs/EntityDetailResponse.md)
- - [EntityIncludeOptions](docs/EntityIncludeOptions.md)
- - [EntityInput](docs/EntityInput.md)
- - [EntityListItem](docs/EntityListItem.md)
- - [EntityListResponse](docs/EntityListResponse.md)
- - [EntityObservationResponse](docs/EntityObservationResponse.md)
- - [EntityStateResponse](docs/EntityStateResponse.md)
- - [FeaturesInfo](docs/FeaturesInfo.md)
- - [GraphDataResponse](docs/GraphDataResponse.md)
- - [HTTPValidationError](docs/HTTPValidationError.md)
- - [IncludeOptions](docs/IncludeOptions.md)
- - [ListDocumentsResponse](docs/ListDocumentsResponse.md)
- - [ListMemoryUnitsResponse](docs/ListMemoryUnitsResponse.md)
- - [ListTagsResponse](docs/ListTagsResponse.md)
- - [MemoryItem](docs/MemoryItem.md)
- - [MentalModelListResponse](docs/MentalModelListResponse.md)
- - [MentalModelResponse](docs/MentalModelResponse.md)
- - [MentalModelTrigger](docs/MentalModelTrigger.md)
- - [OperationResponse](docs/OperationResponse.md)
- - [OperationStatusResponse](docs/OperationStatusResponse.md)
- - [OperationsListResponse](docs/OperationsListResponse.md)
- - [RecallRequest](docs/RecallRequest.md)
- - [RecallResponse](docs/RecallResponse.md)
- - [RecallResult](docs/RecallResult.md)
- - [ReflectBasedOn](docs/ReflectBasedOn.md)
- - [ReflectDirective](docs/ReflectDirective.md)
- - [ReflectFact](docs/ReflectFact.md)
- - [ReflectIncludeOptions](docs/ReflectIncludeOptions.md)
- - [ReflectLLMCall](docs/ReflectLLMCall.md)
- - [ReflectMentalModel](docs/ReflectMentalModel.md)
- - [ReflectRequest](docs/ReflectRequest.md)
- - [ReflectResponse](docs/ReflectResponse.md)
- - [ReflectToolCall](docs/ReflectToolCall.md)
- - [ReflectTrace](docs/ReflectTrace.md)
- - [RetainRequest](docs/RetainRequest.md)
- - [RetainResponse](docs/RetainResponse.md)
- - [TagItem](docs/TagItem.md)
- - [TokenUsage](docs/TokenUsage.md)
- - [ToolCallsIncludeOptions](docs/ToolCallsIncludeOptions.md)
- - [UpdateDirectiveRequest](docs/UpdateDirectiveRequest.md)
- - [UpdateDispositionRequest](docs/UpdateDispositionRequest.md)
- - [UpdateMentalModelRequest](docs/UpdateMentalModelRequest.md)
- - [ValidationError](docs/ValidationError.md)
- - [ValidationErrorLocInner](docs/ValidationErrorLocInner.md)
- - [VersionResponse](docs/VersionResponse.md)
+ - [AddBackgroundRequest](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [AsyncOperationSubmitResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [BackgroundResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [BankConfigResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [BankConfigUpdate](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [BankListItem](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [BankListResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [BankProfileResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [BankStatsResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [Budget](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [CancelOperationResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ChunkData](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ChunkIncludeOptions](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ChunkResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ConsolidationResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [CreateBankRequest](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [CreateDirectiveRequest](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [CreateMentalModelRequest](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [CreateMentalModelResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [DeleteDocumentResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [DeleteResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [DirectiveListResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [DirectiveResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [DispositionTraits](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [DocumentResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [EntityDetailResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [EntityIncludeOptions](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [EntityInput](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [EntityListItem](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [EntityListResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [EntityObservationResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [EntityStateResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [FeaturesInfo](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [GraphDataResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [HTTPValidationError](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [IncludeOptions](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ListDocumentsResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ListMemoryUnitsResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ListTagsResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [MemoryItem](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [MentalModelListResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [MentalModelResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [MentalModelTrigger](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [OperationResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [OperationStatusResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [OperationsListResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [RecallRequest](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [RecallResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [RecallResult](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ReflectBasedOn](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ReflectDirective](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ReflectFact](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ReflectIncludeOptions](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ReflectLLMCall](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ReflectMentalModel](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ReflectRequest](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ReflectResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ReflectToolCall](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ReflectTrace](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [RetainRequest](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [RetainResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [TagItem](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [TokenUsage](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ToolCallsIncludeOptions](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [UpdateDirectiveRequest](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [UpdateDispositionRequest](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [UpdateMentalModelRequest](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ValidationError](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [ValidationErrorLocInner](https://linnoff88-dev.github.io/arckhe-hindsight/)
+ - [VersionResponse](https://linnoff88-dev.github.io/arckhe-hindsight/)
 
 
 ## Documentation For Authorization

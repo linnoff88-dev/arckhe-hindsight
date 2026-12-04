@@ -4,11 +4,11 @@ description: "A new engineer joins a codebase the team has been working in for f
 authors: [benfrank241]
 date: 2026-05-14T12:00
 tags: [memory, agents, hindsight, opencode, onboarding, teams, use-case, tutorial]
-image: /img/blog/opencode-onboarding-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Onboarding a New Engineer Onto Five Months of OpenCode Memory](/img/blog/opencode-onboarding-memory.png)
+![Onboarding a New Engineer Onto Five Months of OpenCode Memory](/)
 
 Devon joined the team on Monday. The orders service has been Maya's project since January. The README is two paragraphs and three releases stale. The actual decisions, the things Maya knows that aren't written down anywhere, live in five months of Slack threads, a few abandoned Notion pages, and Maya's head.
 
@@ -16,7 +16,7 @@ If Maya is unavailable for a week, Devon is going to spend that week mostly stuc
 
 <!-- truncate -->
 
-Except, since late January, Maya has been using [OpenCode](https://opencode.ai) with [the Hindsight plugin](/blog/2026/04/20/opencode-persistent-memory). Every session has been writing to a shared Hindsight memory bank. Devon points his own OpenCode at that same bank on day one.
+Except, since late January, Maya has been using [OpenCode](https://opencode.ai) with [the Hindsight plugin](/). Every session has been writing to a shared Hindsight memory bank. Devon points his own OpenCode at that same bank on day one.
 
 The rest of the week looks different.
 
@@ -26,7 +26,7 @@ The rest of the week looks different.
 
 Maya joined in January. The orders-service rewrite has been her main work since week two. Late that month, the team installed `@vectorize-io/opencode-hindsight` and pointed every member's OpenCode at a shared memory bank with the bank ID `team-orders`. Five engineers have used it on and off. Maya has been the most consistent contributor.
 
-The plugin captures conversations after idle, runs reflect periodically, and injects relevant memories into each session's system prompt. (The [integration tutorial](/blog/2026/04/20/opencode-persistent-memory) covers how this actually works.) For the past five months, every decision discussed in an OpenCode session, every dead end, every "we tried X and it broke because Y," has been written to that bank.
+The plugin captures conversations after idle, runs reflect periodically, and injects relevant memories into each session's system prompt. (The [integration tutorial](/) covers how this actually works.) For the past five months, every decision discussed in an OpenCode session, every dead end, every "we tried X and it broke because Y," has been written to that bank.
 
 Devon's onboarding contract is the same as anyone's: ship a small change to the orders service in his first week. The difference is that his OpenCode session already knows things he doesn't.
 
@@ -121,10 +121,10 @@ The artifact a new engineer needs is the structured record of decisions, convent
 
 A team that has been using OpenCode + Hindsight for a few months has been writing it down as a side effect of doing their normal work. The README still exists. The ADRs still exist. The agent memory is the layer that captures what those don't, and on day one of a new engineer, it's the most useful documentation in the repo.
 
-If you haven't set up the integration yet, [the OpenCode + Hindsight plugin tutorial](/blog/2026/04/20/opencode-persistent-memory) walks through it. Five minutes of configuration. Five months of compounding memory.
+If you haven't set up the integration yet, [the OpenCode + Hindsight plugin tutorial](/) walks through it. Five minutes of configuration. Five months of compounding memory.
 
 **Further reading:**
-- [Your OpenCode Agent Forgets Everything Between Sessions](/blog/2026/04/20/opencode-persistent-memory) for the integration mechanics
-- [Your Claude Code Subagents Don't Share What They Learn](/blog/2026/05/06/claude-code-subagents-shared-memory) on the shared-memory pattern in a different harness
-- [The Missing Layer in Every Agent Harness](/blog/2026/05/04/agent-harness-needs-memory) on why this gap exists in the first place
+- [Your OpenCode Agent Forgets Everything Between Sessions](/) for the integration mechanics
+- [Your Claude Code Subagents Don't Share What They Learn](/) on the shared-memory pattern in a different harness
+- [The Missing Layer in Every Agent Harness](/) on why this gap exists in the first place
 - [What Is Agent Memory?](https://vectorize.io/what-is-agent-memory) for the foundational concepts

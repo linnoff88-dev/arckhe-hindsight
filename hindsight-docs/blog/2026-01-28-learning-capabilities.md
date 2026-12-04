@@ -173,7 +173,7 @@ Use directives for compliance, privacy, and safety constraints:
 - "Never share personally identifiable information"
 - "Always cite sources when making factual claims"
 
-Directives are injected into reflect prompts as hard constraints and are included in the response's `based_on` field. See the [Directives documentation](../developer/api/memory-banks#directives) for how to create and manage them.
+Directives are injected into reflect prompts as hard constraints and are included in the response's `based_on` field. See the [Directives documentation](https://linnoff88-dev.github.io/arckhe-hindsight/) for how to create and manage them.
 
 ---
 
@@ -267,9 +267,9 @@ These learning capabilities are the foundation for more sophisticated agent memo
 ---
 
 **Resources:**
-- [Recall API](../developer/api/recall) — retrieve observations alongside facts
-- [Reflect API](../developer/api/reflect) — responses now include supporting observations
-- [Mental Models API](../developer/api/mental-models) — create and manage curated summaries
-- [Observations Guide](../developer/observations) — deep dive into knowledge consolidation
-- [Directives](../developer/api/memory-banks#directives) — hard rules for compliance and guardrails
-- [Full Changelog](../changelog)
+- [Recall API](https://linnoff88-dev.github.io/arckhe-hindsight/) — retrieve observations alongside facts
+- [Reflect API](https://linnoff88-dev.github.io/arckhe-hindsight/) — responses now include supporting observations
+- [Mental Models API](https://linnoff88-dev.github.io/arckhe-hindsight/) — create and manage curated summaries
+- [Observations Guide](https://linnoff88-dev.github.io/arckhe-hindsight/) — deep dive into knowledge consolidation
+- [Directives](https://linnoff88-dev.github.io/arckhe-hindsight/) — hard rules for compliance and guardrails
+- [Full Changelog](https://linnoff88-dev.github.io/arckhe-hindsight/)

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [shared-memory, chatgpt, perplexity, guide]
 description: "通过将两个连接器指向同一个库在 ChatGPT 和 Perplexity 之间共享 Hindsight 内存，然后测试实际工作中的跨工具回忆。"
-image: /img/guides/guide-share-hindsight-memory-across-chatgpt-and-perplexity.png
+image: /
 hide_table_of_contents: true
 ---
 
-![在 ChatGPT 和 Perplexity 之间共享 Hindsight 内存](/img/guides/guide-share-hindsight-memory-across-chatgpt-and-perplexity.png)
+![在 ChatGPT 和 Perplexity 之间共享 Hindsight 内存](/)
 
 如果您想**在 ChatGPT 和 Perplexity 之间共享 Hindsight 内存**，关键的决定不是连接器本身。这是库的边界。两个工具已经可以与 Hindsight 对话，但只有当它们故意写入并从同一个内存库读取时，它们才感觉像是一个工作流。在设置共享路径时，使用 [ChatGPT 指南](https://hindsight.vectorize.io/sdks/integrations/chatgpt)、[Perplexity 指南](https://hindsight.vectorize.io/sdks/integrations/perplexity)、[MCP 服务器文档](https://hindsight.vectorize.io/sdks/developer/mcp-server) 和 [快速入门指南](https://hindsight.vectorize.io/sdks/developer/quickstart) 作为技术参考。
 

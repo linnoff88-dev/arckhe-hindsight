@@ -8,7 +8,7 @@ description: "Add persistent long-term memory to Vapi voice AI calls via Hindsig
 
 Persistent long-term memory for [Vapi](https://vapi.ai) voice AI calls via [Hindsight](https://vectorize.io/hindsight). A single webhook handler recalls relevant memories at call start (injected as `assistantOverrides`) and retains the full transcript when the call ends.
 
-[View Changelog →](/changelog/integrations/vapi)
+[View Changelog →](/)
 
 ## Quick Start
 
@@ -42,7 +42,7 @@ async def vapi_webhook(request: Request):
 
 Point Vapi's **Server URL** at your webhook endpoint and memory is active.
 
-**Self-hosting alternative:** [install Hindsight locally](/developer/installation) and use `hindsight_api_url="http://localhost:8888"` (omit `api_key`).
+**Self-hosting alternative:** [install Hindsight locally](/) and use `hindsight_api_url="http://localhost:8888"` (omit `api_key`).
 
 ## How It Works
 

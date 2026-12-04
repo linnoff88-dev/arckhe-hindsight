@@ -7,7 +7,7 @@ description: "Add persistent memory to OpenAI Codex CLI with Hindsight. Three Py
 # Codex
 
 :::warning Superseded by the Coding Agents plugin
-**The Codex CLI integration** is superseded by the [Coding Agents plugin](/sdks/integrations/coding-agents) — one
+**The Codex CLI integration** is superseded by the [Coding Agents plugin](/) — one
 package covering Claude Code, Codex, opencode, Kilo, Cursor, Copilot, Grok, Antigravity, Devin and Cline and other CLI agents, with a per-repo memory bank they all share instead
 of one bank per agent.
 
@@ -32,11 +32,11 @@ belong to this repo means reading the local transcripts anyway.
 **Nothing else carries over.** The old `recall*` and `retain*` settings, missions and bank-naming
 options describe a pipeline this package replaced. Bank naming changes too — one bank per repo,
 shared by every agent. See
-[Migrating from the per-agent plugins](/sdks/integrations/coding-agents#migrating-from-the-per-agent-plugins).
+[Migrating from the per-agent plugins](/#migrating-from-the-per-agent-plugins).
 :::
 
 
-[View Changelog →](/changelog/integrations/codex)
+[View Changelog →](/)
 
 Persistent memory for [Codex CLI](https://github.com/openai/codex) using [Hindsight](https://vectorize.io/hindsight). Three Python hook scripts automatically recall relevant context before each prompt and retain conversations after each turn — no changes to your Codex workflow required.
 

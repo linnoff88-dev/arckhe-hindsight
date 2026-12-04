@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, evaluation, guide]
 description: "What makes agent memory actually useful: good retention, reliable recall, clear scope, and enough visibility to trust the system in real workflows."
-image: /img/guides/guide-what-makes-agent-memory-actually-useful.png
+image: /
 hide_table_of_contents: true
 ---
 
-![What Makes Agent Memory Actually Useful](/img/guides/guide-what-makes-agent-memory-actually-useful.png)
+![What Makes Agent Memory Actually Useful](/)
 
 If you are trying to understand **what makes agent memory actually useful**, start with the workflow instead of the buzzwords. Not every memory feature is useful just because it stores something. Useful memory makes future work easier, faster, or more correct. That standard matters because it pushes the conversation away from “can it save text?” and toward “does it improve outcomes in a way we can feel and measure?” If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

@@ -5,13 +5,13 @@ slug: "2026/06/23/structuring-chat-logs"
 date: 2026-06-23T12:00
 tags: [hindsight, memory, retain, conversations, chat, best-practices, tutorial]
 description: "The shape of your chat logs decides your agent's memory quality. Retain whole conversations, label who is speaking, set context, and anchor in time."
-image: /img/blog/structuring-chat-logs.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Structuring Chat Logs for Agent Memory with Hindsight](/img/blog/structuring-chat-logs.png)
+![Structuring Chat Logs for Agent Memory with Hindsight](/)
 
-Hindsight doesn't store your chat logs. When you [`retain`](/developer/api/retain) a conversation, it chunks the text, sends each chunk to an LLM for fact extraction, and stores the *facts*, not the original transcript. That single design choice is why the structure of what you send matters: the model can only extract what the text makes clear. A well-shaped transcript yields clean, correctly-attributed memories. A wall of unlabeled text yields guesses.
+Hindsight doesn't store your chat logs. When you [`retain`](/) a conversation, it chunks the text, sends each chunk to an LLM for fact extraction, and stores the *facts*, not the original transcript. That single design choice is why the structure of what you send matters: the model can only extract what the text makes clear. A well-shaped transcript yields clean, correctly-attributed memories. A wall of unlabeled text yields guesses.
 
 The good news is there's no schema to learn and no required format. Plain text, JSON, Markdown: anything works, as long as it conveys **who said what, and when**. This post is about how to make that true, and the few high-leverage choices that separate a mediocre ingestion from a great one.
 
@@ -175,7 +175,7 @@ You don't need to pre-summarize, pre-chunk, or hand-extract facts. Hindsight doe
 
 ## Next Steps
 
-- **Retain API:** [Ingesting conversations and the full parameter list](/developer/api/retain)
-- **How retain works:** [Fact extraction, entity resolution, and the world vs. experience split](/developer/retain)
-- **Recall:** [Retrieving memories, including tag filtering](/developer/api/recall)
+- **Retain API:** [Ingesting conversations and the full parameter list](/)
+- **How retain works:** [Fact extraction, entity resolution, and the world vs. experience split](/)
+- **Recall:** [Retrieving memories, including tag filtering](/)
 - **Try it:** [Hindsight Cloud](https://ui.hindsight.vectorize.io) or [self-host with one Docker command](https://hindsight.vectorize.io/developer/installation)

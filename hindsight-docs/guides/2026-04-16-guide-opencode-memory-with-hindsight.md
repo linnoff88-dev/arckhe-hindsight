@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-16
 tags: [how-to, opencode, coding-agents, memory]
 description: "Add OpenCode memory with Hindsight using the native plugin for auto-recall, auto-retain, and direct retain, recall, and reflect tools."
-image: /img/blog/guide-opencode-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add OpenCode Memory with Hindsight](/img/blog/guide-opencode-memory-with-hindsight.png)
+![Guide: Add OpenCode Memory with Hindsight](/)
 
 If you want **OpenCode memory with Hindsight**, the cleanest setup is to add the Hindsight plugin to OpenCode, point it at your Hindsight backend, and let it handle session recall, auto-retain, and direct memory tools for you. That gives OpenCode long-term memory across coding sessions instead of forcing each new session to rediscover the same context.
 

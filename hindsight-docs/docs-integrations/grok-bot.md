@@ -47,7 +47,7 @@ Restart Cursor, or run **Developer: Reload Window**.
 | `grok-bot::shared` | What every Bot should know, handoffs between Bots, and the "About the user" profile. | Any Bot |
 | Your other banks | Memory from your other AI tools. | Those tools only; Bots read them |
 
-The plugin connects to the root [MCP server](/developer/mcp-server), `https://api.hindsight.vectorize.io/mcp`, which reaches every bank in the organization you authorize.
+The plugin connects to the root [MCP server](/), `https://api.hindsight.vectorize.io/mcp`, which reaches every bank in the organization you authorize.
 
 ## How It Works
 
@@ -66,7 +66,7 @@ The skills never call `delete_bank`, `clear_memories`, `invalidate_memory`, `del
 
 ## Self-Hosted Hindsight
 
-Grok Bot needs a public HTTPS MCP endpoint with OAuth 2.1 discovery and dynamic client registration. Put the [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy) in front of your instance, check it with the [Meta Muse integration's](./meta-muse) preflight tool (Grok Bot connects the same way), then change the `url` in the plugin's `mcp.json`.
+Grok Bot needs a public HTTPS MCP endpoint with OAuth 2.1 discovery and dynamic client registration. Put the [`cloudflare-oauth-proxy`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy) in front of your instance, check it with the [Meta Muse integration's](https://linnoff88-dev.github.io/arckhe-hindsight/) preflight tool (Grok Bot connects the same way), then change the `url` in the plugin's `mcp.json`.
 
 ## Verifying Setup
 

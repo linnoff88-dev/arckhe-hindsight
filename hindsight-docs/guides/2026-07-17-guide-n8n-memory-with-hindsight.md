@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, n8n, automation, memory]
 description: "Add n8n memory with Hindsight using the @vectorize-io/n8n-nodes-hindsight community node, so any workflow can retain, recall, and reflect on long-term memory alongside your other n8n integrations."
-image: /img/guides/guide-n8n-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add n8n Memory with Hindsight](/img/guides/guide-n8n-memory-with-hindsight.svg)
+![Guide: Add n8n Memory with Hindsight](/)
 
 If you want **n8n memory with Hindsight**, the cleanest setup is the `@vectorize-io/n8n-nodes-hindsight` community node. It adds a single **Hindsight** node with three operations — **Retain**, **Recall**, and **Reflect** — that you drop into any workflow next to your existing Slack, Sheets, OpenAI, and other nodes. That gives your automations long-term memory instead of starting every run stateless.
 

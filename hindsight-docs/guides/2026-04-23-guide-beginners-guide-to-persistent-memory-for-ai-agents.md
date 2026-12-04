@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, beginner, guide]
 description: "A beginner's guide to persistent memory for AI agents, including what it is, why it matters, and how to think about setup, recall, and retention clearly."
-image: /img/guides/guide-beginners-guide-to-persistent-memory-for-ai-agents.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Beginner's Guide to Persistent Memory for AI Agents](/img/guides/guide-beginners-guide-to-persistent-memory-for-ai-agents.png)
+![Beginner's Guide to Persistent Memory for AI Agents](/)
 
 If you are trying to understand **beginner's guide to persistent memory for AI agents**, start with the workflow instead of the buzzwords. Persistent memory for agents can sound abstract until you look at the daily failure mode it fixes: the system should know something tomorrow because it learned it today. This guide is a practical starting point for understanding what persistent memory is, what it is not, and how to evaluate whether your agent actually needs it. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

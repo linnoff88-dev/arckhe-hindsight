@@ -5,17 +5,17 @@ slug: "2026/08/18/hermes-bot-mode-memory"
 date: 2026-08-18T12:00
 tags: [hindsight, hermes, bot-mode, multi-agent, agent-memory, shared-memory]
 description: "Nous just shipped Bot Mode for Hermes: named bots, each with its own memory. With Hindsight, that memory is persistent and precisely scoped per bot."
-image: /img/blog/hermes-bot-mode-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hermes Bot Mode with Hindsight: give each named bot its own memory bank, or share one across a collaborating room](/img/blog/hermes-bot-mode-memory.png)
+![Hermes Bot Mode with Hindsight: give each named bot its own memory bank, or share one across a collaborating room](/)
 
 :::info Setup has changed since this post
 Hindsight is no longer bundled with Hermes. Nous Research moved every memory provider out of the
 Hermes core tree, so new installs now run `hermes plugins install hindsight` before
 `hermes memory setup`. Existing setups migrate themselves. See
-[What Changes Now That Hindsight Is a Hermes Plugin](/blog/2026/10/01/hindsight-hermes-plugin-what-changed).
+[What Changes Now That Hindsight Is a Hermes Plugin](/).
 :::
 
 Nous Research just shipped [Bot Mode](https://x.com/NousResearch/status/2089429432612147572) for Hermes. Your agent profiles become a roster of named **Bots**, and each one carries its own role, model, skills, and profile picture. Bots can use any model and even talk to each other in a shared room. Build a specialist once, and use it forever.
@@ -38,7 +38,7 @@ The line in that announcement that matters most for us is a small one: **each Bo
 
 Bot Mode, shipped this week and now on by default in Hermes Desktop, lets you define a set of named bots instead of a single agent. Each bot is "a named teammate with its own memory, skills, and chat," and any bot can run on any model.
 
-![Hermes Bot Mode: the New Agent dialog, creating a named bot with its own memory, skills, and chat](/img/blog/hermes-bot-mode-new-agent.png)
+![Hermes Bot Mode: the New Agent dialog, creating a named bot with its own memory, skills, and chat](/)
 
 The interesting part is collaboration: you can put two to six bots in a room, where they take turns over a few serial rounds per message, respond when mentioned, or pass. A research bot, a coding bot, and an editor bot can now sit in one room and work a problem together.
 
@@ -69,7 +69,7 @@ hermes memory status     # confirm the provider and bank
 
 In Hermes Desktop, this lives in **Settings → Memory & Context**, and it is scoped per bot. The **Applies to** selector at the top picks which bot the settings belong to; set that bot's **Memory Provider** to Hindsight and give it its own **Bank ID**. That single field is the boundary: same bank id means shared memory, different bank ids mean isolated memory.
 
-![Hermes Desktop Memory & Context settings, scoped per agent, with Hindsight as the memory provider and a per-bot Bank ID](/img/blog/hermes-bot-mode-memory-settings.png)
+![Hermes Desktop Memory & Context settings, scoped per agent, with Hindsight as the memory provider and a per-bot Bank ID](/)
 
 Prefer the terminal? The same settings live at `~/.hermes/arckhe-hindsight/config.json` (the `bank_id` field, default `hermes`, or set `HINDSIGHT_BANK_ID`). Either way, auto-recall runs on a `pre_llm_call` hook and auto-retain on `post_llm_call`, and the provider recalls fresh memory per message even in gateway mode, so a bot stays coherent across platforms and across turns.
 

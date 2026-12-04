@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, comparison, memory, guide]
 description: "Compare stateless agents vs memory-powered agents so you can decide when memory is essential, and when a simpler agent design is enough today."
-image: /img/guides/guide-stateless-agents-vs-memory-powered-agents.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Stateless Agents vs Memory-Powered Agents](/img/guides/guide-stateless-agents-vs-memory-powered-agents.png)
+![Stateless Agents vs Memory-Powered Agents](/)
 
 If you are trying to understand **stateless agents vs memory-powered agents**, start with the workflow instead of the buzzwords. The right question is not whether every agent should have memory. It is whether the job depends on continuity, preferences, history, or cross-session learning. Some agents should stay stateless because the task is narrow and repeatable. Others become dramatically better once they can remember what happened before and apply it later. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

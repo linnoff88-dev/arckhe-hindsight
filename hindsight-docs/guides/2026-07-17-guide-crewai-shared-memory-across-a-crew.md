@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, crewai, multi-agent, memory]
 description: "Decide when a CrewAI crew should share one Hindsight memory bank versus giving each agent its own isolated bank, and how memory flows between agents."
-image: /img/guides/guide-crewai-shared-memory-across-a-crew.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Shared Memory Across a CrewAI Crew](/img/guides/guide-crewai-shared-memory-across-a-crew.svg)
+![Guide: Shared Memory Across a CrewAI Crew](/)
 
 If you run a multi-agent CrewAI crew, the real question is not whether to add memory but how to scope it. **Shared memory across a CrewAI crew** means every agent — the researcher, the analyst, the writer — reads and writes to one Hindsight bank, so a finding produced by one agent is visible to the next. The alternative is per-agent isolation, where each role keeps its own bank and specializes without cross-contamination.
 

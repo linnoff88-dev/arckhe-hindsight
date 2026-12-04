@@ -9,22 +9,22 @@ description: "Set up Hindsight as the memory provider for the Hermes desktop app
 Configure [Hindsight](https://vectorize.io/hindsight) as the memory provider for the **[Hermes](https://github.com/NousResearch/hermes-agent) desktop app** — entirely from Settings. No `config.json`, no `.env`, no terminal. Pick a mode, paste an API key, and Hermes remembers across every session.
 
 :::tip
-Prefer the command line, or running Hermes as a CLI/gateway? See the [Hermes Agent integration](/sdks/integrations/hermes) for the `hermes memory setup` wizard, plugin architecture, and the full configuration reference.
+Prefer the command line, or running Hermes as a CLI/gateway? See the [Hermes Agent integration](/) for the `hermes memory setup` wizard, plugin architecture, and the full configuration reference.
 :::
 
 :::note Hindsight now installs from the Hermes plugin catalog
-Nous Research moved every memory provider out of the Hermes core tree. The desktop app handles this for you: it installs the catalog plugin the first time an agent starts, and your settings, bank and API key are unchanged. Nothing in this guide changes. See [What Changes Now That Hindsight Is a Hermes Plugin](/blog/2026/10/01/hindsight-hermes-plugin-what-changed) if you also use the CLI.
+Nous Research moved every memory provider out of the Hermes core tree. The desktop app handles this for you: it installs the catalog plugin the first time an agent starts, and your settings, bank and API key are unchanged. Nothing in this guide changes. See [What Changes Now That Hindsight Is a Hermes Plugin](/) if you also use the CLI.
 :::
 
 ## Setup
 
 **1. Open Settings → Memory & Context.** In the **Memory Provider** dropdown, choose **Hindsight**.
 
-![Selecting Hindsight as the memory provider in the Hermes desktop app's Settings → Memory & Context](/img/integrations/hermes-desktop-dropdown.png)
+![Selecting Hindsight as the memory provider in the Hermes desktop app's Settings → Memory & Context](/)
 
 **2. Fill in the Hindsight settings panel.** Selecting Hindsight reveals its configuration fields:
 
-![The Hindsight memory provider configuration panel in the Hermes desktop app](/img/integrations/hermes-desktop-config-panel.png)
+![The Hindsight memory provider configuration panel in the Hermes desktop app](/)
 
 | Field             | What it does                                                                                    | Default                              |
 | ----------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------ |
@@ -58,5 +58,5 @@ Each profile points at one **Bank ID**, so memory is isolated per profile and fo
 ## Next Steps
 
 - **Hindsight Cloud (free):** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
-- **Hermes CLI / plugin setup:** [Hermes Agent integration](/sdks/integrations/hermes)
+- **Hermes CLI / plugin setup:** [Hermes Agent integration](/)
 - **Hermes Agent:** [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)

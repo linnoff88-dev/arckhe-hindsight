@@ -5,11 +5,11 @@ slug: "2026/06/08/oh-my-pi-hindsight-memory"
 date: 2026-06-08T12:00
 tags: [hindsight, coding, agents, memory, case-study, oh-my-pi, mental-models, tutorial]
 description: "oh-my-pi — a 10k-star terminal coding agent — uses Hindsight as its long-term memory backend. Here's a walkthrough of the integration: bank scoping, mental-model seeding, and the auto-retain pipeline, with code straight from the repo."
-image: /img/blog/oh-my-pi-hindsight-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![How oh-my-pi Built Persistent Codebase Memory on Hindsight](/img/blog/oh-my-pi-hindsight-memory.png)
+![How oh-my-pi Built Persistent Codebase Memory on Hindsight](/)
 
 [oh-my-pi](https://github.com/can1357/oh-my-pi) (or `omp`) is a TypeScript + Rust coding agent for the terminal — with 10,600+ stars, 40+ providers, 32 tools — it aims to have the IDE wired in, with each tool meticulously crafted for the agent's performance. When it comes to memory, they trusted Hindsight due to it's exceptional long-term recall performance and the multi-faceted retrieval technique used underneath.
 
@@ -170,7 +170,7 @@ This is normal for any sufficiently invested integration — a real shipping pro
 
 ## What This Means for Coding Agents on Hindsight
 
-Take a step back. The shape of oh-my-pi's integration looks remarkably similar to other Hindsight-backed coding agents we've covered ([Hermes](/blog/2026/05/25/hermes-coding-assistant-codebase-memory), [Claude Code](/blog/2026/03/04/mcp-agent-memory), [OpenClaw](/blog/2026/05/27/openclaw-codebase-memory)):
+Take a step back. The shape of oh-my-pi's integration looks remarkably similar to other Hindsight-backed coding agents we've covered ([Hermes](/), [Claude Code](/), [OpenClaw](/)):
 
 - Three retain/recall/reflect tools exposed to the model
 - Auto-recall on the first turn, auto-retain on session end
@@ -215,5 +215,5 @@ You can [grab a Hindsight Cloud key for free](https://ui.hindsight.vectorize.io)
 - [oh-my-pi on GitHub](https://github.com/can1357/oh-my-pi) — the full source, including the [`packages/coding-agent/src/arckhe-hindsight/`](https://github.com/can1357/oh-my-pi/tree/main/packages/coding-agent/src/hindsight) directory referenced throughout this post
 - [oh-my-pi README §11 — Hindsight](https://github.com/can1357/oh-my-pi#11--hindsight-memory-the-agent-curates) — the official feature description
 - [What Is Agent Memory?](https://vectorize.io/what-is-agent-memory/) — foundational concepts
-- [Building a Hermes Coding Assistant That Remembers Your Codebase](/blog/2026/05/25/hermes-coding-assistant-codebase-memory) — the same pattern in a different agent
+- [Building a Hermes Coding Assistant That Remembers Your Codebase](/) — the same pattern in a different agent
 - [Best AI Agent Memory Systems in 2026](https://vectorize.io/articles/best-ai-agent-memory-systems/) — full landscape comparison

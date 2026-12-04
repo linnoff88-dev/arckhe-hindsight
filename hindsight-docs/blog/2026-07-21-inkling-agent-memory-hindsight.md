@@ -5,11 +5,11 @@ slug: "2026/07/21/inkling-agent-memory-hindsight"
 date: 2026-07-21T12:00
 tags: [hindsight, inkling, thinking-machines, agent-memory, open-weights, tutorial]
 description: "Thinking Machines open-sourced Inkling. We made it an AI agent's long-term memory in four env vars, and it resolved 'last week' to a real date on the first try. Here is how."
-image: /img/blog/inkling-agent-memory-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Wiring Thinking Machines' Inkling into Hindsight as an agent memory engine](/img/blog/inkling-agent-memory-hindsight.png)
+![Wiring Thinking Machines' Inkling into Hindsight as an agent memory engine](/)
 
 On July 15, [Thinking Machines Lab](https://thinkingmachines.ai) shipped [Inkling](https://thinkingmachines.ai/news/introducing-inkling/), the first open-weights model from Mira Murati's new lab. A 975-billion-parameter mixture-of-experts, Apache 2.0, multimodal, a one-million-token context window. The entire internet immediately did the same thing with it: started fine-tuning.
 
@@ -152,6 +152,6 @@ Thinking Machines built Inkling as a base for fine-tuning. It turns out it is al
 
 ## Further reading
 
-- [The fully open agent memory stack](/blog/2026/07/17/hermes-hindsight-open-stack): pairing an open model with open memory, end to end.
-- [Inside retain()](/blog/2026/07/13/inside-retain-agent-memory): what Hindsight does with each fact the model extracts.
+- [The fully open agent memory stack](/): pairing an open model with open memory, end to end.
+- [Inside retain()](/): what Hindsight does with each fact the model extracts.
 - [Hindsight model leaderboard](https://benchmarks.hindsight.vectorize.io): which LLMs score best on the memory task.

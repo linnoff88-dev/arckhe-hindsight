@@ -5,17 +5,17 @@ slug: "2026/06/22/hermes-desktop-memory-provider"
 date: 2026-06-22T12:00
 tags: [hermes, memory, hindsight, desktop, integration, release]
 description: "Hermes Agent's desktop app now lets you pick Hindsight as your memory provider and configure it entirely in-app — pick a mode, paste an API key, done. No config files, no .env editing. And it's the only memory backend that gets a full settings panel."
-image: /img/blog/hermes-desktop-memory-provider.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hindsight is now a one-click memory provider in the Hermes desktop app](/img/blog/hermes-desktop-memory-provider.png)
+![Hindsight is now a one-click memory provider in the Hermes desktop app](/)
 
 :::info Setup has changed since this post
 Hindsight is no longer bundled with Hermes. Nous Research moved every memory provider out of the
 Hermes core tree, so new installs now run `hermes plugins install hindsight` before
 `hermes memory setup`. Existing setups migrate themselves. See
-[What Changes Now That Hindsight Is a Hermes Plugin](/blog/2026/10/01/hindsight-hermes-plugin-what-changed).
+[What Changes Now That Hindsight Is a Hermes Plugin](/).
 :::
 
 [Hermes Agent](https://github.com/NousResearch/hermes-agent) by Nous Research has had Hindsight as a [native memory provider](https://hindsight.vectorize.io/blog/2026/04/06/hermes-native-memory-provider) for a while. Until now, configuring it meant editing a `config.json` or dropping keys into a `.env`. That's fine if you live in a terminal. It's a wall if you don't.
@@ -38,7 +38,7 @@ Hermes supports pluggable memory backends, and the desktop app already let you s
 
 Now, when you choose **Hindsight** in the desktop app, Hermes renders a dedicated settings form right there. You fill it in, hit save, and the agent has long-term memory. The values land in the right places automatically: your API key goes to the secret store (and is never read back into the form), and everything else is written to your profile config.
 
-![Selecting Hindsight as the memory provider in the Hermes desktop app's Settings → Memory & Context](/img/blog/hermes-desktop-provider-dropdown.png)
+![Selecting Hindsight as the memory provider in the Hermes desktop app's Settings → Memory & Context](/)
 
 It's the difference between "Hindsight is supported" and "Hindsight is two clicks away."
 
@@ -54,7 +54,7 @@ The in-app panel exposes exactly the settings that matter:
 | **Bank ID**       | Which memory bank this Hermes profile reads and writes                                          | `hermes`                             |
 | **Recall budget** | How hard recall works each turn: `low` / `mid` / `high`                                         | `mid`                                |
 
-![The Hindsight memory provider configuration panel in the Hermes desktop app, showing the Mode, API key, API URL, Bank ID, and Recall budget fields](/img/blog/hermes-desktop-config-panel.png)
+![The Hindsight memory provider configuration panel in the Hermes desktop app, showing the Mode, API key, API URL, Bank ID, and Recall budget fields](/)
 
 Pick **Cloud**, paste a key from [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io), and you're done. Prefer to run your own backend? Switch the mode to **Local External** and point the API URL at your instance.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, chat-history, guide]
 description: "Why chat history is not enough for AI agents, and what a real memory layer adds when the task needs continuity, recall, and structure over time."
-image: /img/guides/guide-why-chat-history-is-not-enough-for-ai-agents.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Why Chat History Is Not Enough for AI Agents](/img/guides/guide-why-chat-history-is-not-enough-for-ai-agents.png)
+![Why Chat History Is Not Enough for AI Agents](/)
 
 If you are trying to understand **why chat history is not enough for AI agents**, start with the workflow instead of the buzzwords. Chat history feels like memory because it contains the past. But storing the past is not the same thing as making the past useful. A transcript is raw material. A memory system is the machinery that decides what should persist, what matters later, and how to recover it without rereading everything. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, smolagents, memory]
 description: "Give SmolAgents cross-run memory with Hindsight so a code-executing agent accumulates what worked and what failed instead of starting cold on every run."
-image: /img/guides/guide-smolagents-memory-across-runs.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Give SmolAgents Memory That Persists Across Runs](/img/guides/guide-smolagents-memory-across-runs.svg)
+![Guide: Give SmolAgents Memory That Persists Across Runs](/)
 
 SmolAgents run in discrete runs. Each `agent.run(...)` spins up, reasons, executes code, and returns — and then everything it learned evaporates. The distinct problem this guide solves is **memory that persists across runs**: giving a code-executing agent a durable store so it accumulates task-specific facts, remembers which approaches worked, and avoids the failures it already hit — instead of rediscovering all of that on every fresh run.
 

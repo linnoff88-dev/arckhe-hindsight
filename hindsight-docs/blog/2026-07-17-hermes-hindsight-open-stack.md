@@ -5,11 +5,11 @@ slug: "2026/07/17/hermes-hindsight-open-stack"
 date: 2026-07-17T12:00
 tags: [hindsight, hermes, agent-memory, open-source, self-hosted, persistent-memory, tutorial]
 description: "Most agent-plus-memory stacks have a closed core: a frontier API model, a proprietary memory service, or both. Hermes and Hindsight are the exception. Every layer is open source and can run on your own hardware with no external calls."
-image: /img/blog/hermes-hindsight-open-stack.png
+image: /
 hide_table_of_contents: true
 ---
 
-![The fully open agent memory stack: an open-weights model, an open agent, and open memory, all self-hosted](/img/blog/hermes-hindsight-open-stack.png)
+![The fully open agent memory stack: an open-weights model, an open agent, and open memory, all self-hosted](/)
 
 Most "AI agent with long-term memory" setups have at least one part you cannot host yourself. The model is a frontier API behind a paywall, or the memory is a proprietary service that stores your agent's history on someone else's servers, or both. You can move the wrapper code to your infrastructure, but the two things that actually see all your data, the model and the memory, stay in the cloud.
 
@@ -175,6 +175,6 @@ If none of those apply, a hosted model and Hindsight Cloud will be less operatio
 
 ## Further reading
 
-- [Hermes Agent persistent memory with Hindsight](/sdks/integrations/hermes): the full integration reference, including memory modes.
-- [Inside retain()](/blog/2026/07/13/inside-retain-agent-memory): what the memory layer actually does with each exchange it stores.
-- [One bank or many?](/blog/2026/07/16/bank-strategy-agent-memory): how to scope the memory once you have it running.
+- [Hermes Agent persistent memory with Hindsight](/): the full integration reference, including memory modes.
+- [Inside retain()](/): what the memory layer actually does with each exchange it stores.
+- [One bank or many?](/): how to scope the memory once you have it running.

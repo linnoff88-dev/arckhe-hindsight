@@ -5,11 +5,11 @@ slug: "2026/06/10/flowise-persistent-memory"
 date: 2026-06-10T12:00
 tags: [flowise, memory, persistent-memory, hindsight, agents, langchain, tutorial]
 description: "Add persistent long-term memory to any Flowise chatflow or agent with Hindsight. Three Tool nodes (Retain, Recall, Reflect) drop straight into a Conversational Agent and share one Hindsight API credential."
-image: /img/blog/flowise-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Flowise Persistent Memory with Hindsight](/img/blog/flowise-persistent-memory.png)
+![Flowise Persistent Memory with Hindsight](/)
 
 [Flowise](https://flowiseai.com) is the visual chatflow builder for LangChain. You drag chat models, tools, and agents onto a canvas, connect them, and ship a working assistant without writing the orchestration code. What you can't ship by default is an agent that remembers anything from one session to the next; Flowise chatflows are stateless across runs.
 
@@ -208,6 +208,6 @@ It doesn't take prompt engineering to get this behavior; the tool descriptions a
 ## Next Steps
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
-- **Integration docs:** [Flowise + Hindsight](/sdks/integrations/flowise)
+- **Integration docs:** [Flowise + Hindsight](/)
 - **Source:** [`vectorize-io/arckhe-hindsight/hindsight-integrations/flowise`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/flowise)
-- **Hindsight API reference:** [API quickstart](/developer/api/quickstart)
+- **Hindsight API reference:** [API quickstart](/)

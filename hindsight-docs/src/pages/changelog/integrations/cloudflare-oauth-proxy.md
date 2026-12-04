@@ -8,7 +8,7 @@ Changelog for [`hindsight-cloudflare-oauth-proxy`](https://pypi.org/project/hind
 
 For the source code, see [`hindsight-integrations/cloudflare-oauth-proxy`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cloudflare-oauth-proxy).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [1.0.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/cloudflare-oauth-proxy/v1.0.1)
 

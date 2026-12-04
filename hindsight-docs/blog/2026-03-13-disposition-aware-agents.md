@@ -4,10 +4,10 @@ description: "Three numbers, skepticism, literalism and empathy, change how a Hi
 authors: [chrislatimer]
 date: 2026-03-13T12:00
 tags: [disposition, personality, skepticism, empathy, reflect, agents, deep-dive]
-image: /img/blog/disposition-aware-agents.png
+image: /
 ---
 
-![Hindsight — Disposition-Aware Agents](/img/blog/disposition-aware-agents.png)
+![Hindsight — Disposition-Aware Agents](/)
 
 When we started giving [Hindsight](https://ui.hindsight.vectorize.io)-powered agents "personality," we weren't trying to invent another layer of prompt cosplay. The standard approach to AI agent personality — long blocks of "be skeptical," "be empathetic," "interpret literally" — is fragile, hard to maintain, and doesn't survive contact with real workloads. We wanted something smaller and architectural: a few traits baked into the system that quietly change how the agent thinks, not just how it phrases answers.
 
@@ -48,7 +48,7 @@ We ended up with three traits, each on a 1-5 scale:
 
 - **1 – Trusting**: takes information at face value, assumes good faith.
 - **3 – Balanced**: normal critical thinking.
-- **5 – Highly skeptical**: looks for inconsistencies, prefers multiple sources, slow to accept claims. (Related: [how Hindsight resolves memory conflicts](/blog/2026/02/09/resolving-memory-conflicts).)
+- **5 – Highly skeptical**: looks for inconsistencies, prefers multiple sources, slow to accept claims. (Related: [how Hindsight resolves memory conflicts](/).)
 
 ### Literalism (1-5)
 
@@ -129,7 +129,7 @@ Modern models are very good at picking up this kind of contextual cue. `Disposit
 
 ### 2. Different navigation of the memory hierarchy
 
-Hindsight exposes a [three-tier memory stack](/blog/2026/03/12/spreading-activation-memory-graphs):
+Hindsight exposes a [three-tier memory stack](/):
 
 - **Mental models** — human-written or curated summaries.
 - **Observations** — consolidated knowledge derived from raw memories.
@@ -205,7 +205,7 @@ Once disposition is first-class, it becomes easy to wire up agent ensembles:
 - A **high-empathy agent** can handle user-facing interaction while a low-empathy, high-literalism agent handles internal reasoning.
 - You can **fan a query out** to multiple dispositions and show their perspectives side by side.
 
-You don't need separate prompts or models for each; you just vary the disposition and reuse the same infrastructure. (For a concrete example, see how we wired this up in [our CrewAI integration](/blog/2026/03/02/crewai).)
+You don't need separate prompts or models for each; you just vary the disposition and reuse the same infrastructure. (For a concrete example, see how we wired this up in [our CrewAI integration](/).)
 
 ## Tuning guidance: picking the right disposition
 
@@ -215,7 +215,7 @@ If you're setting up a new memory bank agent, here are starting points:
 - **Research assistant**: skepticism=4, literalism=3, empathy=2 — verify claims, allow some inference, prioritize accuracy over feelings.
 - **Executive briefing**: skepticism=3, literalism=4, empathy=3 — balanced verification, stick close to facts, moderate awareness of organizational dynamics.
 
-Start at the midpoint (3, 3, 3) and adjust one trait at a time. You'll feel the difference within a few queries. If you want to try it locally, [here's how to run Hindsight with Ollama](/blog/2026/03/10/run-hindsight-with-ollama).
+Start at the midpoint (3, 3, 3) and adjust one trait at a time. You'll feel the difference within a few queries. If you want to try it locally, [here's how to run Hindsight with Ollama](/).
 
 ## Why trait-based AI agent personality works
 

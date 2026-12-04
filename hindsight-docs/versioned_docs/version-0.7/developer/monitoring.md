@@ -214,7 +214,7 @@ Hindsight supports OpenTelemetry distributed tracing for memory operations and L
 
 ### Configuration
 
-See [Configuration - OpenTelemetry Tracing](./configuration#opentelemetry-tracing) for environment variables.
+See [Configuration - OpenTelemetry Tracing](https://linnoff88-dev.github.io/arckhe-hindsight/) for environment variables.
 
 **Quick Start:**
 ```bash

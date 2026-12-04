@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, consistency, guide]
 description: "Learn how memory helps AI agents stay consistent across sessions, tools, and repeated tasks without forcing users to restate critical context."
-image: /img/guides/guide-how-memory-helps-ai-agents-stay-consistent.png
+image: /
 hide_table_of_contents: true
 ---
 
-![How Memory Helps AI Agents Stay Consistent](/img/guides/guide-how-memory-helps-ai-agents-stay-consistent.png)
+![How Memory Helps AI Agents Stay Consistent](/)
 
 If you are trying to understand **how memory helps AI agents stay consistent**, start with the workflow instead of the buzzwords. Consistency is one of the first things users notice when memory works. The agent stops behaving like a different system every time a new session starts. That consistency does not come from style prompts alone. It comes from preserving the facts, preferences, and prior decisions that shape how the system behaves. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

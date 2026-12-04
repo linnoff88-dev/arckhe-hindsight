@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, architecture, guide]
 description: "Why your AI agent needs memory, what breaks without it, and how persistent recall helps agents stay useful across sessions, tasks, and tools."
-image: /img/guides/guide-why-your-ai-agent-needs-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Why Your AI Agent Needs Memory](/img/guides/guide-why-your-ai-agent-needs-memory.png)
+![Why Your AI Agent Needs Memory](/)
 
 If you are trying to understand **why your AI agent needs memory**, start with the workflow instead of the buzzwords. An agent without memory can look smart for one turn and unreliable by the third. It answers the local prompt, but it does not build continuity, learn from corrections, or carry project state forward. That is why memory matters. Good agents need a way to keep durable facts, decisions, preferences, and work context so they can act like systems that improve over time instead of chat loops that restart every day. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

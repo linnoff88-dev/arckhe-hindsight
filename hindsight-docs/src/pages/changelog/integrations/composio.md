@@ -8,7 +8,7 @@ Changelog for [`hindsight-composio`](https://pypi.org/project/hindsight-composio
 
 For the source code, see [`hindsight-integrations/composio`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/composio).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/composio/v0.1.1)
 

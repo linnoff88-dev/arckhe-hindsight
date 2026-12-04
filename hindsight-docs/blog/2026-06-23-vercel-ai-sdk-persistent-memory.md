@@ -5,11 +5,11 @@ slug: "2026/06/23/vercel-ai-sdk-persistent-memory"
 date: 2026-06-23T12:00
 tags: [vercel-ai-sdk, memory, persistent-memory, hindsight, agents, typescript, tutorial]
 description: "Add long-term memory to any Vercel AI SDK app with Hindsight. Five ready-to-use tools for retain, recall, and reflect that work with generateText, streamText, and ToolLoopAgent, on any model provider."
-image: /img/blog/vercel-ai-sdk-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Persistent Memory for the Vercel AI SDK with Hindsight](/img/blog/vercel-ai-sdk-persistent-memory.png)
+![Persistent Memory for the Vercel AI SDK with Hindsight](/)
 
 The [Vercel AI SDK](https://ai-sdk.dev) is the fastest way to ship an AI feature in TypeScript: one `generateText` call, swap model providers with a one-line import, stream tokens to a React component. What it doesn't give you is memory. Every call starts from an empty slate, so your assistant forgets the user's name, their preferences, and everything decided in the last conversation the moment the request ends.
 
@@ -244,6 +244,6 @@ The split between semantic and infrastructure inputs is the part worth copying e
 ## Next Steps
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
-- **Integration docs:** [Vercel AI SDK + Hindsight](/sdks/integrations/ai-sdk)
+- **Integration docs:** [Vercel AI SDK + Hindsight](/)
 - **Source:** [vectorize-io/arckhe-hindsight/hindsight-integrations/ai-sdk](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/ai-sdk)
 - **Reflect, explained:** [Mental models and hierarchical retrieval](https://hindsight.vectorize.io/blog/2026/06/05/mental-models-deep-dive)

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [openclaw, retention, troubleshooting, guide]
 description: "通过对齐内存库粒度默认值、验证配置以及在回忆似乎缺失时检查新的跳过日志，修复 OpenClaw 默认主会话上的保留。"
-image: /img/guides/guide-fix-openclaw-retention-and-recall-on-default-main-sessions.png
+image: /
 hide_table_of_contents: true
 ---
 
-![修复 OpenClaw 默认主会话上的保留和回忆](/img/guides/guide-fix-openclaw-retention-and-recall-on-default-main-sessions.png)
+![修复 OpenClaw 默认主会话上的保留和回忆](/)
 
 如果您需要**修复 OpenClaw 默认主会话上的保留和回忆**，最近的 OpenClaw 集成更新是您需要了解的。它修复了一个微妙的默认不匹配，该不匹配可能会导致 `agent:main:main` 会话被跳过，即使运行时的默认库粒度已经暗示它们应该被保留。结果看起来像是缺少内存，但根本问题是配置逻辑。在验证修复时，请保持打开 [OpenClaw 集成文档](https://hindsight.vectorize.io/sdks/integrations/openclaw)、[配置指南](https://hindsight.vectorize.io/sdks/developer/configuration)、[回忆 API 指南](https://hindsight.vectorize.io/sdks/api/recall) 和 [文档首页](https://hindsight.vectorize.io)。
 

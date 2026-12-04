@@ -5,11 +5,11 @@ slug: "2026/09/21/hindsight-cloud-0-10-0"
 date: 2026-09-21T15:00
 tags: [hindsight-cloud, release, multimodal, retain, prompts, recall]
 description: "Hindsight Cloud now runs 0.10.0. Images and files are first-class memory, you can preview the exact prompt an operation sends, and recall is harder to miss with."
-image: /img/blog/hindsight-cloud-0-10-0.png
+image: /
 hide_table_of_contents: true
 ---
 
-![What's new in Hindsight Cloud: images and files as memory, prompt preview, and typo-tolerant tags](/img/blog/hindsight-cloud-0-10-0.png)
+![What's new in Hindsight Cloud: images and files as memory, prompt preview, and typo-tolerant tags](/)
 
 A support thread lands in your memory bank. Two paragraphs of prose, a screenshot of what the CLI printed, one more sentence. Until this week, Hindsight Cloud read the prose and ignored the screenshot, which is a problem when the error code exists nowhere else.
 

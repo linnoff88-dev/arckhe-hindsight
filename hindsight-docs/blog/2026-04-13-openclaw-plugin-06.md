@@ -3,7 +3,7 @@ title: "What's new in hindsight-openclaw 0.6"
 authors: [benfrank241]
 date: 2026-04-13T12:00
 tags: [release, openclaw, memory, setup-wizard, plugin]
-image: /img/blog/openclaw-plugin-06.png
+image: /
 hide_table_of_contents: true
 description: "hindsight-openclaw 0.6 adds an interactive setup wizard, per-channel OpenClaw memory banks, an external API backend for shared persistent memory, and several reliability improvements."
 ---
@@ -12,7 +12,7 @@ description: "hindsight-openclaw 0.6 adds an interactive setup wizard, per-chann
 
 <!-- truncate -->
 
-![Hindsight x OpenClaw](/img/blog/openclaw-plugin-06.png)
+![Hindsight x OpenClaw](/)
 
 - [**Setup Wizard**](#setup-wizard): One command gets you from zero to working memory in under two minutes.
 - [**Config Overhaul**](#config-overhaul-breaking-change): All settings now live in `openclaw.json`. Environment variables are gone.
@@ -59,7 +59,7 @@ npx --package @vectorize-io/hindsight-openclaw hindsight-openclaw-setup \
     --mode embedded --provider claude-code
 ```
 
-The LLM configured here is used only for memory extraction. Your OpenClaw agent uses whatever model you configure separately. For a full walkthrough of installing and configuring the plugin from scratch, see [How to Add Persistent Memory to OpenClaw with Hindsight](/blog/2026/03/06/adding-memory-to-openclaw-with-hindsight).
+The LLM configured here is used only for memory extraction. Your OpenClaw agent uses whatever model you configure separately. For a full walkthrough of installing and configuring the plugin from scratch, see [How to Add Persistent Memory to OpenClaw with Hindsight](/).
 
 ---
 
@@ -87,7 +87,7 @@ In 0.6.0, all configuration lives in `~/.openclaw/openclaw.json` under the plugi
 }
 ```
 
-**Migration**: If you were setting `HINDSIGHT_EMBED_API_URL`, `HINDSIGHT_PROVIDER`, or similar environment variables, move those values into the `config` block above. The setup wizard handles this automatically for new installs. See the [full configuration reference](/sdks/integrations/openclaw) for all available options.
+**Migration**: If you were setting `HINDSIGHT_EMBED_API_URL`, `HINDSIGHT_PROVIDER`, or similar environment variables, move those values into the `config` block above. The setup wizard handles this automatically for new installs. See the [full configuration reference](/) for all available options.
 
 ---
 
@@ -127,13 +127,13 @@ For static bank configurations, `bankId` is now supported:
 }
 ```
 
-Use `bankIdPrefix` to namespace banks across environments (e.g. `"prod"` vs `"staging"`). See the [per-user memory cookbook](/cookbook/recipes/per-user-memory) for a worked example of isolating memory per user across platforms.
+Use `bankIdPrefix` to namespace banks across environments (e.g. `"prod"` vs `"staging"`). See the [per-user memory cookbook](/cookbook) for a worked example of isolating memory per user across platforms.
 
 ---
 
 ## External API Backend
 
-You can now point the plugin at a self-hosted Hindsight API server instead of running a local embedded daemon. This is the right setup when multiple OpenClaw instances should share the same memory store, or when you want to separate the memory service from the gateway machine. See the [self-hosting quickstart](/developer/api/quickstart) for infrastructure requirements.
+You can now point the plugin at a self-hosted Hindsight API server instead of running a local embedded daemon. This is the right setup when multiple OpenClaw instances should share the same memory store, or when you want to separate the memory service from the gateway machine. See the [self-hosting quickstart](/) for infrastructure requirements.
 
 ```json
 {
@@ -275,5 +275,5 @@ The wizard will detect your existing setup and write the equivalent configuratio
 ## Get Started
 
 - [Sign up for Hindsight Cloud](https://ui.hindsight.vectorize.io), the fastest path to working memory, no local infrastructure required.
-- [OpenClaw integration docs](/sdks/integrations/openclaw), full configuration reference.
-- [OpenClaw plugin changelog](/changelog/integrations/openclaw), complete list of changes since 0.5.0.
+- [OpenClaw integration docs](/), full configuration reference.
+- [OpenClaw plugin changelog](/), complete list of changes since 0.5.0.

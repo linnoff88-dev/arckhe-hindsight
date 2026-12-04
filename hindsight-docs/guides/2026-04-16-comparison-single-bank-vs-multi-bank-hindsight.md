@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-16
 tags: [comparison, banks, mcp, memory]
 description: "Compare single-bank vs multi-bank Hindsight setups so you can choose the right memory isolation model for one agent, a team, or many clients."
-image: /img/blog/comparison-single-bank-vs-multi-bank-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Comparison: Single-Bank vs Multi-Bank Hindsight](/img/blog/comparison-single-bank-vs-multi-bank-hindsight.png)
+![Comparison: Single-Bank vs Multi-Bank Hindsight](/)
 
 If you are choosing between **single-bank vs multi-bank Hindsight**, the real question is not which one is more advanced. It is which one matches your memory boundaries. Do you want one client or workflow pinned to one bank, or do you need the ability to work across several banks dynamically?
 

@@ -5,11 +5,11 @@ slug: "2026/07/20/zcode-persistent-memory"
 date: 2026-07-20T12:00
 tags: [hindsight, zcode, glm, agent-memory, persistent-memory, coding-agent, tutorial]
 description: "ZCode is Z.ai's GLM desktop coding agent. Add Hindsight for persistent memory via plain Python hooks, no MCP, shared with Claude Code and Cursor."
-image: /img/blog/zcode-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![ZCode with Hindsight: persistent memory that follows you across coding tools](/img/blog/zcode-persistent-memory.png)
+![ZCode with Hindsight: persistent memory that follows you across coding tools](/)
 
 [ZCode](https://zcode.z.ai) is Z.ai's GLM desktop coding agent, built on Z.ai's GLM models. It is fast, it drives a capable model, and like almost every coding agent it starts each session with a blank slate. Close the app, reopen it tomorrow, and it has forgotten that your API is FastAPI on asyncpg, that you test with pytest-asyncio, and that you decided last week not to reach for an ORM.
 
@@ -104,7 +104,7 @@ By default every ZCode session shares one bank, named `zcode`. That is the right
 }
 ```
 
-With that set, Hindsight derives a distinct bank per working directory, so one repo's decisions never bleed into another's. If you want to understand the tradeoffs between one shared bank and many scoped ones, we wrote a whole field guide on [structuring agent memory](/blog/2026/07/16/bank-strategy-agent-memory).
+With that set, Hindsight derives a distinct bank per working directory, so one repo's decisions never bleed into another's. If you want to understand the tradeoffs between one shared bank and many scoped ones, we wrote a whole field guide on [structuring agent memory](/).
 
 ## Cloud or self-hosted
 
@@ -143,6 +143,6 @@ If you already use ZCode, the fastest way to feel the difference is to install t
 
 ## Further reading
 
-- [ZCode integration reference](/sdks/integrations/zcode): every configuration option in one place.
-- [One memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): the case for a shared bank across agents.
-- [Inside retain()](/blog/2026/07/13/inside-retain-agent-memory): what Hindsight actually stores each time ZCode retains a turn.
+- [ZCode integration reference](/): every configuration option in one place.
+- [One memory for every AI tool](/): the case for a shared bank across agents.
+- [Inside retain()](/): what Hindsight actually stores each time ZCode retains a turn.

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, obsidian, knowledge, memory]
 description: "Add Obsidian memory with Hindsight by syncing your vault into a bank and chatting with an agent grounded on your notes, with every answer citing the note it came from."
-image: /img/guides/guide-obsidian-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Obsidian Memory with Hindsight](/img/guides/guide-obsidian-memory-with-hindsight.svg)
+![Guide: Add Obsidian Memory with Hindsight](/)
 
 If you want **Obsidian memory with Hindsight**, the setup is the Hindsight plugin for Obsidian. It syncs your vault into a Hindsight bank and adds a chat panel whose answers are grounded on your notes — and cite them. That gives you an agent that actually knows your vault, instead of a plain text search that can't reason across notes or keep a running synthesis as your vault grows.
 

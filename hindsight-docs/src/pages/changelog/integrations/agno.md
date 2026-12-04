@@ -8,7 +8,7 @@ Changelog for [`hindsight-agno`](https://pypi.org/project/hindsight-agno/).
 
 For the source code, see [`hindsight-integrations/agno`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/agno).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.4.20](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/agno/v0.4.20)
 

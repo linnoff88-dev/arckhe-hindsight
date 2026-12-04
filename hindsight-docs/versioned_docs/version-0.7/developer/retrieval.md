@@ -149,7 +149,7 @@ Hindsight is built for AI agents, not humans. Traditional search systems return 
 - `budget`: Search depth level (low, mid, high)
 - `types`: Filter by world, experience, observation, or all
 - `tags`: Filter memories by visibility tags
-- `tags_match`: How to match tags (see [Recall API](./api/recall) for all options)
+- `tags_match`: How to match tags (see [Recall API](https://linnoff88-dev.github.io/arckhe-hindsight/) for all options)
 
 ### Expanding Context: Chunks
 
@@ -428,6 +428,6 @@ The additive combination rewards **convergent evidence** — a memory connected 
 
 ## Next Steps
 
-- [**Retain**](./retain) — How memories are stored with rich context
-- [**Reflect**](./reflect) — How disposition influences reasoning
-- [**Recall API**](./api/recall) — Code examples, parameters, and tag filtering
+- [**Retain**](https://linnoff88-dev.github.io/arckhe-hindsight/) — How memories are stored with rich context
+- [**Reflect**](https://linnoff88-dev.github.io/arckhe-hindsight/) — How disposition influences reasoning
+- [**Recall API**](https://linnoff88-dev.github.io/arckhe-hindsight/) — Code examples, parameters, and tag filtering

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-15
 tags: [how-to, openclaw, memory, recall]
 description: "Control recall injection in OpenClaw with Hindsight, choose the right position, and tune memory placement for better context and prompt behavior."
-image: /img/blog/guide-control-recall-injection-in-openclaw-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Control Recall Injection in OpenClaw with Hindsight](/img/blog/guide-control-recall-injection-in-openclaw-with-hindsight.png)
+![Control Recall Injection in OpenClaw with Hindsight](/)
 
 If you need to **control recall injection in OpenClaw**, the main setting to learn is `recallInjectionPosition`. The Hindsight plugin can place recalled memories before your system prompt, after it, or as a user message. That sounds like a small implementation detail, but it changes how much weight the model gives to memory, how well large static prompts cache, and how easy the resulting behavior is to reason about.
 

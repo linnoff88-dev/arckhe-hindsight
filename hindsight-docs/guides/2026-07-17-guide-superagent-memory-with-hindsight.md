@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, superagent, agents, memory]
 description: "Add Superagent memory with Hindsight using the hindsight-superagent SafeHindsight wrapper, so prompt injection is blocked and PII is redacted before anything is stored, and malicious queries are screened before recall or reflect."
-image: /img/guides/guide-superagent-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Superagent Memory with Hindsight](/img/guides/guide-superagent-memory-with-hindsight.svg)
+![Guide: Add Superagent Memory with Hindsight](/)
 
 If you want **Superagent memory with Hindsight**, the cleanest setup is the `hindsight-superagent` package and its `SafeHindsight` wrapper. It stands in front of your Hindsight memory client and applies Superagent safety checks: it guards content against prompt injection and redacts PII before anything is written, and it screens queries before they reach recall or reflect. That gives your agent long-term memory without letting untrusted input poison the store or leak personal data out of it.
 

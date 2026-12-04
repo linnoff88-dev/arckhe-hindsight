@@ -50,7 +50,7 @@ Each worker exposes `/health` and `/metrics` endpoints for monitoring.
 
 Before scaling down or removing workers, release their tasks with `hindsight-admin decommission-worker <worker-id>`.
 
-See [Configuration - Distributed Workers](./configuration#distributed-workers) for all worker settings and [Installation - Helm](./installation#distributed-workers) for Kubernetes deployment.
+See [Configuration - Distributed Workers](https://linnoff88-dev.github.io/arckhe-hindsight/) for all worker settings and [Installation - Helm](https://linnoff88-dev.github.io/arckhe-hindsight/) for Kubernetes deployment.
 
 ## Control Plane
 
@@ -63,4 +63,4 @@ Web UI for managing and exploring your memory banks:
 
 The Control Plane connects to the API service and provides a visual interface for development and debugging.
 
-For bare metal deployments, you can run the Control Plane standalone using npx. See [Installation - Bare Metal](./installation#control-plane) for details.
+For bare metal deployments, you can run the Control Plane standalone using npx. See [Installation - Bare Metal](https://linnoff88-dev.github.io/arckhe-hindsight/) for details.

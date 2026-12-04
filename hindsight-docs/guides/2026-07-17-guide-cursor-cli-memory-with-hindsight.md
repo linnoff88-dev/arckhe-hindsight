@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, cursor-cli, coding-agents, memory]
 description: "Add Cursor CLI memory with Hindsight using the hindsight-cursor-cli hook scripts, so each prompt recalls relevant context and each turn retains the conversation automatically."
-image: /img/guides/guide-cursor-cli-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Cursor CLI Memory with Hindsight](/img/guides/guide-cursor-cli-memory-with-hindsight.svg)
+![Guide: Add Cursor CLI Memory with Hindsight](/)
 
 If you want **Cursor CLI memory with Hindsight**, the cleanest setup is the `hindsight-cursor-cli` package. It installs Python hook scripts that recall relevant memories before each prompt and retain the conversation after each turn. That gives Cursor CLI long-term memory across sessions instead of forcing every new conversation to rediscover your stack, preferences, and past decisions.
 

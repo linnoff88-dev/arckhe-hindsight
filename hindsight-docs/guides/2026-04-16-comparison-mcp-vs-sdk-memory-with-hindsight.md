@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-16
 tags: [comparison, mcp, sdk, memory]
 description: "Compare MCP vs SDK memory with Hindsight so you can choose the right integration path for AI clients, custom apps, and team workflows."
-image: /img/blog/comparison-mcp-vs-sdk-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Comparison: MCP vs SDK Memory with Hindsight](/img/blog/comparison-mcp-vs-sdk-memory-with-hindsight.png)
+![Comparison: MCP vs SDK Memory with Hindsight](/)
 
 If you are deciding between **MCP vs SDK memory with Hindsight**, the real difference is where you want the integration boundary to live. MCP is ideal when you want existing clients or agents to connect to Hindsight as a tool server. SDK integration is better when you are building the application logic yourself and want memory embedded directly in code.
 

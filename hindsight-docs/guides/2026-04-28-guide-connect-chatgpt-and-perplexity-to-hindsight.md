@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [integrations, chatgpt, perplexity, guide]
 description: "Connect ChatGPT and Perplexity to Hindsight with MCP, OAuth, and custom instructions so both tools can retain context instead of starting cold."
-image: /img/guides/guide-connect-chatgpt-and-perplexity-to-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Connect ChatGPT and Perplexity to Hindsight Memory](/img/guides/guide-connect-chatgpt-and-perplexity-to-hindsight.png)
+![Connect ChatGPT and Perplexity to Hindsight Memory](/)
 
 If you want to **connect ChatGPT and Perplexity to Hindsight**, the path is now clearly documented for both tools. The new first party integration guides show the same core pattern in two surfaces: add a remote MCP connector, complete OAuth in the browser, then give the model explicit instructions to retain and recall useful context. Keep [the ChatGPT integration guide](https://hindsight.vectorize.io/sdks/integrations/chatgpt), [the Perplexity integration guide](https://hindsight.vectorize.io/sdks/integrations/perplexity), [the MCP server docs](https://hindsight.vectorize.io/sdks/developer/mcp-server), and [the docs home](https://hindsight.vectorize.io) open while you set it up.
 

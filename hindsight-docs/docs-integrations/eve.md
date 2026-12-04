@@ -8,7 +8,7 @@ description: "Add long-term memory to Vercel Eve agents with Hindsight's memory 
 
 Long-term memory for [Vercel Eve](https://eve.dev) agents using [Hindsight](https://vectorize.io/hindsight). The `@vectorize-io/hindsight-eve` package is a provider for Eve's [memory slots](https://eve.dev/docs/memory): relevant memory is recalled on the live user message before every turn, each exchange is captured after, and every scope (user, tenant, channel) gets its own isolated Hindsight bank — **without the model ever choosing to call a tool.**
 
-[View Changelog →](/changelog/integrations/eve)
+[View Changelog →](/)
 
 ## How it works
 

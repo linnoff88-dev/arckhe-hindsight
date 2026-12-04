@@ -4,11 +4,11 @@ authors: [DK09876]
 date: 2026-04-20
 tags: [opencode, memory, integrations, typescript, tutorial]
 description: "OpenCode sessions are stateless by default. The @vectorize-io/opencode-hindsight plugin adds persistent memory via automatic hooks and three explicit tools."
-image: /img/blog/opencode-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Your OpenCode Agent Forgets Everything Between Sessions. Here's the Fix.](/img/blog/opencode-persistent-memory.png)
+![Your OpenCode Agent Forgets Everything Between Sessions. Here's the Fix.](/)
 
 OpenCode gives you a fast, terminal-native AI coding agent. But every session starts cold — no memory of what you built yesterday, what conventions you follow, or what decisions you've already made. Here's how to give it persistent long-term memory with one plugin.
 
@@ -105,7 +105,7 @@ export HINDSIGHT_API_TOKEN="hsk_your_token"
 
 **Option B: Self-hosted**
 
-Run Hindsight locally or on your own infrastructure. See the [installation guide](/developer/installation) to get started:
+Run Hindsight locally or on your own infrastructure. See the [installation guide](/) to get started:
 
 ```bash
 uvx hindsight-server
@@ -172,7 +172,7 @@ You can configure the plugin at three levels (later wins):
 | `bankMission` | *(none)* | Guides what Hindsight extracts and how it reflects |
 | `dynamicBankId` | `false` | Derive bank ID from project/agent context |
 
-Full environment variable reference is in the [integration docs](/sdks/integrations/opencode).
+Full environment variable reference is in the [integration docs](/).
 
 ---
 
@@ -202,7 +202,7 @@ export HINDSIGHT_CHANNEL_ID="team-backend"
 export HINDSIGHT_USER_ID="alice"
 ```
 
-This gives you `opencode::my-app::team-backend::alice` — full isolation per user, per project, per channel. For more patterns, see the [per-user memory cookbook](/cookbook/recipes/per-user-memory).
+This gives you `opencode::my-app::team-backend::alice` — full isolation per user, per project, per channel. For more patterns, see the [per-user memory cookbook](/cookbook).
 
 ---
 
@@ -210,7 +210,7 @@ This gives you `opencode::my-app::team-backend::alice` — full isolation per us
 
 **Memory feedback loops.** The plugin strips `<hindsight_memories>` tags from transcripts before retaining, preventing circular amplification. If you're building custom tooling that feeds OpenCode output into Hindsight directly, be aware of this.
 
-**Cold start on first session.** The first session in a new bank has no memories to recall. The agent starts with a blank slate. Memories accumulate from the second session onward. To pre-populate a bank, use the [Hindsight API](/developer/api/quickstart) or CLI directly.
+**Cold start on first session.** The first session in a new bank has no memories to recall. The agent starts with a blank slate. Memories accumulate from the second session onward. To pre-populate a bank, use the [Hindsight API](/) or CLI directly.
 
 **Compaction timing.** The compaction hook retains the current conversation and recalls relevant context. If your Hindsight server is slow or unreachable, compaction proceeds without memory injection — the plugin never blocks the agent.
 
@@ -247,7 +247,7 @@ The plugin is most valuable when you have ongoing project work where decisions, 
 
 - **[Sign up for Hindsight Cloud](https://ui.hindsight.vectorize.io)** — zero-config hosting, ready in seconds
 - Install the plugin: `npm install @vectorize-io/opencode-hindsight`
-- Read the [OpenCode integration reference](/sdks/integrations/opencode) for full configuration details
-- Try the [quickstart](/developer/api/quickstart) if you prefer self-hosting
+- Read the [OpenCode integration reference](/) for full configuration details
+- Try the [quickstart](/) if you prefer self-hosting
 - Set a `bankMission` that matches your project's focus — it significantly improves what gets extracted and recalled
 - Explore the [cookbook](/cookbook) for memory patterns across agent frameworks

@@ -8,7 +8,7 @@ Changelog for [`@vectorize-io/hindsight-coding-agents`](https://www.npmjs.com/pa
 
 For the source code, see [`hindsight-integrations/coding-agents`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/coding-agents).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.8.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/coding-agents/v0.8.1)
 

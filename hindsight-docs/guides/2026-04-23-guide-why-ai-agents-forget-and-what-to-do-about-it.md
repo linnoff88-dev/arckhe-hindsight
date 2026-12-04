@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, context, guide]
 description: "Why AI agents forget, the most common memory failures behind that behavior, and what to do if you want more reliable continuity over time today."
-image: /img/guides/guide-why-ai-agents-forget-and-what-to-do-about-it.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Why AI Agents Forget, and What to Do About It](/img/guides/guide-why-ai-agents-forget-and-what-to-do-about-it.png)
+![Why AI Agents Forget, and What to Do About It](/)
 
 If you are trying to understand **why AI agents forget**, start with the workflow instead of the buzzwords. When people say an agent forgot something, they usually mean the system failed to preserve or recover context that clearly mattered. The fix is not just a bigger model or a longer prompt. You need a memory strategy that decides what to keep, what to retrieve, and how to return it without flooding the current task. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

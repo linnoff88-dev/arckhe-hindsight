@@ -13,7 +13,7 @@ PostgreSQL.
 :::info When to use Oracle
 Oracle is the right choice when your organization already runs Oracle and needs
 Hindsight to live inside that footprint. For everything else, the default
-PostgreSQL backend is simpler to operate — see [Storage](./storage) for the
+PostgreSQL backend is simpler to operate — see [Storage](https://linnoff88-dev.github.io/arckhe-hindsight/) for the
 rationale. Oracle and PostgreSQL are configured independently; you pick one per
 deployment.
 :::
@@ -195,7 +195,7 @@ the schema user you created in step 1, spelled exactly as Oracle stores it —
 lower-case name.
 :::
 
-See [Configuration → Database](./configuration#database) for the full list of
+See [Configuration → Database](https://linnoff88-dev.github.io/arckhe-hindsight/) for the full list of
 database variables.
 
 ### 4. Run migrations
@@ -236,7 +236,7 @@ should show your Oracle host and confirm the Oracle backend is active.
 ## Configuration reference
 
 Oracle-relevant settings, all documented in full on the
-[Configuration](./configuration) page:
+[Configuration](https://linnoff88-dev.github.io/arckhe-hindsight/) page:
 
 | Variable | Purpose |
 |----------|---------|
@@ -279,7 +279,7 @@ internal details differ:
 
 ## See also
 
-- [Storage](./storage) — why PostgreSQL is the default, and how Oracle fits in
-- [Configuration](./configuration#database) — all database environment variables
-- [Installation](./installation) — packaging and deployment options
-- [Admin CLI](./admin-cli) — administrative commands (PostgreSQL-only data operations)
+- [Storage](https://linnoff88-dev.github.io/arckhe-hindsight/) — why PostgreSQL is the default, and how Oracle fits in
+- [Configuration](https://linnoff88-dev.github.io/arckhe-hindsight/) — all database environment variables
+- [Installation](https://linnoff88-dev.github.io/arckhe-hindsight/) — packaging and deployment options
+- [Admin CLI](https://linnoff88-dev.github.io/arckhe-hindsight/) — administrative commands (PostgreSQL-only data operations)

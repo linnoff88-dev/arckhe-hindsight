@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, composio, agents, memory]
 description: "Add Composio memory with Hindsight by registering retain, recall, and reflect as Composio custom tools, with memory isolated per session user automatically."
-image: /img/guides/guide-composio-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Composio Memory with Hindsight](/img/guides/guide-composio-memory-with-hindsight.svg)
+![Guide: Add Composio Memory with Hindsight](/)
 
 If you want **Composio memory with Hindsight**, the cleanest setup is the `hindsight-composio` package. It exposes Hindsight's retain, recall, and reflect operations as Composio in-process custom tools, so your agent can store and search long-term memory directly through the tools it already calls. That gives Composio agents memory that persists across sessions instead of starting cold every time.
 

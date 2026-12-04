@@ -8,7 +8,7 @@ Changelog for [`hindsight-continue`](https://pypi.org/project/hindsight-continue
 
 For the source code, see [`hindsight-integrations/continue`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/continue).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/continue/v0.1.1)
 

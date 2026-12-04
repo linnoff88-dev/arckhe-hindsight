@@ -6,7 +6,7 @@ import PageHero from '@site/src/components/PageHero';
 
 <PageHero title="Cursor Changelog" subtitle="hindsight-memory - Hindsight memory plugin for Cursor." />
 
-[← Cursor integration](/sdks/integrations/cursor)
+[← Cursor integration](/)
 
 ## [0.2.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/cursor/v0.2.1)
 

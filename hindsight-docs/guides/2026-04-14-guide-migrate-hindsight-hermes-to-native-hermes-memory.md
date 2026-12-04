@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-14
 tags: [how-to, hermes, memory, migration]
 description: "Learn how to migrate hindsight-hermes to native Hermes memory without losing your bank, then verify recall, tools, and cross-session memory still work."
-image: /img/blog/guide-migrate-hindsight-hermes-to-native-hermes-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Migrate hindsight-hermes to Native Hermes Memory](/img/blog/guide-migrate-hindsight-hermes-to-native-hermes-memory.png)
+![Guide: Migrate hindsight-hermes to Native Hermes Memory](/)
 
 If you need to **migrate `hindsight-hermes` to native Hermes memory**, the good news is that the move is smaller than it looks. Hermes now has a built-in Hindsight provider, so you no longer need the old pip plugin path from the original setup guide. In most cases, the migration is just: uninstall the old plugin package, point Hermes at the native provider, keep the same bank ID, and verify that automatic recall works on the next turn.
 

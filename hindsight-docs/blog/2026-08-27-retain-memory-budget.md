@@ -5,11 +5,11 @@ slug: "2026/08/27/retain-memory-budget"
 date: 2026-08-27T12:00
 tags: [hindsight, retain, memory, performance, engineering, deep-dive]
 description: "How Hindsight 0.9.2 rebuilt the retain pipeline so peak memory stays flat from a 4 MB document to a 90 MB one, bounded by a budget instead of the input."
-image: /img/blog/retain-memory-budget.png
+image: /
 hide_table_of_contents: true
 ---
 
-![How Hindsight bounded retain's memory by a budget instead of by the document: windowed sizing, streamed chunking, and a streamed sub-batch split keep peak memory flat across document sizes](/img/blog/retain-memory-budget.png)
+![How Hindsight bounded retain's memory by a budget instead of by the document: windowed sizing, streamed chunking, and a streamed sub-batch split keep peak memory flat across document sizes](/)
 
 Retaining one large document into [Hindsight](https://hindsight.vectorize.io) used to cost memory proportional to the *document*, not to the work being done. Feed it a 90 MB body and peak allocation climbed with it, which is exactly the shape you do not want in a worker you are trying to size and pack. Hindsight 0.9.2 rebuilt the front half of the retain pipeline so peak memory stays flat from a 4 MB body to a 90 MB one, and added an explicit budget you can size a worker against.
 

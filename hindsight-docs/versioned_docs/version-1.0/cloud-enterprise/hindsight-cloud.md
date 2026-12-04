@@ -12,8 +12,8 @@ Hindsight Cloud is Hindsight run for you. Sign up, create a memory bank and conn
 ## What you get
 
 - **Nothing to run.** No servers, databases or upgrades. The LLM, embedding and reranking models are included.
-- **The same API.** Retain, recall, reflect, mental models and knowledge pages, through the same [Python](/sdks/python), [TypeScript](/sdks/nodejs) and [Go](/sdks/go) clients, the [CLI](/sdks/cli) and the MCP server. Point them at your Cloud API URL and key.
-- **[Integrations](/integrations).** Pre-built integrations with agent frameworks, coding agents and AI tools.
+- **The same API.** Retain, recall, reflect, mental models and knowledge pages, through the same [Python](/), [TypeScript](/) and [Go](/) clients, the [CLI](/) and the MCP server. Point them at your Cloud API URL and key.
+- **[Integrations](/).** Pre-built integrations with agent frameworks, coding agents and AI tools.
 - **A console.** Browse banks, memories, mental models and knowledge pages, and see how a bank is learning.
 - **Teams.** Invite your team with role-based access, and manage API keys.
 - **Usage analytics.** Dashboards for what each bank uses.

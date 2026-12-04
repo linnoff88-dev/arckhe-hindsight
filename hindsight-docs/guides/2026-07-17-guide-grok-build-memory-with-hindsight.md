@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, grok-build, coding-agents, memory]
 description: "Add Grok Build memory with Hindsight using the hindsight-memory plugin, so Grok Build recalls relevant context on every prompt and retains each conversation for later sessions."
-image: /img/guides/guide-grok-build-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Grok Build Memory with Hindsight](/img/guides/guide-grok-build-memory-with-hindsight.svg)
+![Guide: Add Grok Build Memory with Hindsight](/)
 
 If you want **Grok Build memory with Hindsight**, the setup is the `hindsight-memory` plugin. Grok Build natively reads the Claude Code plugin format, so the same plugin that powers Claude Code installs and runs in Grok Build without modification. On every user prompt it recalls relevant memories and injects them as context, and after each response it extracts and retains the conversation for long-term storage.
 

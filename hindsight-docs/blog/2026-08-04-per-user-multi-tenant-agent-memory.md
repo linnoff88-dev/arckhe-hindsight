@@ -5,11 +5,11 @@ authors: [benfrank241]
 slug: "2026/08/04/per-user-multi-tenant-agent-memory"
 date: 2026-08-04T12:00
 tags: [hindsight, agent-memory, multi-tenancy, per-user, saas, architecture, deep-dive]
-image: /img/blog/per-user-multi-tenant-agent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Per-user memory for AI products: hard isolation boundaries versus soft partitions in multi-tenant agent memory](/img/blog/per-user-multi-tenant-agent-memory.png)
+![Per-user memory for AI products: hard isolation boundaries versus soft partitions in multi-tenant agent memory](/)
 
 The day your AI product recalls one customer's data inside another customer's session, you don't have a personalization bug. You have a breach. Per-user memory looks like a feature and behaves like a security boundary, and most "just add a `user_id`" advice quietly gets that backwards.
 
@@ -36,7 +36,7 @@ Almost every "multi-tenant memory" guide reduces to "put a `user_id` on each rec
 | **Use for** | Tenants, customers, per-user data where a leak is a bug | Slices you sometimes want to cross-reference (projects, topics) |
 | **Failure mode** | Hard to leak — there's no cross-boundary query | Leaks the moment a filter is forgotten or wrong |
 
-In Hindsight the hard boundary is a **bank**. A [bank is a recall boundary](/blog/2026/07/16/bank-strategy-agent-memory): `recall`, `retain`, and `reflect` each name exactly one `bank_id` and stay inside it, and there is no built-in query that spans banks. The soft partition is a **tag**: you attach tags when you retain and filter by them when you recall.
+In Hindsight the hard boundary is a **bank**. A [bank is a recall boundary](/): `recall`, `retain`, and `reflect` each name exactly one `bank_id` and stay inside it, and there is no built-in query that spans banks. The soft partition is a **tag**: you attach tags when you retain and filter by them when you recall.
 
 Here's the part people miss, and it's the whole reason this matters. **A filter you can forget to pass is not isolation.** Tag filtering in Hindsight defaults to a mode (`any`) that even *includes untagged memories*, because tags are meant as organizing hints, not walls. That default is the tell: if a memory absolutely must never surface in the wrong context, do not gate it behind a tag someone can omit. Put it behind a boundary the storage layer enforces.
 
@@ -77,12 +77,12 @@ Two properties fall out of this. A user only ever reads the banks your entitleme
 
 ## Isolation you can prove
 
-If tenant isolation is a security property, you test it like one. Don't assume the boundary holds because the happy path looks right. This is the same discipline as building [an eval you actually trust](/blog/2026/07/31/evaluate-agent-memory-system), applied to isolation instead of retrieval.
+If tenant isolation is a security property, you test it like one. Don't assume the boundary holds because the happy path looks right. This is the same discipline as building [an eval you actually trust](/), applied to isolation instead of retrieval.
 
 A minimal cross-tenant leakage test:
 
 1. **Store as A, read as B.** Retain a distinctive fact in tenant A's bank. Recall it from tenant B's bank. Assert nothing returns.
-2. **Fuzz with shared entities.** Give two tenants the same entity names ("the Acme account," "our staging server") and confirm [entity resolution](/blog/2026/06/29/entity-resolution-agent-memory) stays inside each boundary rather than merging across them.
+2. **Fuzz with shared entities.** Give two tenants the same entity names ("the Acme account," "our staging server") and confirm [entity resolution](/) stays inside each boundary rather than merging across them.
 3. **Attack the soft partition.** If you rely on tags anywhere, retain without a tag and confirm the untagged-default behavior doesn't surface it in a filtered query. This is where tag-only "isolation" fails.
 4. **Delete and re-check.** Remove tenant A entirely, then confirm A's memories are gone and B's are untouched.
 
@@ -106,9 +106,9 @@ Compare that to the soft-partition version. If every user's facts live in one sh
 
 The obvious objection to "a bank per user" is cost: does ten thousand users mean ten thousand databases? It shouldn't, and the answer is an architecture question, not a modeling one.
 
-Hindsight stores banks as scoped partitions of a single system rather than a separately provisioned database each, so the boundary is logical, enforced on every query, without the operational weight of standing up infrastructure per tenant. That's what lets the [system scale](/blog/2026/05/08/how-hindsight-scales) to many boundaries: you get the isolation of separate stores with the footprint of one. When you evaluate any memory system for multi-tenant use, this is the question to ask, because a system that needs a real database per tenant will make you choose between isolation and your infra bill, and that's a choice you shouldn't have to make.
+Hindsight stores banks as scoped partitions of a single system rather than a separately provisioned database each, so the boundary is logical, enforced on every query, without the operational weight of standing up infrastructure per tenant. That's what lets the [system scale](/) to many boundaries: you get the isolation of separate stores with the footprint of one. When you evaluate any memory system for multi-tenant use, this is the question to ask, because a system that needs a real database per tenant will make you choose between isolation and your infra bill, and that's a choice you shouldn't have to make.
 
-A fintech team building multi-user AI [did exactly this from day one](/blog/2026/04/13/hindsight-financial-ai-memory-customer-story): per-tenant isolation as the boundary, tags for the softer slices within it, on a single self-hosted deployment.
+A fintech team building multi-user AI [did exactly this from day one](/): per-tenant isolation as the boundary, tags for the softer slices within it, on a single self-hosted deployment.
 
 ## Putting it together
 
@@ -153,7 +153,7 @@ If you want a storage-enforced boundary without standing up a database per tenan
 ---
 
 **Further reading:**
-- [One Bank or Many? A Field Guide to Structuring Agent Memory](/blog/2026/07/16/bank-strategy-agent-memory) — the banks-vs-tags model in depth
-- [The 10 Things to Look For in an Agent-Memory System](/blog/2026/07/31/evaluate-agent-memory-system) — where tenant isolation fits in evaluation
-- [How Hindsight Scales](/blog/2026/05/08/how-hindsight-scales) — many boundaries, one store
+- [One Bank or Many? A Field Guide to Structuring Agent Memory](/) — the banks-vs-tags model in depth
+- [The 10 Things to Look For in an Agent-Memory System](/) — where tenant isolation fits in evaluation
+- [How Hindsight Scales](/) — many boundaries, one store
 - [Best AI Agent Memory Systems in 2026](https://vectorize.io/articles/best-ai-agent-memory-systems) — the broader landscape

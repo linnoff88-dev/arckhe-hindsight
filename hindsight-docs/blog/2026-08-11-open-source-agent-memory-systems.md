@@ -5,11 +5,11 @@ authors: [benfrank241]
 slug: "2026/08/11/open-source-agent-memory-systems"
 date: 2026-08-11T12:00
 tags: [hindsight, agent-memory, open-source, self-hosting, comparison, mem0, zep, letta, cognee]
-image: /img/blog/open-source-agent-memory-systems.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Best open-source agent memory systems compared: Hindsight, Mem0, Graphiti/Zep, Letta, Cognee](/img/blog/open-source-agent-memory-systems.png)
+![Best open-source agent memory systems compared: Hindsight, Mem0, Graphiti/Zep, Letta, Cognee](/)
 
 "Open source" and "self-hostable" get used as synonyms, and they are not the same promise. Plenty of agent-memory tools that call themselves open source still expect you to stand up an external vector database, run a graph database next to it, or reach for a credit card at the tier you actually need in production.
 
@@ -25,7 +25,7 @@ Fair warning on the genre: most "best open-source memory" roundups are published
 
 Five axes decide this, and only two of them show up on a landing page:
 
-1. **Retrieval accuracy** — does it return the right memory, measured on a public benchmark, not asserted. See [how to evaluate an agent-memory system](/blog/2026/07/31/evaluate-agent-memory-system) for the full rubric.
+1. **Retrieval accuracy** — does it return the right memory, measured on a public benchmark, not asserted. See [how to evaluate an agent-memory system](/) for the full rubric.
 2. **Self-hosting reality** — can you run it with your own infrastructure, and what does "your own infrastructure" include? One container, or a vector DB plus a graph DB plus a queue?
 3. **Feature parity when self-hosted** — do you get the whole product, or a stripped core that nudges you toward the paid cloud?
 4. **License** — permissive enough to actually deploy.
@@ -75,9 +75,9 @@ The thing to bring your own skepticism to is the ranking. Several of the "best o
 
 Full disclosure, this is our project, so weigh the claims against the sources rather than the byline. Hindsight's bet is the two axes above: retrieval accuracy and deployment simplicity.
 
-On accuracy, it posts the highest published scores among these systems — **94.6% on LongMemEval-s**, and **#1 on [BEAM](/blog/2026/04/02/beam-sota)**, the benchmark that tests memory at 10 million tokens where context stuffing is impossible. Both are on public leaderboards with reproducible methodology, which is the point. It gets there by running [four retrieval strategies in parallel](/blog/2026/07/31/evaluate-agent-memory-system) (semantic, BM25 keyword, graph traversal, temporal) with cross-encoder reranking, rather than betting on one.
+On accuracy, it posts the highest published scores among these systems — **94.6% on LongMemEval-s**, and **#1 on [BEAM](/)**, the benchmark that tests memory at 10 million tokens where context stuffing is impossible. Both are on public leaderboards with reproducible methodology, which is the point. It gets there by running [four retrieval strategies in parallel](/) (semantic, BM25 keyword, graph traversal, temporal) with cross-encoder reranking, rather than betting on one.
 
-On deployment, it's a **single Docker command with embedded PostgreSQL** — no external vector database, no separate graph database, [no bring-your-own-datastore](/blog/2026/05/12/case-against-external-vector-dbs-agent-memory) at all. It's MIT-licensed, and the self-hosted build has full feature parity with the managed cloud; nothing is gated. Where it doesn't lead is community size and native temporal-validity modeling, which is exactly why Graphiti is in this list.
+On deployment, it's a **single Docker command with embedded PostgreSQL** — no external vector database, no separate graph database, [no bring-your-own-datastore](/) at all. It's MIT-licensed, and the self-hosted build has full feature parity with the managed cloud; nothing is gated. Where it doesn't lead is community size and native temporal-validity modeling, which is exactly why Graphiti is in this list.
 
 ### Also worth knowing
 
@@ -91,7 +91,7 @@ The star counts hide the number that hits your ops budget: how many stateful ser
 - **External database for production:** Graphiti typically runs on an external graph DB (Neo4j or FalkorDB), and Mem0 deployments usually move to an external vector store at scale. Those are real services to run, back up, and secure.
 - **Cloud pressure:** Zep's full product is cloud now that CE is deprecated, and Mem0's smoothest path is its hosted platform. The open-source cores are real, but the paved road often leads off-prem.
 
-None of this is disqualifying — a team already running Neo4j pays little marginal cost to add Graphiti. But "self-hosted agent memory" should mean you priced the whole deployment, external dependencies included, and know that [external datastores carry real cost](/blog/2026/07/28/migrate-agent-memory-off-vector-database) before you wire them in.
+None of this is disqualifying — a team already running Neo4j pays little marginal cost to add Graphiti. But "self-hosted agent memory" should mean you priced the whole deployment, external dependencies included, and know that [external datastores carry real cost](/) before you wire them in.
 
 ## When to pick each
 
@@ -133,5 +133,5 @@ And if you're self-hosting and what you care about is retrieval accuracy plus a 
 **Further reading:**
 - [What Is Agent Memory?](https://vectorize.io/what-is-agent-memory) — foundational concepts
 - [Best AI Agent Memory Systems in 2026](https://vectorize.io/articles/best-ai-agent-memory-systems) — all major frameworks, not just open source
-- [How to Evaluate an Agent-Memory System](/blog/2026/07/31/evaluate-agent-memory-system) — the criteria in depth
-- [The Case Against External Vector Databases](/blog/2026/05/12/case-against-external-vector-dbs-agent-memory) — why the deployment shape matters
+- [How to Evaluate an Agent-Memory System](/) — the criteria in depth
+- [The Case Against External Vector Databases](/) — why the deployment shape matters

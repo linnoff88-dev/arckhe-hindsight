@@ -5,11 +5,11 @@ slug: "2026/08/14/deepseek-harness-persistent-memory"
 date: 2026-08-14T15:00
 tags: [hindsight, deepseek, deepseek-harness, coding-agents, agent-memory, persistent-memory]
 description: "DeepSeek just launched Harness (dsh), an open-source coding agent built on plugins. Hindsight plugs in natively to give it long-term memory of your codebase."
-image: /img/blog/deepseek-harness-memory-cover.png
+image: /
 hide_table_of_contents: true
 ---
 
-![DeepSeek Harness with Hindsight: a coding agent that retains your project's rules and recalls them in future sessions](/img/blog/deepseek-harness-memory-cover.png)
+![DeepSeek Harness with Hindsight: a coding agent that retains your project's rules and recalls them in future sessions](/)
 
 Yesterday DeepSeek open-sourced [Harness](https://github.com/deepseek-ai/dsh) (`dsh`), a coding agent built on the [Cordis](https://github.com/deepseek-ai/dsh) plugin framework whose guiding principle is "everything is a plugin." It is MIT licensed, written in TypeScript, and positioned squarely as an open alternative to Claude Code. It passed 27,000 stars within hours of launch.
 
@@ -45,11 +45,11 @@ There is no capture command to remember. From the next session on, memory is aut
 
 In a normal working session, tell Harness the rules of the repo. Here it records two project conventions, and Hindsight retains them as durable memory:
 
-![DeepSeek Harness storing two project rules to the repo's Hindsight memory](/img/blog/deepseek-harness-retain.png)
+![DeepSeek Harness storing two project rules to the repo's Hindsight memory](/)
 
 Those retentions land in a Hindsight bank scoped to the repo. You can watch them arrive in the Control Plane, tagged by the harness that produced them:
 
-![The Hindsight Control Plane showing the retained conversation and conventions, tagged harness-dsh](/img/blog/deepseek-harness-memory.png)
+![The Hindsight Control Plane showing the retained conversation and conventions, tagged harness-dsh](/)
 
 Nothing here required a manual export. Harness worked, and the integration captured what mattered in the background.
 
@@ -57,7 +57,7 @@ Nothing here required a manual export. Harness worked, and the integration captu
 
 Start a fresh session later and ask about the project's conventions. Instead of guessing, Harness recalls the rules it was taught, from memory:
 
-![A new DeepSeek Harness session recalling the package-management and PR-title conventions from Hindsight memory](/img/blog/deepseek-harness-recall.png)
+![A new DeepSeek Harness session recalling the package-management and PR-title conventions from Hindsight memory](/)
 
 The package-management rule and the Conventional Commits requirement come back verbatim, because they are stored as reconciled memory rather than left to a context window that resets every session. The learnings from session one become the starting context for session fifty.
 

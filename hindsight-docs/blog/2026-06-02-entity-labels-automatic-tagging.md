@@ -5,11 +5,11 @@ slug: "2026/06/02/entity-labels-automatic-memory-tagging"
 date: 2026-06-02T12:00
 tags: [hindsight, memory, entities, tagging, tutorial, agents]
 description: "Hindsight's entity labels turn free-text memories into structured, filterable classifications — automatically. A controlled vocabulary, four label types, and one tag: true switch that turns labels into filterable tags."
-image: /img/blog/entity-labels-tagging.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Entity Labels for Automatic Memory Tagging in Hindsight](/img/blog/entity-labels-tagging.png)
+![Entity Labels for Automatic Memory Tagging in Hindsight](/)
 
 Hindsight's free-form entity extraction is great for surfacing what's *in* your data — names, places, concepts the model finds on its own. It's less great when you actually want to filter that data later.
 
@@ -228,7 +228,7 @@ A few rules of thumb after watching a bunch of these in production:
 - **Set `tag: true` only on dimensions you'll filter recall by.** Filtering is the payoff; tag noise is the cost.
 - **Lean on `description` fields.** They're injected directly into the LLM prompt and shape extraction quality more than anything else. Describe what each label *means* and when it applies.
 
-One stability note: as of [Hindsight v0.7.0](/blog/2026/05/27/version-0-7-0), user-defined label entities are exempt from fuzzy resolution. `priority:urgent` stays `priority:urgent` forever — it won't get merged into a similar-looking entity by the consolidator. That makes labels safe to depend on as long-lived identifiers across analytics jobs, alert rules, and dashboards.
+One stability note: as of [Hindsight v0.7.0](/), user-defined label entities are exempt from fuzzy resolution. `priority:urgent` stays `priority:urgent` forever — it won't get merged into a similar-looking entity by the consolidator. That makes labels safe to depend on as long-lived identifiers across analytics jobs, alert rules, and dashboards.
 
 ---
 
@@ -342,7 +342,7 @@ Two changes to a bank config, no agent code, persistent classification on every 
 **Further reading:**
 
 - [`entity_labels` reference](https://hindsight.vectorize.io/developer/api/memory-banks#entity-labels) — full schema documentation
-- [Map-Type Entity Labels (v0.6.1)](/blog/2026/05/08/version-0-6-1) — when structured entities shipped
-- [Stable User-Defined Label Entities (v0.7.0)](/blog/2026/05/27/version-0-7-0) — why labels survive consolidation
-- [The Constellation Graph View](/blog/2026/04/16/constellation-view) — see your label entities visualized
+- [Map-Type Entity Labels (v0.6.1)](/) — when structured entities shipped
+- [Stable User-Defined Label Entities (v0.7.0)](/) — why labels survive consolidation
+- [The Constellation Graph View](/) — see your label entities visualized
 - [What Is Agent Memory?](https://vectorize.io/what-is-agent-memory/) — foundational concepts

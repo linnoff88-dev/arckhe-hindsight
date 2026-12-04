@@ -101,7 +101,7 @@ This includes:
 - Knowledge graph
 - Synthesis engine
 
-No external infrastructure needed. This is the same package used in the [OpenAI memory tutorial](/blog/2026/03/05/add-memory-to-openai-application) and the [CrewAI integration](/blog/2026/03/02/crewai), just pointed at a local LLM instead of a cloud API.
+No external infrastructure needed. This is the same package used in the [OpenAI memory tutorial](/) and the [CrewAI integration](/), just pointed at a local LLM instead of a cloud API.
 
 ### Step 3: Start Hindsight with Ollama
 
@@ -181,7 +181,7 @@ for memory in memories.results:
     print(memory.text)
 ```
 
-Recall uses local embeddings by default, so no LLM call is needed for basic semantic search. This makes recall fast even when running Hindsight with Ollama on modest hardware. If you want to connect this to an [MCP-compatible AI client](/blog/2026/03/04/mcp-agent-memory), the recall results work the same way.
+Recall uses local embeddings by default, so no LLM call is needed for basic semantic search. This makes recall fast even when running Hindsight with Ollama on modest hardware. If you want to connect this to an [MCP-compatible AI client](/), the recall results work the same way.
 
 ### Step 6: Reflect (With a Caveat)
 
@@ -324,9 +324,9 @@ For teams that need data privacy, air-gapped deployments, or zero-cost developme
 
 - **Try the full model** -- `gpt-oss:120b` for near o4-mini quality (needs ~80GB RAM / dedicated GPU)
 - **Run Ollama on a GPU server** -- point `LLM_BASE_URL` at a remote machine for faster inference
-- **Add the OpenAI chatbot loop** -- combine this with the [OpenAI memory tutorial](/blog/2026/03/05/add-memory-to-openai-application) for a fully local chatbot
-- **Try MCP integration** -- connect Hindsight to [Claude, Cursor, or VS Code via MCP](/blog/2026/03/04/mcp-agent-memory)
-- **Scale with LiteLLM** -- use [100+ model providers](/blog/2026/03/03/litellm) through a single interface
+- **Add the OpenAI chatbot loop** -- combine this with the [OpenAI memory tutorial](/) for a fully local chatbot
+- **Try MCP integration** -- connect Hindsight to [Claude, Cursor, or VS Code via MCP](/)
+- **Scale with LiteLLM** -- use [100+ model providers](/) through a single interface
 - **Inspect memories in the web UI** -- run the control plane at `localhost:9999` to browse extracted facts
 - **Go to production with cloud** -- switch to `HINDSIGHT_API_LLM_PROVIDER=openai` when ready
 

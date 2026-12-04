@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, shared-memory, guide]
 description: "Why tool-using agents need shared memory when several assistants, editors, or surfaces should build on the same durable context together well."
-image: /img/guides/guide-why-tool-using-agents-need-shared-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Why Tool-Using Agents Need Shared Memory](/img/guides/guide-why-tool-using-agents-need-shared-memory.png)
+![Why Tool-Using Agents Need Shared Memory](/)
 
 If you are trying to understand **why tool-using agents need shared memory**, start with the workflow instead of the buzzwords. Once work spans more than one tool, private memory inside each surface stops being enough. Each tool becomes another silo, and the user ends up stitching continuity together by hand. Shared memory changes that. It gives the workflow a common layer for facts, preferences, and prior decisions so the tools can compound instead of competing. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

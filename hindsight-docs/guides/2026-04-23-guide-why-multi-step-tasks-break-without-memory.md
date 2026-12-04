@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, tasks, memory, guide]
 description: "Why multi-step tasks break without memory, especially when agents need to preserve goals, intermediate results, and prior decisions accurately."
-image: /img/guides/guide-why-multi-step-tasks-break-without-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Why Multi-Step Tasks Break Without Memory](/img/guides/guide-why-multi-step-tasks-break-without-memory.png)
+![Why Multi-Step Tasks Break Without Memory](/)
 
 If you are trying to understand **why multi-step tasks break without memory**, start with the workflow instead of the buzzwords. Multi-step tasks expose weak memory faster than almost anything else. The agent has to preserve goals, keep track of intermediate outputs, and remember why earlier choices were made. If that state is not retained well, the system can still look capable in individual turns while failing the overall task. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

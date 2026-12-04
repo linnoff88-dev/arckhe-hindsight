@@ -4,11 +4,11 @@ authors: [hindsight]
 date: 2026-03-29T12:00
 tags: [hindsight-cloud, release, billing, organizations]
 description: "Hindsight Cloud now supports multiple organizations per account and direct credit transfers between orgs — both available today."
-image: /img/blog/hindsight-cloud-multi-org.png
+image: /
 hide_table_of_contents: true
 ---
 
-![What's New in Hindsight Cloud: Multi-Org Support and Credit Transfers](/img/blog/hindsight-cloud-multi-org.png)
+![What's New in Hindsight Cloud: Multi-Org Support and Credit Transfers](/)
 
 Two new features are live in [Hindsight Cloud](https://ui.hindsight.vectorize.io): multiple organizations per account and credit transfers between organizations you own.
 

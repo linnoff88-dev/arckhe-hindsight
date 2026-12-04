@@ -6,7 +6,7 @@ description: "Add persistent memory to Microsoft Agent Framework agents with Hin
 
 # Microsoft Agent Framework
 
-[View Changelog →](/changelog/integrations/agent-framework)
+[View Changelog →](/)
 
 Persistent memory for [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) — the successor to Semantic Kernel — using [Hindsight](https://vectorize.io/hindsight). The integration plugs in as a **context provider**, so every agent run automatically recalls relevant memories into the agent's context and retains the conversation afterward. No MCP, and no tools the model has to remember to call.
 

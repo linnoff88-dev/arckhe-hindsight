@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [deployment, hardware, memory, guide]
 description: "Size Hindsight deployments with the new memory footprint guidance for full and slim images, workers, the control plane, and PostgreSQL capacity planning."
-image: /img/guides/guide-size-hindsight-memory-footprint-for-deployments.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Size Hindsight Memory Footprint for Real Deployments](/img/guides/guide-size-hindsight-memory-footprint-for-deployments.png)
+![Size Hindsight Memory Footprint for Real Deployments](/)
 
 If you are trying to **size Hindsight's memory footprint for deployments**, the docs are much better now because the installation guide finally spells out realistic RAM ranges by component. That is useful because the right box size depends less on hype and more on one simple question: are you running the full image with local models, or the slim image with external providers? Keep [the installation guide](https://hindsight.vectorize.io/sdks/developer/installation), [the configuration guide](https://hindsight.vectorize.io/sdks/developer/configuration), [the services guide](https://hindsight.vectorize.io/sdks/developer/services), and [the quickstart guide](https://hindsight.vectorize.io/sdks/developer/quickstart) open while you plan.
 

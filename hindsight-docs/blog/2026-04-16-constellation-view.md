@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-16
 tags: [hindsight, control-plane, memory, visualization, release]
 description: "Constellation View and the Entity Co-occurrence Graph let you inspect the structure of a Hindsight bank as an interactive graph — debug memory quality, spot noisy hubs, and explain agent recall visually."
-image: /img/blog/constellation-view.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Constellation View — interactive memory graph in the Hindsight control plane](/img/blog/constellation-view.png)
+![Constellation View — interactive memory graph in the Hindsight control plane](/)
 
 When agent memory works, it feels obvious. The model remembers the right thing, surfaces the right context, and behaves like it has actually learned something.
 
@@ -76,7 +76,7 @@ That stable layout is a bigger deal than it sounds. If the graph reflows randoml
 
 ### Entity Co-occurrence Graph (0.5.2)
 
-![Entity Co-occurrence Graph in the Hindsight control plane](/img/blog/hindsight-0-5-2-entity-graph.png)
+![Entity Co-occurrence Graph in the Hindsight control plane](/)
 
 The Entity Co-occurrence Graph, added in Hindsight 0.5.2, complements Constellation View with a different lens: which entities appear together across the memories in a bank.
 
@@ -191,8 +191,8 @@ The key idea is simple: **memory quality is easier to improve when you can see t
 
 ## Next Steps
 
-- See what else shipped in [Hindsight 0.5.0](/blog/2026/04/07/version-0-5-0) and [0.5.2](/blog/2026/04/15/version-0-5-2)
-- Browse the [developer quickstart](/developer/api/quickstart) to get a Hindsight server running
-- Explore [bank templates](/templates) to standardize your retain configuration across deployments
+- See what else shipped in [Hindsight 0.5.0](/) and [0.5.2](/)
+- Browse the [developer quickstart](/) to get a Hindsight server running
+- Explore [bank templates](/) to standardize your retain configuration across deployments
 - Read the [cookbook](/cookbook) for memory patterns across agent frameworks
 - [Sign up for Hindsight Cloud](https://ui.hindsight.vectorize.io) to use the Control Plane without running local infrastructure

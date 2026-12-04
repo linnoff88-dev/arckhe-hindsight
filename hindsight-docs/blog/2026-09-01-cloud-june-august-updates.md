@@ -5,11 +5,11 @@ slug: "2026/09/01/hindsight-cloud-june-august-updates"
 date: 2026-09-01T12:00
 tags: [hindsight-cloud, release, knowledge-pages, mental-models, ui, enterprise, sso, mfa, security]
 description: "Three months of Hindsight Cloud: a client-managed knowledge base, scheduled mental model refreshes, a rebuilt console, plus enterprise SSO, MFA enforcement, audit logging, and Memory Defense."
-image: /img/blog/hindsight-cloud-june-august-updates.png
+image: /
 hide_table_of_contents: true
 ---
 
-![What's New in Hindsight Cloud: June to August updates across the knowledge base, mental models, single sign-on, MFA, audit logging, and Memory Defense](/img/blog/hindsight-cloud-june-august-updates.png)
+![What's New in Hindsight Cloud: June to August updates across the knowledge base, mental models, single sign-on, MFA, audit logging, and Memory Defense](/)
 
 It's been three months since the last Cloud roundup, and rather more than three months' worth of work has landed. The last update went out when 0.6.2 was current, so this one covers thirteen releases: **v0.7.0 through v0.9.2**.
 
@@ -33,7 +33,7 @@ There's also a substantial run of **Enterprise** work in this window: single sig
 
 The biggest addition is the **knowledge base**: a set of client-managed pages that live alongside your memories and are organized in a folder hierarchy you control.
 
-![The knowledge base tree in the Hindsight control plane](/img/blog/knowledge-pages-tree.png)
+![The knowledge base tree in the Hindsight control plane](/)
 
 The mental shift is worth stating up front. A knowledge page **is** a mental model, with a simplified, document-shaped configuration wrapped around it. So a page isn't a static file you maintain by hand. It's a standing answer, rebuilt in the background from the memories underneath it, that your application reads instead of paying for synthesis on the request path.
 
@@ -45,15 +45,15 @@ What you get in the console:
 - **Refresh triggers visible on the tree**, so you can see how each page stays current without opening it.
 - **Per-scope staleness** — a page reports whether *its own* scope has new material, instead of inheriting a single bank-wide watermark that marked everything stale at once.
 
-![Editing a knowledge page in the console](/img/blog/knowledge-pages-edit.png)
+![Editing a knowledge page in the console](/)
 
 Two things extend it beyond the console. `hindsight fs` projects the knowledge base onto your filesystem, so pages can be mirrored locally and managed from the CLI. And knowledge-base CRUD is now exposed as **native MCP tools**, which means an agent connected to Cloud can create, read, update, and search its own knowledge base rather than only reading from it.
 
-We went deeper on both elsewhere: [knowledge pages for coding agents](/blog/2026/08/13/knowledge-pages-coding-agents) and [managing a knowledge base over MCP](/blog/2026/08/26/knowledge-base-mcp-tools).
+We went deeper on both elsewhere: [knowledge pages for coding agents](/) and [managing a knowledge base over MCP](/).
 
 ## Mental models on a schedule
 
-[Mental models](/blog/2026/06/05/mental-models-deep-dive) gained a third way to refresh. Alongside the existing manual and refresh-on-new-memories paths, a model can now refresh **on a cron schedule**.
+[Mental models](/) gained a third way to refresh. Alongside the existing manual and refresh-on-new-memories paths, a model can now refresh **on a cron schedule**.
 
 The console presents this as a single **Refresh trigger** choice with three options: *Manual*, *On new memories*, or *On a schedule*. The cron field appears only when you pick the third. Schedules are standard 5-field UTC cron expressions, validated as you type, and the two automatic modes are mutually exclusive by design.
 
@@ -83,7 +83,7 @@ Two smaller details worth calling out, because they're the kind of thing that qu
 
 The Constellation view, introduced in the last update, picked up two upgrades.
 
-![The Constellation view: memories and entities as an interactive graph](/img/blog/constellation-view.png)
+![The Constellation view: memories and entities as an interactive graph](/)
 
 - **Animation and inline detail** — the graph animates, and clicking a memory opens its details instead of navigating away.
 - **Fullscreen** — the graph takes over the viewport, with scroll to zoom, drag to pan, and hover to explore entity connections.

@@ -5,15 +5,15 @@ slug: "2026/06/17/freshness-aware-memory"
 date: 2026-06-17T12:00
 tags: [hindsight, memory, observations, mental-models, reflect, consolidation, deep-dive]
 description: "Hindsight's consolidated memory (observations and mental models) is derived from raw facts, so it can lag behind new writes. Instead of silently serving a stale snapshot, Hindsight flags how far behind each layer is, and the reflect agent verifies against raw facts before trusting it."
-image: /img/blog/freshness-aware-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Staleness-Aware Memory in Hindsight](/img/blog/freshness-aware-memory.png)
+![Staleness-Aware Memory in Hindsight](/)
 
 Most agent memory has a silent failure mode: it serves whatever it has and never tells you whether that's current. The retrieval layer returns the closest match by similarity and stays quiet about whether the match still reflects reality. For a demo that's fine. In production, an agent that confidently answers from a stale snapshot isn't remembering, it's guessing with conviction.
 
-Hindsight has a specific reason this risk is real, and a specific mechanism to handle it. Its fast, high-level memory is **derived** memory: observations and mental models are consolidated from raw facts in the background. Derived data can lag the source. So rather than pretend the consolidated layer is always current, Hindsight measures how far behind it is and lets the [reflect](/developer/reflect) agent decide when to verify against ground truth.
+Hindsight has a specific reason this risk is real, and a specific mechanism to handle it. Its fast, high-level memory is **derived** memory: observations and mental models are consolidated from raw facts in the background. Derived data can lag the source. So rather than pretend the consolidated layer is always current, Hindsight measures how far behind it is and lets the [reflect](/) agent decide when to verify against ground truth.
 
 ## TL;DR
 
@@ -37,9 +37,9 @@ This isn't a bug, it's the cost of having a fast, synthesized layer at all. The 
 
 Hindsight's reflect agent works through a hierarchy, cheapest and most-synthesized first:
 
-1. **[Mental models](/developer/api/mental-models)**: curated, high-level summaries.
-2. **[Observations](/developer/observations)**: consolidated beliefs grounded in evidence.
-3. **[Raw facts](/developer/api/recall)**: ground truth, retrieved with `recall()`.
+1. **[Mental models](/)**: curated, high-level summaries.
+2. **[Observations](/)**: consolidated beliefs grounded in evidence.
+3. **[Raw facts](/)**: ground truth, retrieved with `recall()`.
 
 When the agent reads either of the derived layers, the result carries an `is_stale` flag. The two layers compute it differently, because "behind" means something slightly different for each.
 
@@ -97,8 +97,8 @@ It complements how Hindsight handles contradictions during [consolidation](https
 
 ## Next Steps
 
-- **Observations:** [How consolidation works](/developer/observations)
-- **Reflect:** [The agentic retrieval loop](/developer/reflect)
-- **Recall:** [Retrieving raw facts](/developer/api/recall)
+- **Observations:** [How consolidation works](/)
+- **Reflect:** [The agentic retrieval loop](/)
+- **Recall:** [Retrieving raw facts](/)
 - **Related reading:** [The Consolidation Problem in Agent Memory](https://hindsight.vectorize.io/blog/2026/05/21/agent-memory-consolidation)
 - **Try it:** [Hindsight Cloud](https://ui.hindsight.vectorize.io) or [self-host with one Docker command](https://hindsight.vectorize.io/developer/installation)

@@ -8,7 +8,7 @@ description: "Add long-term memory to Strands Agents SDK agents with Hindsight. 
 
 Persistent memory tools for [Strands Agents SDK](https://github.com/strands-agents/sdk-python) agents via Hindsight. Give your agents long-term memory with retain, recall, and reflect — using Strands' native `@tool` pattern.
 
-[View Changelog →](/changelog/integrations/strands)
+[View Changelog →](/)
 
 ## Features
 
@@ -61,7 +61,7 @@ tools = create_hindsight_tools(
 )
 ```
 
-See the [installation guide](/developer/installation) for self-hosting setup.
+See the [installation guide](/) for self-hosting setup.
 
 ## With Memory Instructions
 

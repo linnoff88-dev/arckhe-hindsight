@@ -4,11 +4,11 @@ description: "Run Claude Code on Telegram and connect it to Hindsight, so the ag
 authors: [fabioscarsi, nicoloboschi]
 date: 2026-03-23T12:00
 tags: [claude-code, telegram, hindsight, memory, mcp, agents, tutorial]
-image: /img/blog/claude-code-telegram.png
+image: /
 hide\_table\_of\_contents: true
 ---
 
-![OpenClaude: Build a Claude Code Agent with Long-Term Memory — and Take It Everywhere](/img/blog/claude-code-telegram.png)
+![OpenClaude: Build a Claude Code Agent with Long-Term Memory — and Take It Everywhere](/)
 
 Anthropic just launched **Channels** for Claude Code: Claude Code sessions connected to messaging platforms. This means Claude Code can now operate as a fully autonomous agent, reachable also from your phone, always running against your codebase (and not just it).
 

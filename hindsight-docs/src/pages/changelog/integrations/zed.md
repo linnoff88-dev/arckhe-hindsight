@@ -8,7 +8,7 @@ Changelog for [`hindsight-zed`](https://pypi.org/project/hindsight-zed/).
 
 For the source code, see [`hindsight-integrations/zed`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/zed).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.2.0](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/zed/v0.2.0)
 

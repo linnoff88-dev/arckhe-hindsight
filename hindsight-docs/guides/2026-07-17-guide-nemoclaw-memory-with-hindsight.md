@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, nemoclaw, agents, memory]
 description: "Add NemoClaw memory with Hindsight using the hindsight-nemoclaw setup command, so sandboxed OpenClaw agents recall past sessions and retain new conversations without code changes."
-image: /img/guides/guide-nemoclaw-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add NemoClaw Memory with Hindsight](/img/guides/guide-nemoclaw-memory-with-hindsight.svg)
+![Guide: Add NemoClaw Memory with Hindsight](/)
 
 If you want **NemoClaw memory with Hindsight**, the cleanest setup is the `hindsight-nemoclaw` command. NemoClaw runs OpenClaw inside an OpenShell sandbox with strict network egress policies, and this package automates the full setup in one command: it installs the `hindsight-openclaw` plugin, configures external API mode, merges the Hindsight egress rule into your sandbox policy, and restarts the gateway. No code changes required.
 

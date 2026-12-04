@@ -8,7 +8,7 @@ Changelog for [`@vectorize-io/hindsight-paperclip`](https://www.npmjs.com/packag
 
 For the source code, see [`hindsight-integrations/paperclip`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/paperclip).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.4.2](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/paperclip/v0.4.2)
 

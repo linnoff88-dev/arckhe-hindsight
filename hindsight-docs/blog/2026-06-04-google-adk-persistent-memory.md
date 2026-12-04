@@ -5,11 +5,11 @@ slug: "2026/06/04/google-adk-persistent-memory"
 date: 2026-06-04T12:00
 tags: [integrations, google, adk, agents, memory, gemini, tutorial, hindsight]
 description: "Add persistent long-term memory to Google ADK agents with Hindsight. Drop-in BaseMemoryService for automatic retain on session end and recall on search_memory — plus explicit retain/recall/reflect tools when you want them."
-image: /img/blog/google-adk-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Long-Term Memory for Google ADK Agents with Hindsight](/img/blog/google-adk-persistent-memory.png)
+![Long-Term Memory for Google ADK Agents with Hindsight](/)
 
 [Google's Agent Development Kit](https://adk.dev/) gives you a clean abstraction for building Gemini-powered agents — sessions, runners, tools, plugins, multi-agent composition. It has a memory interface too: `BaseMemoryService`, the contract any persistent-memory backend can implement. What it doesn't ship is a memory backend. That's left to you.
 
@@ -310,5 +310,5 @@ No retrieval code to write, no vector store to manage, no schema to design up fr
 
 - [What Is Agent Memory?](https://vectorize.io/what-is-agent-memory/) — foundational concepts
 - [Hindsight Google ADK Integration docs](https://hindsight.vectorize.io/integrations/google-adk) — full configuration reference
-- [Multi-Turn Agent Memory with AWS AgentCore](/blog/2026/05/01/agentcore-persistent-memory) — comparable runtime-adapter pattern
+- [Multi-Turn Agent Memory with AWS AgentCore](/) — comparable runtime-adapter pattern
 - [Best AI Agent Memory Systems in 2026](https://vectorize.io/articles/best-ai-agent-memory-systems/) — full landscape comparison

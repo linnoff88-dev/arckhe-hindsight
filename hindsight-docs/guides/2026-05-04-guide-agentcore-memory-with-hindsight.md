@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-04T15:00:00Z
 tags: [how-to, agentcore, bedrock, memory]
 description: "Add AgentCore Runtime memory with Hindsight using the runtime adapter, stable user bank IDs, and recall plus retain hooks across session churn."
-image: /img/guides/guide-agentcore-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add AgentCore Runtime Memory with Hindsight](/img/guides/guide-agentcore-memory-with-hindsight.png)
+![Guide: Add AgentCore Runtime Memory with Hindsight](/)
 
 If you want **AgentCore Runtime memory with Hindsight**, the cleanest pattern is to wrap your Bedrock AgentCore handler with `HindsightRuntimeAdapter` and key memory to a stable user identity instead of the ephemeral runtime session ID. That gives AgentCore durable memory across session churn, which is the main gap teams hit when they move from demos to real user traffic.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-16
 tags: [how-to, contextforge, mcp, memory]
 description: "Set up ContextForge memory with Hindsight so every client behind the gateway can use retain, recall, and reflect through one unified MCP endpoint."
-image: /img/blog/guide-contextforge-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Set Up ContextForge Memory with Hindsight](/img/blog/guide-contextforge-memory-with-hindsight.png)
+![Guide: Set Up ContextForge Memory with Hindsight](/)
 
 If you want **ContextForge memory with Hindsight**, the core idea is simple: register Hindsight as an MCP backend inside ContextForge, then let your AI tools connect to ContextForge instead of talking to Hindsight directly. That gives you one gateway, one authentication layer, and one place to expose long-term memory to every compatible client.
 

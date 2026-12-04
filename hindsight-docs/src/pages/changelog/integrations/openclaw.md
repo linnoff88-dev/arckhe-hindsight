@@ -6,7 +6,7 @@ import PageHero from '@site/src/components/PageHero';
 
 <PageHero title="OpenClaw Changelog" subtitle="@vectorize-io/hindsight-openclaw — Hindsight memory plugin for OpenClaw." />
 
-[← OpenClaw integration](/sdks/integrations/openclaw)
+[← OpenClaw integration](/)
 
 ## [1.0.0](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/openclaw/v1.0.0)
 

@@ -279,7 +279,7 @@ Set `HINDSIGHT_API_WORKER_ID` to a stable value so worker identity survives rest
 - **Kubernetes (Helm)**: the chart's StatefulSet uses the pod name automatically — no extra config needed
 - **Bare metal / pip**: pass `--worker-id <name>` or set the env var per process
 
-See [Installation - Docker](./installation#docker) and [Configuration - Distributed Workers](./configuration#distributed-workers).
+See [Installation - Docker](https://linnoff88-dev.github.io/arckhe-hindsight/) and [Configuration - Distributed Workers](https://linnoff88-dev.github.io/arckhe-hindsight/).
 
 ---
 

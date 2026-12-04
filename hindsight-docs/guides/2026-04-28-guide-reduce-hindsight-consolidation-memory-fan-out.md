@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [consolidation, memory, operations, guide]
 description: "Reduce Hindsight consolidation memory fan-out by tuning recall budget, source fact limits, and FlashRank memory settings on large banks in production."
-image: /img/guides/guide-reduce-hindsight-consolidation-memory-fan-out.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Reduce Hindsight Consolidation Memory Fan-Out Safely](/img/guides/guide-reduce-hindsight-consolidation-memory-fan-out.png)
+![Reduce Hindsight Consolidation Memory Fan-Out Safely](/)
 
 If you need to **reduce Hindsight consolidation memory fan out**, the recent defaults are a real improvement. Consolidation used to be able to amplify memory use during internal recall, especially on large banks where source fact hydration and reranker behavior could keep RSS higher than expected. The new defaults make that path much more bounded. Keep [the configuration guide](https://hindsight.vectorize.io/sdks/developer/configuration), [the observations guide](https://hindsight.vectorize.io/sdks/developer/observations), [the installation guide](https://hindsight.vectorize.io/sdks/developer/installation), and [the docs home](https://hindsight.vectorize.io) nearby while you tune it.
 

@@ -5,11 +5,11 @@ slug: "2026/07/16/bank-strategy-agent-memory"
 date: 2026-07-16T12:00
 tags: [hindsight, agent-memory, banks, multi-tenancy, architecture, how-it-works, deep-dive]
 description: "Every Hindsight integration tells you to set a bank_id, but not how to decide what a bank should be. A bank is a recall boundary: how to scope agent memory, and when to reach for tags instead."
-image: /img/blog/bank-strategy-agent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![One bank or many: how to scope agent memory in Hindsight](/img/blog/bank-strategy-agent-memory.png)
+![One bank or many: how to scope agent memory in Hindsight](/)
 
 Every Hindsight integration tells you to set a `bank_id`. Almost none tell you how to decide what a bank should *be*. That decision looks trivial, but it shapes what your agent can actually recall. Scope it too wide and one user's memory bleeds into another's; scope it too narrow and the agent cannot reach the thing it needs, because that thing lives in a different bank it cannot see.
 
@@ -131,6 +131,6 @@ Bank strategy is not a one-way door, but it is not free to reverse either. Becau
 
 ## Further reading
 
-- [Inside retain()](/blog/2026/07/13/inside-retain-agent-memory): what actually gets stored each time you write to a bank.
-- [One memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): pointing multiple agents at one shared bank.
-- [Give every agent you run in Omnigent a persistent memory](/blog/2026/07/14/omnigent-persistent-memory): a bank per agent, with a conversation-scoped fallback.
+- [Inside retain()](/): what actually gets stored each time you write to a bank.
+- [One memory for every AI tool](/): pointing multiple agents at one shared bank.
+- [Give every agent you run in Omnigent a persistent memory](/): a bank per agent, with a conversation-scoped fallback.

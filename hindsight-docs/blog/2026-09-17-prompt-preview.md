@@ -5,11 +5,11 @@ slug: "2026/09/17/prompt-preview"
 date: 2026-09-17T14:00
 tags: [hindsight, agent-memory, prompts, observability, retain, reflect, release]
 description: "You configured a mission, a disposition and three strategies. What did the model actually receive? Hindsight 0.10.0 will show you, without spending a token."
-image: /img/blog/prompt-preview.png
+image: /
 hide_table_of_contents: true
 ---
 
-![See the exact prompt an operation would send, split into the settings that produced it](/img/blog/prompt-preview.png)
+![See the exact prompt an operation would send, split into the settings that produced it](/)
 
 You write a mission for your memory bank. Something like "focus on billing decisions and who approved them." You save it, and the extraction gets better, or it doesn't.
 

@@ -316,5 +316,5 @@ And because Hindsight is open source and local-first (or Cloud, if you prefer), 
 - Tune recall with `recallBudget`, `recallMaxTokens`, and `recallContextTurns` to find the right balance for your use case.
 - Adjust `dynamicBankGranularity` if you want memories shared across channels or isolated per provider.
 - Browse the [Hindsight source on GitHub](https://github.com/vectorize-io/hindsight) to understand the extraction pipeline.
-- Read the [full integration docs](/sdks/integrations/openclaw) for the complete configuration reference.
+- Read the [full integration docs](/) for the complete configuration reference.
 - If you're running multiple OpenClaw instances, try Cloud or External API mode for shared memory.

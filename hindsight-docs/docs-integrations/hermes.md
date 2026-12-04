@@ -9,14 +9,14 @@ description: "Add long-term memory to Hermes Agent with Hindsight. Install from 
 
 :::tip
 Using the **Hermes desktop app**? You can select and configure Hindsight entirely in Settings — no
-terminal required. See [Hermes Desktop](/sdks/integrations/hermes-desktop).
+terminal required. See [Hermes Desktop](/).
 :::
 
 :::warning Deprecated: the standalone `hindsight-hermes` plugin
 The old **`hindsight-hermes`** pip plugin (installed into the Hermes virtual environment and
 registered through the `hermes_agent.plugins` entry point) is **deprecated** — on current Hermes
 builds its tools fail with `{"error": "Timeout context manager should be used inside a task"}`.
-Follow [Migrate hindsight-hermes to Native Hermes Memory](/guides/2026/04/14/guide-migrate-hindsight-hermes-to-native-hermes-memory)
+Follow [Migrate hindsight-hermes to Native Hermes Memory](/)
 to switch over while keeping the same memory bank.
 :::
 
@@ -28,7 +28,7 @@ moved every memory provider out of the core tree, so it is now maintained by the
 [vectorize-io/hindsight](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/hermes)
 and the catalog pins it from there.
 
-[View Changelog →](/changelog/integrations/hermes)
+[View Changelog →](/)
 
 ## Install
 
@@ -288,7 +288,7 @@ The lookup stops at the repository root. Only `bank_id` is read.
 >
 > Previously recall returned all three fact types. It now returns only observations.
 >
-> Per [Hindsight's docs](/developer/observations), observations are the **consolidated** knowledge layer Hindsight builds on top of raw facts: deduplicated beliefs grounded in evidence, refined as new facts arrive, with proof counts and freshness signals. Raw `world` / `experience` facts are the individual supporting evidence that feeds them. For per-turn context injection, observations are denser per token and avoid feeding the model multiple raw facts that one observation already summarizes.
+> Per [Hindsight's docs](/), observations are the **consolidated** knowledge layer Hindsight builds on top of raw facts: deduplicated beliefs grounded in evidence, refined as new facts arrive, with proof counts and freshness signals. Raw `world` / `experience` facts are the individual supporting evidence that feeds them. For per-turn context injection, observations are denser per token and avoid feeding the model multiple raw facts that one observation already summarizes.
 >
 > Restore the broad recall with `"recall_types": "observation,world,experience"` (string or JSON list) in `~/.hermes/arckhe-hindsight/config.json`. This applies to **both** auto-recall and the `hindsight_recall` tool — both read the same `recall_types` setting (the tool schema has no per-call `types` argument), so narrowing the default narrows both paths.
 

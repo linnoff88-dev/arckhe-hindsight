@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, context, memory, guide]
 description: "Context windows are not memory. Learn why bigger prompts help only temporarily, and what real persistent memory adds for reliable agents over time."
-image: /img/guides/guide-context-windows-are-not-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Context Windows Are Not Memory](/img/guides/guide-context-windows-are-not-memory.png)
+![Context Windows Are Not Memory](/)
 
 If you are trying to understand **context windows are not memory**, start with the workflow instead of the buzzwords. A context window tells you how much text a model can attend to in one call. It does not tell you what should persist, what should be retrieved later, or how continuity should work across sessions. That is why context windows and memory solve different problems. One is a short-term budget. The other is an architecture for retaining and recovering useful knowledge over time. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

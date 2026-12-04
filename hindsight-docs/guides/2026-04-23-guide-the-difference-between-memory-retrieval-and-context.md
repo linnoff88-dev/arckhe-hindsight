@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, retrieval, guide]
 description: "Understand the difference between memory, retrieval, and context so you can design agent systems with clearer responsibilities and fewer blind spots."
-image: /img/guides/guide-the-difference-between-memory-retrieval-and-context.png
+image: /
 hide_table_of_contents: true
 ---
 
-![The Difference Between Memory, Retrieval, and Context](/img/guides/guide-the-difference-between-memory-retrieval-and-context.png)
+![The Difference Between Memory, Retrieval, and Context](/)
 
 If you are trying to understand **the difference between memory, retrieval, and context**, start with the workflow instead of the buzzwords. Memory, retrieval, and context are related, but they are not interchangeable. Mixing them together makes agent architectures harder to explain and harder to debug. A simple distinction helps. Memory is what persists. Retrieval is how you look inside it. Context is what the model sees right now. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

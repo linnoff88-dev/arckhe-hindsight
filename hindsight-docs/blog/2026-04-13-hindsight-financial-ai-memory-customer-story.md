@@ -4,11 +4,11 @@ authors: [mingfang, benfrank241]
 date: 2026-04-13T09:00
 tags: [hindsight, self-hosted, finance, customer-story, memory, agents, multi-user, tutorial]
 description: "A fintech co-founder shares how he integrated Hindsight into a financial AI system from the start, using self-hosted deployment and tag-based isolation for multi-user memory."
-image: /img/blog/hindsight-financial-ai-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![How I Built Multi-User AI Memory into a Financial Product from Day One](/img/blog/hindsight-financial-ai-memory.png)
+![How I Built Multi-User AI Memory into a Financial Product from Day One](/)
 
 I'm a co-founder building an AI-powered financial asset management system. Memory was not something I could add later; it had to be part of the design from the beginning.
 
@@ -18,7 +18,7 @@ I started integrating Hindsight last December, before we had real users. Here is
 
 ## Why I Self-Host
 
-In the financial market, data privacy is a compliance requirement, not a preference. My users' portfolio data, preferences, and conversation history cannot sit on infrastructure I do not control. So I self-host Hindsight using [the local deployment path](/developer/api/quickstart). Same API, same retrieval quality, everything stays in my environment.
+In the financial market, data privacy is a compliance requirement, not a preference. My users' portfolio data, preferences, and conversation history cannot sit on infrastructure I do not control. So I self-host Hindsight using [the local deployment path](/). Same API, same retrieval quality, everything stays in my environment.
 
 The self-hosting path is well-documented and the API is identical, so nothing I describe below is specific to it. If you are not in a regulated industry, [Hindsight Cloud](https://ui.hindsight.vectorize.io) is the easier starting point, you get everything I describe here with zero infrastructure to manage.
 
@@ -57,7 +57,7 @@ By starting in December, the system has been accumulating context for months. Th
 
 Two things are on my roadmap.
 
-**Document integration.** I started with Hindsight's built-in [retain file](/developer/api/retain) feature but found it too limited for what I need. My plan is to build a more capable ingestion pipeline using [Kreuzberg](https://github.com/jinaai/kreuzberg) for document parsing. Financial products deal with a lot of documents, filings, reports, disclosures, and getting those into the memory system properly is a different problem from conversation retention.
+**Document integration.** I started with Hindsight's built-in [retain file](/) feature but found it too limited for what I need. My plan is to build a more capable ingestion pipeline using [Kreuzberg](https://github.com/jinaai/kreuzberg) for document parsing. Financial products deal with a lot of documents, filings, reports, disclosures, and getting those into the memory system properly is a different problem from conversation retention.
 
 **Structured data.** Longer term, I want to explore whether Hindsight can work with structured data from a database. Positions, transactions, prices, these live in databases, not conversations. I do not know yet what the right pattern is, but I am planning to work through it with the Hindsight team.
 
@@ -70,4 +70,4 @@ If you are building a multi-user AI product and thinking about memory, here is w
 - A git hook retaining codebase knowledge as `shared` is a low-effort way to give your whole team's AI assistant shared context.
 - Start the memory integration early. The value compounds and you cannot recover the gap.
 
-I am still early in exploring what Hindsight can do, I have not touched [mental models](/developer/api/mental-models) yet, but the core pattern has been solid since December.
+I am still early in exploring what Hindsight can do, I have not touched [mental models](/) yet, but the core pattern has been solid since December.

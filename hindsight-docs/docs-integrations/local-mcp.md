@@ -145,11 +145,11 @@ The local server exposes the full tool set (29 tools in multi-bank mode, 26 in s
 | `update_knowledge_node` | Rename/move a node or update a page's options |
 | `delete_knowledge_node` | Delete a folder or page and its subtree |
 
-For detailed parameter documentation, see the [MCP Server reference](/developer/mcp-server#available-tools).
+For detailed parameter documentation, see the [MCP Server reference](/).
 
 ## Environment Variables
 
-All standard [Hindsight configuration variables](/developer/configuration) are supported. Key ones for local use:
+All standard [Hindsight configuration variables](/) are supported. Key ones for local use:
 
 | Variable | Required | Default | Description |
 |----------|----------|---------|-------------|

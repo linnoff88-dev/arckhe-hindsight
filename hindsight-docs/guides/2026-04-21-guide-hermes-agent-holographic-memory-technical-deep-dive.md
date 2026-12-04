@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-21T12:00:00Z
 tags: [hermes, memory, architecture, comparison]
 description: "Hermes agent holographic memory uses HRR algebra, local SQLite, and trust scoring. This deep dive explains the architecture and tradeoffs clearly."
-image: /img/guides/guide-hermes-agent-holographic-memory-technical-deep-dive.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hermes Agent Holographic Memory: A Technical Deep Dive](/img/guides/guide-hermes-agent-holographic-memory-technical-deep-dive.png)
+![Hermes Agent Holographic Memory: A Technical Deep Dive](/)
 
 If you are looking into **Hermes agent holographic memory**, the first thing to know is that Hermes now exposes several external memory providers, and Holographic is the most unusual of the group. Instead of leaning on cloud APIs or a standard vector-database pipeline, it is described in the Hermes memory-provider docs as an HRR-based local memory system with SQLite storage, trust scoring, and very low retrieval latency.
 

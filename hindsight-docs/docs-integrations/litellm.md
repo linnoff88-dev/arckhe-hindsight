@@ -8,7 +8,7 @@ description: "Add persistent memory to any LLM application via LiteLLM and Hinds
 
 Universal LLM memory integration via [LiteLLM](https://github.com/BerriAI/litellm). Add persistent memory to any LLM application with just a few lines of code.
 
-[View Changelog →](/changelog/integrations/litellm)
+[View Changelog →](/)
 
 ## Features
 

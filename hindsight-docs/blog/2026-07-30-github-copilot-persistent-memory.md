@@ -5,11 +5,11 @@ slug: "2026/07/30/github-copilot-persistent-memory"
 date: 2026-07-30T12:00
 tags: [hindsight, github-copilot, copilot-cli, agent-memory, persistent-memory, coding-agent, tutorial]
 description: "GitHub Copilot CLI forgets your project between sessions. Add Hindsight so it recalls past decisions and retains what it learns, automatically via hooks."
-image: /img/blog/github-copilot-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![GitHub Copilot CLI with Hindsight: recall project context on session start, retain the session on exit](/img/blog/github-copilot-persistent-memory.png)
+![GitHub Copilot CLI with Hindsight: recall project context on session start, retain the session on exit](/)
 
 [GitHub Copilot CLI](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli) brings the Copilot agent into your terminal: it plans, edits files, runs commands, and works a task end to end. It is genuinely good at the task in front of it. It is also completely amnesiac between sessions. Close the terminal, come back tomorrow, and it has forgotten that this repo uses `pnpm` not `npm`, the architecture decision you talked through last week, and the approach you already ruled out.
 
@@ -81,7 +81,7 @@ By default everything goes to one bank named `copilot-cli`. If you want memory s
 
 Now each repo gets its own bank, derived from the working directory, so one project's conventions never bleed into another's. The same file controls retain frequency (`retainEveryNTurns`), recall depth (`recallBudget`), and how much memory gets injected (`recallMaxTokens`), and you can install at repo scope with `--scope repo` to share the hook registration with a team. Never commit a token: set `HINDSIGHT_API_TOKEN` per environment instead.
 
-Because the memory lives in a Hindsight bank rather than inside Copilot, it is not locked to one tool. Point another Hindsight integration at the same bank and the context carries over: a decision Copilot CLI retained is available to Cursor, Claude Code, or anything else reading from that bank. If you want the full picture on scoping, we wrote a [field guide on bank strategy](/blog/2026/07/16/bank-strategy-agent-memory).
+Because the memory lives in a Hindsight bank rather than inside Copilot, it is not locked to one tool. Point another Hindsight integration at the same bank and the context carries over: a decision Copilot CLI retained is available to Cursor, Claude Code, or anything else reading from that bank. If you want the full picture on scoping, we wrote a [field guide on bank strategy](/).
 
 ## Verifying it works
 
@@ -107,6 +107,6 @@ If you already use Copilot CLI, the fastest way to feel the difference is to ins
 
 ## Further reading
 
-- [Inside retain()](/blog/2026/07/13/inside-retain-agent-memory): what Hindsight does with each session it stores.
-- [recall vs reflect](/blog/2026/07/24/recall-vs-reflect): the two ways to read memory back.
-- [One memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): why the store lives outside any single agent.
+- [Inside retain()](/): what Hindsight does with each session it stores.
+- [recall vs reflect](/): the two ways to read memory back.
+- [One memory for every AI tool](/): why the store lives outside any single agent.

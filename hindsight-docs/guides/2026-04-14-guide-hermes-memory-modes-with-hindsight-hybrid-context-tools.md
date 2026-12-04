@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-14
 tags: [how-to, hermes, memory, configuration]
 description: "Choose the right Hermes memory mode for Hindsight. Learn when to use hybrid, context, or tools, how to switch modes, and how to verify recall."
-image: /img/blog/guide-hermes-memory-modes-with-hindsight-hybrid-context-tools.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hermes Memory Modes with Hindsight, Hybrid, Context, Tools](/img/blog/guide-hermes-memory-modes-with-hindsight-hybrid-context-tools.png)
+![Hermes Memory Modes with Hindsight, Hybrid, Context, Tools](/)
 
 If you are trying to choose between **Hermes memory modes with Hindsight**, the decision is really about one question: should memory be injected automatically, exposed as tools, or both? Hermes's native Hindsight provider supports three integration modes, `hybrid`, `context`, and `tools`, and each one changes how the model experiences memory during a conversation.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-06-02T15:00:00Z
 tags: [how-to, hermes, windows, troubleshooting]
 description: "Troubleshoot the most common Hermes + Hindsight issues on Windows: encoding, first boot delays, path problems, and local embedded startup confusion."
-image: /img/guides/guide-fix-common-hermes-windows-memory-setup-issues.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Fix Common Hermes Windows Memory Setup Issues](/img/guides/guide-fix-common-hermes-windows-memory-setup-issues.svg)
+![Guide: Fix Common Hermes Windows Memory Setup Issues](/)
 
 Hermes on Windows is real now, but early adopters still run into a familiar class of issues: encoding quirks, first-boot delays, path edge cases, and confusion about what Local Embedded is doing behind the scenes.
 
@@ -109,6 +109,6 @@ Not immediately. Most native Windows issues are fixable without abandoning the s
 
 ## Next Steps
 
-- Read [Hermes Agent on Windows: Set Up Persistent Memory with Hindsight](/blog/2026/06/01/hermes-hindsight-windows-setup)
-- Compare [Hermes on Windows vs WSL2 for Persistent Memory](/guides/2026/06/02/comparison-hermes-on-windows-vs-wsl2-for-persistent-memory)
+- Read [Hermes Agent on Windows: Set Up Persistent Memory with Hindsight](/)
+- Compare [Hermes on Windows vs WSL2 for Persistent Memory](/)
 - Use [Hindsight Cloud](https://hindsight.vectorize.io) if you want the least local setup friction

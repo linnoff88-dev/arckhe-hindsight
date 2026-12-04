@@ -5,11 +5,11 @@ slug: "2026/06/18/microsoft-agent-framework-memory"
 date: 2026-06-18T12:00
 tags: [microsoft-agent-framework, semantic-kernel, memory, persistent-memory, hindsight, agents, tutorial]
 description: "Add persistent long-term memory to Microsoft Agent Framework agents with Hindsight. Plug in one context provider and every run recalls relevant memories and retains the conversation automatically. No MCP, no tools the model has to remember to call."
-image: /img/blog/microsoft-agent-framework-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Persistent Memory for Microsoft Agent Framework with Hindsight](/img/blog/microsoft-agent-framework-memory.png)
+![Persistent Memory for Microsoft Agent Framework with Hindsight](/)
 
 [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) is Microsoft's open-source successor to Semantic Kernel: a framework for building agents that plan, call tools, and hold a conversation. What it doesn't do out of the box is remember anything once a session ends. Start a new run and the agent is back to square one, with no recollection of who the user is or what was decided last time.
 
@@ -158,6 +158,6 @@ You can also call `configure(...)` once to set process-wide defaults instead of 
 ## Next Steps
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
-- **Integration docs:** [Microsoft Agent Framework + Hindsight](/sdks/integrations/agent-framework)
+- **Integration docs:** [Microsoft Agent Framework + Hindsight](/)
 - **Source:** [vectorize-io/arckhe-hindsight/hindsight-integrations/agent-framework](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/agent-framework)
 - **Why hooks beat tools:** [Cline Persistent Memory](https://hindsight.vectorize.io/blog/2026/06/09/cline-persistent-memory)

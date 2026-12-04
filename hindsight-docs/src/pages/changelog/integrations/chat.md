@@ -6,7 +6,7 @@ import PageHero from '@site/src/components/PageHero';
 
 <PageHero title="Vercel Chat SDK Changelog" subtitle="@vectorize-io/hindsight-chat — memory integration for Vercel Chat SDK." />
 
-[← Vercel Chat SDK integration](/sdks/integrations/chat)
+[← Vercel Chat SDK integration](/)
 
 ## [0.4.21](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/chat/v0.4.21)
 

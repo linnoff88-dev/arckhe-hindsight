@@ -5,11 +5,11 @@ slug: "2026/08/20/hindsight-academy"
 date: 2026-08-20T12:00
 tags: [hindsight, academy, agent-memory, learning, tutorial]
 description: "Hindsight Academy is a free, hands-on course that teaches agent memory by doing: from why agents forget to a production deployment, in four courses and about an hour."
-image: /img/blog/hindsight-academy.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hindsight Academy: a free, hands-on path from why agents forget to a production memory-powered agent](/img/blog/hindsight-academy.png)
+![Hindsight Academy: a free, hands-on path from why agents forget to a production memory-powered agent](/)
 
 Agent memory is easy to talk about and genuinely fiddly to wire up. You can read a hundred posts about retain, recall, and reflect and still stall at the first real question: what do I actually run, and in what order? So we built the thing that answers it by doing. Today we're launching **[Hindsight Academy](https://learn.hindsight.vectorize.io)**: a free, hands-on course that takes you from "why does my agent forget" to a production memory-powered agent, one runnable step at a time.
 
@@ -29,7 +29,7 @@ The tagline says the method out loud: **give your agent a memory, by hand.**
 
 The Academy is a path, not a pile of docs. It goes from the concept, to your first working loop, to a production agent, and each course assumes the one before it.
 
-![The Hindsight Academy path: four courses from Agent Memory Explained to Take It to Production](/img/blog/academy-path.png)
+![The Hindsight Academy path: four courses from Agent Memory Explained to Take It to Production](/)
 
 1. **Agent Memory, Explained** (beginner, 3 lessons, ~6 min). Start here. Why your agent forgets, what agent memory actually means, and what you can build once it remembers.
 2. **Give Your Agent Memory** (beginner, 4 lessons, ~16 min). Your first success, in minutes. An interactive quickstart: run Hindsight, store a memory, recall it in a new session, and get a grounded answer with reflect.
@@ -42,7 +42,7 @@ That is the whole arc of shipping agent memory, from the first `retain` call to 
 
 Each lesson is short and built to be *done*. The concepts come with animated explainers that show what is actually happening inside memory, and the practical lessons drop you into live code against a real Hindsight instance. You store a real memory, open a fresh session, and watch recall pull it back.
 
-![A Hindsight Academy lesson, "Why your agent forgets," with an animated explainer of what the agent knew](/img/blog/academy-lesson.png)
+![A Hindsight Academy lesson, "Why your agent forgets," with an animated explainer of what the agent knew](/)
 
 The animation above is from the very first lesson: an agent is told to keep answers short and aim for Friday, and you watch which of those facts survive into the next turn. It is a small, honest demonstration of the problem the rest of the Academy solves.
 
@@ -50,7 +50,7 @@ The animation above is from the very first lesson: an agent is told to keep answ
 
 Because it is a path, the Academy keeps your place. A dashboard shows what you have completed, what is left, and where to pick back up, and each course you finish earns a certificate.
 
-![The Hindsight Academy progress dashboard showing completed courses and earned certificates](/img/blog/academy-progress.png)
+![The Hindsight Academy progress dashboard showing completed courses and earned certificates](/)
 
 It is a small thing, but it turns "I should learn agent memory sometime" into a checklist you can actually finish on a lunch break.
 

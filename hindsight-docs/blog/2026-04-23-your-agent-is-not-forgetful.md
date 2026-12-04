@@ -4,10 +4,10 @@ description: "Why agents seem forgetful, and why memory is different from contex
 authors: [benfrank241]
 date: 2026-04-23
 tags: [memory, agents, hindsight, learning, deep-dive]
-image: /img/blog/your-agent-is-not-forgetful.png
+image: /
 ---
 
-![Your Agent Is Not Forgetful. It Was Never Given a Memory.](/img/blog/your-agent-is-not-forgetful.png)
+![Your Agent Is Not Forgetful. It Was Never Given a Memory.](/)
 
 People often describe AI agents as forgetful. That is not quite right. Most agents were never designed to remember in the first place. Each session starts over. Each new conversation arrives with no durable knowledge of what happened before, what the user prefers, what decisions have already been made, or what context should carry forward.
 

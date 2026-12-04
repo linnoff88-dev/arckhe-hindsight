@@ -5,11 +5,11 @@ slug: "2026/09/16/screenshot-agent-memory"
 date: 2026-09-16T16:00
 tags: [hindsight, agent-memory, multimodal, retain, provenance, vision, release]
 description: "Storing an image is easy. Making a fact cite the screenshot it was read from, without inventing evidence, is the hard part. How attachments work in Hindsight 0.10.0."
-image: /img/blog/screenshot-agent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![A fact recalled from agent memory, shown with the screenshot it was extracted from](/img/blog/screenshot-agent-memory.png)
+![A fact recalled from agent memory, shown with the screenshot it was extracted from](/)
 
 A support thread comes in. Two paragraphs, a screenshot of what the CLI printed, one more sentence. The request ID, the bank ID and the error code exist in exactly one place: inside the image.
 

@@ -8,7 +8,7 @@ Changelog for [`@vectorize-io/hindsight-eve`](https://www.npmjs.com/package/@vec
 
 For the source code, see [`hindsight-integrations/eve`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/eve).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.3.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/eve/v0.3.1)
 

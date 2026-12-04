@@ -149,7 +149,7 @@ failure status.
 - `outcome`: `facts` when the document has memory units after the retain, `no_facts` when it has none
 - `bank_id`: Memory bank identifier
 
-`outcome="no_facts"` is the signal that a document was stored but produced no memories. Those documents are invisible to `recall` and `reflect` until they are [reprocessed](/developer/retain#when-a-mission-excludes-everything-in-a-document) — nothing else reports them, because the retain itself succeeded. A rising share usually means a [retain mission](/developer/retain#steering-extraction-with-a-mission) is excluding more than intended:
+`outcome="no_facts"` is the signal that a document was stored but produced no memories. Those documents are invisible to `recall` and `reflect` until they are [reprocessed](/) — nothing else reports them, because the retain itself succeeded. A rising share usually means a [retain mission](/) is excluding more than intended:
 
 ```promql
 sum(rate(hindsight_retain_documents_total{outcome="no_facts"}[15m]))
@@ -335,7 +335,7 @@ Hindsight supports OpenTelemetry distributed tracing for memory operations and L
 
 ### Configuration
 
-See [Configuration - OpenTelemetry Tracing](./configuration#opentelemetry-tracing) for environment variables.
+See [Configuration - OpenTelemetry Tracing](https://linnoff88-dev.github.io/arckhe-hindsight/) for environment variables.
 
 **Quick Start:**
 ```bash

@@ -8,7 +8,7 @@ Changelog for [`hindsight-smolagents`](https://pypi.org/project/hindsight-smolag
 
 For the source code, see [`hindsight-integrations/smolagents`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/smolagents).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.2](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/smolagents/v0.1.2)
 

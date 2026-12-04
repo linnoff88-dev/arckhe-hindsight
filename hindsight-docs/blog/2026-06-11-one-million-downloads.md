@@ -3,12 +3,12 @@ title: "763,365 Downloads in 30 Days: Hindsight Crosses 1M"
 description: "The hindsight-client package just crossed a million downloads on PyPI — and 763,365 of them, about three-quarters of every install ever, landed in the last 30 days. A quick note on the milestone and what the install curve says."
 slug: "2026/06/11/one-million-downloads"
 date: 2026-06-11T12:00
-image: "/img/blog/hindsight-one-million-downloads.png"
+image: "/"
 tags: [milestone, release]
 hide_table_of_contents: true
 ---
 
-![Hindsight Passes 1,000,000 Downloads](/img/blog/hindsight-one-million-downloads.png)
+![Hindsight Passes 1,000,000 Downloads](/)
 
 Sometime in the last day, the [`hindsight-client`](https://pypi.org/project/hindsight-client/) package crossed **1,000,000 downloads on PyPI** — on its own, not counting the rest of the family.
 
@@ -20,7 +20,7 @@ The first version went up on December 12, 2025. So that's a million installs in 
 
 ## The numbers
 
-Hindsight is the [fastest-growing open-source AI memory project ever](/blog/2026/06/09/fastest-growing-oss-ai-memory), measured by star velocity. Downloads tell the same story from a different angle — these are people actually installing and running it, not just bookmarking the repo.
+Hindsight is the [fastest-growing open-source AI memory project ever](/), measured by star velocity. Downloads tell the same story from a different angle — these are people actually installing and running it, not just bookmarking the repo.
 
 | Package | Registry | Downloads |
 |---|---|---:|

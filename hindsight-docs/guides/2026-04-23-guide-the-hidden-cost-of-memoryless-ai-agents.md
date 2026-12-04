@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, economics, guide]
 description: "The hidden cost of memoryless AI agents includes rework, repeated prompting, weak continuity, and poor handoffs across sessions and tools today."
-image: /img/guides/guide-the-hidden-cost-of-memoryless-ai-agents.png
+image: /
 hide_table_of_contents: true
 ---
 
-![The Hidden Cost of Memoryless AI Agents](/img/guides/guide-the-hidden-cost-of-memoryless-ai-agents.png)
+![The Hidden Cost of Memoryless AI Agents](/)
 
 If you are trying to understand **the hidden cost of memoryless AI agents**, start with the workflow instead of the buzzwords. A memoryless agent can look cheap at first because the architecture is simple. The real cost shows up later in repetition, weak continuity, and work that never compounds. Those costs are easy to miss because they are paid in user time, repeated prompts, debugging cycles, and lower trust rather than one obvious infrastructure bill. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

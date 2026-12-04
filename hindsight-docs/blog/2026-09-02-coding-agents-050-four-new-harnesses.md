@@ -5,11 +5,11 @@ slug: "2026/09/02/coding-agents-050-four-new-harnesses"
 date: 2026-09-02T12:00
 tags: [hindsight, coding-agents, integrations, opencode, qwen-code, deepagents, pi, release]
 description: "Coding Agents 0.5.0 adds pi, Qwen Code, DeepAgents Dcode, and opencode 2, taking the package to 16 agents that all share one memory per repository. Here's how coding agents work, and what changes when they remember."
-image: /img/blog/coding-agents-050-four-harnesses.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Coding Agents 0.5.0 adds four new harnesses: pi, Qwen Code, DeepAgents Dcode, and opencode 2, all sharing one memory](/img/blog/coding-agents-050-four-harnesses.png)
+![Coding Agents 0.5.0 adds four new harnesses: pi, Qwen Code, DeepAgents Dcode, and opencode 2, all sharing one memory](/)
 
 There are a lot of coding agents now, and they're getting genuinely good. Every few weeks another one lands with a real point of view about how an agent should work: how it plans, what it's allowed to touch, whether it runs in your terminal or headless in CI.
 
@@ -78,7 +78,7 @@ An extension entry in `~/.pi/agent/settings.json` plus a companion skill, with n
 
 Qwen Code already has its own project-context convention: it reads `QWEN.md` files from your repo, so it starts with whatever you've written down by hand.
 
-![Qwen Code at startup, reading three QWEN.md files](/img/blog/hindsight-coding-agents-qwen-code.png)
+![Qwen Code at startup, reading three QWEN.md files](/)
 
 Hindsight adds the half you didn't write down. `QWEN.md` holds what someone remembered to document; the memory bank holds what actually happened — the decisions in git history and the conversations that produced them. Hooks land in `~/.qwen/settings.json`, alongside MCP and the companion skill.
 
@@ -86,7 +86,7 @@ Hindsight adds the half you didn't write down. `QWEN.md` holds what someone reme
 
 LangChain's coding agent, and the one with the most opinionated plugin story: it has its own marketplace and plugin manager, and Hindsight installs as a **native Agent Plugin** through it rather than being bolted on. One `plugin.json` contributes the skill, the session lifecycle, and the `hindsight_*` tools together.
 
-![DeepAgents Dcode v0.1.65](/img/blog/hindsight-coding-agents-dcode.png)
+![DeepAgents Dcode v0.1.65](/)
 
 Dcode also runs headless (`dcode -n`), which is where project memory earns its keep: an agent running unattended in CI has nobody to ask, so the context has to already be there.
 
@@ -94,7 +94,7 @@ Dcode also runs headless (`dcode -n`), which is where project memory earns its k
 
 The new opencode, currently in beta, shipping as `opencode2` alongside v1 rather than replacing it. It rewrote its plugin API from the ground up, so it's wired as a harness in its own right.
 
-![opencode running locally](/img/blog/hindsight-coding-agents-opencode.png)
+![opencode running locally](/)
 
 Both versions read the same config file and share a repo's bank, so you can try v2 without cutting yourself off from anything v1 already learned.
 
@@ -106,7 +106,7 @@ One command, and it wires every agent it finds on the machine:
 npx @vectorize-io/hindsight-coding-agents install all
 ```
 
-![hindsight-coding-agents install all, wiring seven detected coding agents in 3.2 seconds](/img/blog/hindsight-coding-agents-install-all.png)
+![hindsight-coding-agents install all, wiring seven detected coding agents in 3.2 seconds](/)
 
 That output is worth a closer look, because it shows how little these hosts have in common. Seven agents, and **no two are wired the same way**: hooks merged into a JSON settings file, an extension registered, an MCP server added under user scope, a plugin patched into a YAML profile that applies to every profile on the machine.
 
@@ -142,5 +142,5 @@ npm install -g @vectorize-io/hindsight-coding-agents@latest
 ## Learn more
 
 - [Coding Agents changelog](https://hindsight.vectorize.io/changelog/integrations/coding-agents) — every release in full
-- [Knowledge Pages for Coding Agents](/blog/2026/08/13/knowledge-pages-coding-agents) — the curated layer these agents read first
-- [One Bank or Many? A Field Guide to Structuring Agent Memory](/blog/2026/07/16/bank-strategy-agent-memory) — how memory is scoped across repos and agents
+- [Knowledge Pages for Coding Agents](/) — the curated layer these agents read first
+- [One Bank or Many? A Field Guide to Structuring Agent Memory](/) — how memory is scoped across repos and agents

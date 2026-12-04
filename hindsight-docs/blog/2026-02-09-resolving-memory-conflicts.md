@@ -3,7 +3,7 @@ title: How We Solved Memory Conflicts in Hindsight
 description: Learn how Hindsight handles contradictory information by tracking temporal evolution and preserving history in its memory consolidation system.
 authors: [chrislatimer]
 
-image: /img/blog/2026-02-09/consolidation-pipeline.png
+image: /
 date: 2026-02-09T12:00
 hide_table_of_contents: true
 tags: [deep-dive]
@@ -25,7 +25,7 @@ Early on, we made a distinction that shaped the way we store and receive memorie
 
 Our consolidation pipeline runs as a background job after new memories are retained, transforming ephemeral facts into lasting knowledge. The key insight is that we don't just store the latest information, we track how knowledge evolves.
 
-![Consolidation Pipeline](/img/blog/2026-02-09/consolidation-pipeline.png)
+![Consolidation Pipeline](/)
 
 ## **Finding Related Information**
 
@@ -71,7 +71,7 @@ Consider how this handles an evolving business relationship. An agent learns the
 3. April: "Acme Corp signed a $50K annual contract"  
 4. September: "Acme Corp upgraded to the $150K tier after expanding to 3 regions"
 
-![Consolidation Pipeline](/img/blog/2026-02-09/preserved-history.png)
+![Consolidation Pipeline](/)
 
 A naive system might just keep the latest fact: "Acme Corp is on a $150K contract." Useful, but you've lost the relationship arc.
 
@@ -106,7 +106,7 @@ history.append({
 
 This audit trail lets the system explain how knowledge evolved, trace back to source facts that caused updates, and provide reasoning for why information changed. When an agent says "Acme Corp is a $150K customer," it can also explain how it knows that and what changed along the way.
 
-![Consolidation Pipeline](/img/blog/2026-02-09/merge-strategies.png)
+![Consolidation Pipeline](/)
 
 ## **Security at the Boundary**
 

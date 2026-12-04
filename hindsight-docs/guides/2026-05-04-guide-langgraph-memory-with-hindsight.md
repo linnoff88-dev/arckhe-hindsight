@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-04T15:00:00Z
 tags: [how-to, langgraph, langchain, memory]
 description: "Add LangGraph persistent memory with Hindsight using tools, recall and retain nodes, or the BaseStore adapter so agents remember users across runs."
-image: /img/guides/guide-langgraph-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add LangGraph Persistent Memory with Hindsight](/img/guides/guide-langgraph-memory-with-hindsight.png)
+![Guide: Add LangGraph Persistent Memory with Hindsight](/)
 
 If you want **LangGraph persistent memory with Hindsight**, the cleanest setup is to add Hindsight tools or memory nodes to your graph and resolve a stable bank ID for each user or thread. That gives LangGraph agents continuity across runs instead of treating every graph execution like a fresh start.
 

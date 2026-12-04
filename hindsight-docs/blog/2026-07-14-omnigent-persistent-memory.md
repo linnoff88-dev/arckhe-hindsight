@@ -5,11 +5,11 @@ slug: "2026/07/14/omnigent-persistent-memory"
 date: 2026-07-14T12:00
 tags: [hindsight, omnigent, agent-memory, persistent-memory, tutorial, mcp]
 description: "Omnigent wraps any AI agent: Claude Code, Codex, Cursor, Hermes, and more. Add Hindsight once and every harness it orchestrates gets recall, retain, and reflect from a single setup."
-image: /img/blog/omnigent-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Omnigent with Hindsight persistent memory: recall, retain, and reflect across every harness](/img/blog/omnigent-persistent-memory.png)
+![Omnigent with Hindsight persistent memory: recall, retain, and reflect across every harness](/)
 
 Most agent memory integrations solve one problem for one tool. Add Hindsight to Cursor, and Cursor remembers. Add it to Aider, and Aider remembers. Each is its own setup, its own configuration, its own ceiling.
 
@@ -172,6 +172,6 @@ Yes. The `recall_tags` and `recall_tags_match` config fields filter which memori
 ## Further reading
 
 - [What is agent memory?](https://vectorize.io/what-is-agent-memory): the concepts behind recall and retention.
-- [One memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): point multiple agents at the same bank.
-- [Inside retain()](/blog/2026/07/13/inside-retain-agent-memory): what happens under the hood when the agent calls `hindsight_retain`.
-- [Claude Code persistent memory](/blog/2026/05/06/claude-code-subagents-shared-memory): if you run Claude Code inside Omnigent.
+- [One memory for every AI tool](/): point multiple agents at the same bank.
+- [Inside retain()](/): what happens under the hood when the agent calls `hindsight_retain`.
+- [Claude Code persistent memory](/): if you run Claude Code inside Omnigent.

@@ -90,7 +90,7 @@ Because resolution keys off name similarity, close variants merge automatically.
 
 **Why it matters:** You can ask "What do I know about Alice?" and get everything, even if she was mentioned as "Alice Chen" in some conversations.
 
-Resolution is a judgement call, so it can go the other way too: on a bank with a lot of history, a short new name that resembles an existing entity — and that turns up alongside entities the existing one is already associated with — can be absorbed into it instead of becoming its own entity. If you see facts about a new person attached to an unrelated entity, [How entity resolution decides](/developer/configuration#how-entity-resolution-decides) explains what is being compared and which setting makes matching stricter.
+Resolution is a judgement call, so it can go the other way too: on a bank with a lot of history, a short new name that resembles an existing entity — and that turns up alongside entities the existing one is already associated with — can be absorbed into it instead of becoming its own entity. If you see facts about a new person attached to an unrelated entity, [How entity resolution decides](/) explains what is being compared and which setting makes matching stricter.
 
 ### Context-Aware Disambiguation
 
@@ -102,7 +102,7 @@ You can define a controlled vocabulary of `key:value` classification labels (e.g
 
 Unlike regular entities, label entities never merge by name similarity — distinct label values must stay distinct, so they resolve by exact match only and are excluded from fuzzy name matching altogether.
 
-See [entity_labels in the bank config](/developer/api/memory-banks#entity-labels) for full configuration details.
+See [entity_labels in the bank config](/) for full configuration details.
 
 ---
 
@@ -172,7 +172,7 @@ Tags enable visibility scoping—useful when one memory bank serves multiple use
 - **Document tags**: Apply tags to all items in a batch
 - **Tag filtering**: Filter during recall/reflect by tags
 
-See [Retain API](./api/retain) for code examples and [Recall API](./api/recall) for filtering options.
+See [Retain API](https://linnoff88-dev.github.io/arckhe-hindsight/) for code examples and [Recall API](https://linnoff88-dev.github.io/arckhe-hindsight/) for filtering options.
 
 ---
 
@@ -250,17 +250,17 @@ not all of them.
 - If that model cannot read images — or if Hindsight cannot tell, which is the
   case for gateway backends serving mixed catalogues — the retain is refused
   with `422` rather than dropping the attachment silently. See
-  [`HINDSIGHT_API_LLM_VISION`](/developer/configuration#llm-provider).
+  [`HINDSIGHT_API_LLM_VISION`](/).
 - Batch retain (`HINDSIGHT_API_RETAIN_BATCH_ENABLED`) cannot carry attachments,
   and also refuses with `422`.
 
-This is different from [`POST /files/retain`](/developer/configuration#file-processing),
+This is different from [`POST /files/retain`](/),
 which converts a whole file to markdown as its **own** document. That is still the
 right tool for a scanned report you want parsed — but it separates the file from
 the prose that referred to it, which is exactly what inline attachments avoid.
 
 For storage, size limits and accepted media types, see
-[Inline attachments in retain](/developer/configuration#inline-attachments-in-retain).
+[Inline attachments in retain](/).
 
 ---
 
@@ -299,7 +299,7 @@ For finer control, you can also change the **extraction mode**:
 | `verbatim` | When you need the original chunk text preserved, with LLM-extracted metadata such as entities and dates |
 | `chunks` | When you want to store chunks as-is with no LLM call or extracted metadata |
 
-Set `retain_mission` and `retain_extraction_mode` via the [bank config API](/developer/api/memory-banks#retain-configuration), or with the [`HINDSIGHT_API_RETAIN_MISSION`](/developer/configuration#retain) and [`HINDSIGHT_API_RETAIN_EXTRACTION_MODE`](/developer/configuration#retain) environment variables.
+Set `retain_mission` and `retain_extraction_mode` via the [bank config API](/), or with the [`HINDSIGHT_API_RETAIN_MISSION`](/) and [`HINDSIGHT_API_RETAIN_EXTRACTION_MODE`](/) environment variables.
 
 ### When a mission excludes everything in a document
 
@@ -309,8 +309,8 @@ This is a normal outcome, not an error: the retain succeeds and the operation is
 
 | Where | What to look for |
 |-------|------------------|
-| [`retain.completed` webhook](/developer/api/webhooks#retaincompleted) | `data.memory_unit_count: 0` |
-| [Metrics](/developer/monitoring#retain-metrics) | `hindsight.retain.documents.total{outcome="no_facts"}` |
+| [`retain.completed` webhook](/) | `data.memory_unit_count: 0` |
+| [Metrics](/) | `hindsight.retain.documents.total{outcome="no_facts"}` |
 
 You can also audit after the fact: `GET /documents` returns `memory_unit_count` per document, so filtering for `0` lists everything currently unreachable.
 
@@ -335,7 +335,7 @@ After `retain()` completes, Hindsight automatically triggers **observation conso
 
 This happens asynchronously — your `retain()` call returns immediately while consolidation runs in the background.
 
-See [Observations](./observations) for details on how consolidation works.
+See [Observations](https://linnoff88-dev.github.io/arckhe-hindsight/) for details on how consolidation works.
 
 ---
 
@@ -369,7 +369,7 @@ See [Memory Defense](./memory-defense/index.md) for the full guide.
 
 ## Next Steps
 
-- [**Observations**](./observations) — How knowledge is consolidated after retain
-- [**Recall**](./retrieval) — How multi-strategy search retrieves relevant memories
-- [**Reflect**](./reflect) — How the agentic loop uses observations
-- [**Retain API**](./api/retain) — Code examples and parameters
+- [**Observations**](https://linnoff88-dev.github.io/arckhe-hindsight/) — How knowledge is consolidated after retain
+- [**Recall**](https://linnoff88-dev.github.io/arckhe-hindsight/) — How multi-strategy search retrieves relevant memories
+- [**Reflect**](https://linnoff88-dev.github.io/arckhe-hindsight/) — How the agentic loop uses observations
+- [**Retain API**](https://linnoff88-dev.github.io/arckhe-hindsight/) — Code examples and parameters

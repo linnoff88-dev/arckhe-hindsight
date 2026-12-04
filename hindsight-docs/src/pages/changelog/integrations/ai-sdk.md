@@ -6,7 +6,7 @@ import PageHero from '@site/src/components/PageHero';
 
 <PageHero title="Vercel AI SDK Changelog" subtitle="@vectorize-io/hindsight-ai-sdk — memory integration for Vercel AI SDK." />
 
-[← Vercel AI SDK integration](/sdks/integrations/ai-sdk)
+[← Vercel AI SDK integration](/)
 
 ## [0.5.2](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/ai-sdk/v0.5.2)
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, concepts, guide]
 description: "Learn what agent memory really means, how it differs from chat history and retrieval, and what a useful memory layer should actually do in practice."
-image: /img/guides/guide-what-agent-memory-really-means.png
+image: /
 hide_table_of_contents: true
 ---
 
-![What Agent Memory Really Means](/img/guides/guide-what-agent-memory-really-means.png)
+![What Agent Memory Really Means](/)
 
 If you are trying to understand **what agent memory really means**, start with the workflow instead of the buzzwords. The phrase agent memory gets used loosely. Sometimes it means a vector store, sometimes a summary buffer, and sometimes it just means a longer prompt. A better definition is simpler. Agent memory is the system that decides what to retain from prior work, how to structure it, and how to bring it back when a future task needs it. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, architecture, guide]
 description: "Understand short-term vs long-term memory for AI agents, including what each layer does and why useful systems need both working together well."
-image: /img/guides/guide-short-term-vs-long-term-memory-for-ai-agents.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Short-Term vs Long-Term Memory for AI Agents](/img/guides/guide-short-term-vs-long-term-memory-for-ai-agents.png)
+![Short-Term vs Long-Term Memory for AI Agents](/)
 
 If you are trying to understand **short-term vs long-term memory for AI agents**, start with the workflow instead of the buzzwords. Short-term context and long-term memory are partners, not substitutes. One keeps the current task coherent. The other keeps useful knowledge alive after the task ends. If you blur the two layers together, the system becomes harder to reason about. Clear separation makes retention, retrieval, and prompt design much more reliable. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

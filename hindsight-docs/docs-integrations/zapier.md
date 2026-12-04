@@ -23,7 +23,7 @@ Zapier connects everything: Gmail, Slack, Sheets, HubSpot, Notion, forms, and th
 [Sign up free](https://ui.hindsight.vectorize.io) and grab an API key — no self-hosting required.
 :::
 
-1. **Sign up** at [Hindsight Cloud](https://ui.hindsight.vectorize.io) (free tier) or [self-host](/developer/installation)
+1. **Sign up** at [Hindsight Cloud](https://ui.hindsight.vectorize.io) (free tier) or [self-host](/)
 2. **Get an API key** (`hsk_...`) from the Hindsight dashboard
 
 :::note Availability
@@ -43,7 +43,7 @@ Every Hindsight operation is a plain REST call, so you can drive it from Zapier'
   - Recall — `https://api.hindsight.vectorize.io/v1/default/banks/<bank>/memories/recall`
   - Reflect — `https://api.hindsight.vectorize.io/v1/default/banks/<bank>/reflect`
 - **Headers:** `Authorization: Bearer hsk_...` and `Content-Type: application/json`
-- **Body:** the JSON payload for the operation — see the [API Reference](/api-reference) for the exact fields.
+- **Body:** the JSON payload for the operation — see the [API Reference](/) for the exact fields.
 
 For self-hosted, swap the host for your own instance URL; drop the `Authorization` header if it runs without auth.
 

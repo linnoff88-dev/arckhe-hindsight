@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, agentcore, bank-strategy, memory]
 description: "A cross-session memory strategy for Amazon Bedrock AgentCore: scope the Hindsight bank to a stable user or agent identity so memory survives the ephemeral runtimeSessionId instead of evaporating between sessions."
-image: /img/guides/guide-agentcore-cross-session-memory-strategy.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: A Cross-Session Memory Strategy for Bedrock AgentCore](/img/guides/guide-agentcore-cross-session-memory-strategy.svg)
+![Guide: A Cross-Session Memory Strategy for Bedrock AgentCore](/)
 
 If you want **cross-session memory** for Amazon Bedrock AgentCore, the decision that matters most is not which library you install — it is what identity your memory bank is keyed to. AgentCore Runtime sessions are intentionally short lived: they terminate on inactivity and reprovision fresh environments. Any memory tied to the `runtimeSessionId` evaporates the moment that session turns over, which is exactly why agents that demo well keep forgetting real users in production.
 

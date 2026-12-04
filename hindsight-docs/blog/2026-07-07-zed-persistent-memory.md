@@ -5,11 +5,11 @@ slug: "2026/07/07/zed-persistent-memory"
 date: 2026-07-07T12:00
 tags: [hindsight, zed, integration, memory, persistent-memory, mcp, tutorial]
 description: "The Zed editor's AI assistant is sharp inside a task and a stranger between them. hindsight-zed gives it long-term memory that recalls and retains across sessions."
-image: /img/blog/zed-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Persistent memory for the Zed editor with Hindsight](/img/blog/zed-persistent-memory.png)
+![Persistent memory for the Zed editor with Hindsight](/)
 
 [Zed](https://zed.dev) is a fast, Rust-built editor with a genuinely good AI assistant in its Agent Panel. But like most coding agents, it is brilliant inside a single task and a stranger between them. Close the panel, start a new conversation tomorrow, and it has forgotten that this repo uses pnpm, that you settled on a repository pattern last week, and that you like your tests colocated.
 
@@ -97,7 +97,7 @@ Configuration resolves from flags, environment, or `~/.arckhe-hindsight/zed.json
 | API token | `HINDSIGHT_API_TOKEN` | none (required for Cloud) |
 | Bank id | `HINDSIGHT_ZED_BANK_ID` | `zed` |
 
-The bank is one isolated store. Point Zed and your other tools at the same bank id and they share one memory, which is the idea behind [one memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool).
+The bank is one isolated store. Point Zed and your other tools at the same bank id and they share one memory, which is the idea behind [one memory for every AI tool](/).
 
 ## Verify it works
 
@@ -123,5 +123,5 @@ Alongside `recall` and `retain`, the agent can call `reflect` to consolidate and
 
 - [What is agent memory?](https://vectorize.io/what-is-agent-memory): the concepts behind recall and retention.
 - [Best AI agent memory systems](https://vectorize.io/articles/best-ai-agent-memory-systems): how the major memory frameworks compare.
-- [Cursor persistent memory](/blog/2026/06/12/cursor-persistent-memory): the same idea for the other AI-first editor.
-- [One memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): point Zed and your other agents at the same bank.
+- [Cursor persistent memory](/): the same idea for the other AI-first editor.
+- [One memory for every AI tool](/): point Zed and your other agents at the same bank.

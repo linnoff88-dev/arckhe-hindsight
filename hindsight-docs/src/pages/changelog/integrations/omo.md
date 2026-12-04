@@ -8,7 +8,7 @@ Changelog for [`hindsight-omo`](https://pypi.org/project/hindsight-omo/).
 
 For the source code, see [`hindsight-integrations/omo`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/omo).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.0](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/omo/v0.1.0)
 

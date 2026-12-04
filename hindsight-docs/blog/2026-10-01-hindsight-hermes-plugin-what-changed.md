@@ -5,11 +5,11 @@ slug: "2026/10/01/hindsight-hermes-plugin-what-changed"
 date: 2026-10-01T12:00
 tags: [hindsight, hermes, nous-research, plugins, memory-provider, migration]
 description: "Hindsight used to ship inside Hermes. It now installs from the plugin catalog. Your settings and memory are untouched, but one thing genuinely changed: where updates come from."
-image: /img/blog/migrate-hindsight-hermes.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hindsight now installs from the Hermes plugin catalog rather than shipping inside Hermes](/img/blog/migrate-hindsight-hermes.png)
+![Hindsight now installs from the Hermes plugin catalog rather than shipping inside Hermes](/)
 
 Until late September, Hindsight shipped inside [Hermes Agent](https://github.com/NousResearch/hermes-agent) as a bundled memory provider at `plugins/memory/arckhe-hindsight/`. It does not any more. Nous Research moved every memory provider out of the Hermes core tree, and Hindsight was the first one out.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, roo-code, coding-agents, memory]
 description: "Add Roo Code memory with Hindsight using the hindsight-roo-code installer, so every Roo Code task recalls relevant project context before it starts and retains learnings after."
-image: /img/guides/guide-roo-code-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Roo Code Memory with Hindsight](/img/guides/guide-roo-code-memory-with-hindsight.svg)
+![Guide: Add Roo Code Memory with Hindsight](/)
 
 If you want **Roo Code memory with Hindsight**, the cleanest setup is the `hindsight-roo-code` installer. You run it once, and it registers Hindsight's MCP server with Roo Code and injects custom rules that teach Roo to recall relevant context before each task and retain learnings after. That gives Roo Code long-term memory across coding sessions instead of forcing every new task to rediscover the same project context.
 

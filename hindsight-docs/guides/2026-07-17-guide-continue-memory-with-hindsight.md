@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, continue, coding-agents, memory]
 description: "Add Continue memory with Hindsight using the hindsight-continue adapter, so you can recall project memory into chat with @hindsight and optionally recall and retain automatically in agent mode."
-image: /img/guides/guide-continue-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Continue Memory with Hindsight](/img/guides/guide-continue-memory-with-hindsight.svg)
+![Guide: Add Continue Memory with Hindsight](/)
 
 If you want **Continue memory with Hindsight**, the cleanest setup is the `hindsight-continue` adapter. It runs a small local server that implements Continue's HTTP context-provider contract on top of Hindsight recall. Type `@hindsight` in Continue chat and relevant project memory is pulled in and injected into the model's context at query time.
 

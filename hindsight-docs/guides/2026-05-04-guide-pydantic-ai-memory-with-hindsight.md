@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-04T15:00:00Z
 tags: [how-to, pydantic-ai, agent-frameworks, memory]
 description: "Add Pydantic AI persistent memory with Hindsight using async memory tools and auto injected instructions so agents remember users and workflow context."
-image: /img/guides/guide-pydantic-ai-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Pydantic AI Persistent Memory with Hindsight](/img/guides/guide-pydantic-ai-memory-with-hindsight.png)
+![Guide: Add Pydantic AI Persistent Memory with Hindsight](/)
 
 If you want **Pydantic AI persistent memory with Hindsight**, the cleanest pattern is to give the agent Hindsight tools and add `memory_instructions()` so relevant memories are injected before each run. That gives a Pydantic AI agent long term memory without forcing you into thread pool workarounds or hand rolled recall logic.
 

@@ -4,7 +4,7 @@ sidebar_position: 4
 
 # CLI Reference
 
-The Hindsight CLI provides command-line access to memory operations and bank management. All commands follow the [OpenAPI specification](/api-reference), so you can use `--help` on any command to see all available options.
+The Hindsight CLI provides command-line access to memory operations and bank management. All commands follow the [OpenAPI specification](/), so you can use `--help` on any command to see all available options.
 
 ## Installation
 
@@ -310,7 +310,7 @@ hindsight webhook deliveries <bank_id> <webhook_id>
 
 ## Knowledge Base
 
-Manage a bank's knowledge pages — living documents organized in a folder tree. See [Knowledge Pages](../developer/api/knowledge-pages) for what they are and how they refresh.
+Manage a bank's knowledge pages — living documents organized in a folder tree. See [Knowledge Pages](https://linnoff88-dev.github.io/arckhe-hindsight/) for what they are and how they refresh.
 
 ```bash
 # Show the folder/page tree (pages that have fallen behind are marked stale)

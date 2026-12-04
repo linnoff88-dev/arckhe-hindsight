@@ -42,13 +42,13 @@ You can now pay for credits with **Alipay** (支付宝) in addition to credit an
 
 The Memories Data view has a new **Constellation** visualization that lays out memories and their relationships as an interactive graph, and the Entities view gains a new **Relations** tab using the same engine to explore entity-to-entity connections.
 
-![Constellation View — interactive memory graph in the Hindsight control plane](/img/blog/constellation-view.png)
+![Constellation View — interactive memory graph in the Hindsight control plane](/)
 
 - **Interactive layout** — zoom, pan, and click any node to inspect the underlying memory or entity.
 - **Color-coded fact types** so World Facts, Experiences, and Observations are easy to tell apart at a glance.
 - **Legend overlay** explains each node and edge type.
 
-![Entity co-occurrence graph — the same engine now powers the Entities Relations tab](/img/blog/hindsight-0-5-2-entity-graph.png)
+![Entity co-occurrence graph — the same engine now powers the Entities Relations tab](/)
 
 ## A richer Memories view
 

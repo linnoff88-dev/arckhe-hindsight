@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, github-copilot, coding-agents, memory]
 description: "Add GitHub Copilot memory with Hindsight using the hindsight-copilot CLI, which wires the Hindsight MCP server into VS Code and adds a recall/retain rule so Copilot's agent mode remembers across tasks."
-image: /img/guides/guide-github-copilot-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add GitHub Copilot Memory with Hindsight](/img/guides/guide-github-copilot-memory-with-hindsight.svg)
+![Guide: Add GitHub Copilot Memory with Hindsight](/)
 
 If you want **GitHub Copilot memory with Hindsight**, the cleanest setup is the `hindsight-copilot` CLI. One command wires the Hindsight MCP server into VS Code's `.vscode/mcp.json` and adds a recall/retain rule to `.github/copilot-instructions.md`. That gives Copilot's agent mode long-term memory across tasks instead of forcing every new chat to rediscover the same project context.
 

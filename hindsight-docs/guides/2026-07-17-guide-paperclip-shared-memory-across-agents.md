@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, paperclip, multi-agent, memory]
 description: "Give every Paperclip agent org-wide shared memory with Hindsight — install the plugin once and one agent's lessons become available to all the others."
-image: /img/guides/guide-paperclip-shared-memory-across-agents.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Shared Memory Across All Your Paperclip Agents](/img/guides/guide-paperclip-shared-memory-across-agents.svg)
+![Guide: Shared Memory Across All Your Paperclip Agents](/)
 
 The reason to reach for **shared memory** in Paperclip is not that a single agent forgets — it is that every agent forgets *independently*. You install the `@vectorize-io/hindsight-paperclip` plugin once, and from then on every agent in your Paperclip instance gets automatic recall before each run and retain after each run. The interesting decision is not whether to add memory, but whether all your agents should draw from **one institutional bank** or keep separate ones.
 

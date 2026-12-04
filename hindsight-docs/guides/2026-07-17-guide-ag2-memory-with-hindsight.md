@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, ag2, agents, memory]
 description: "Add AG2 memory with Hindsight using the hindsight-ag2 package, which registers retain, recall, and reflect tools on your AG2 agents so they remember across conversations."
-image: /img/guides/guide-ag2-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add AG2 Memory with Hindsight](/img/guides/guide-ag2-memory-with-hindsight.svg)
+![Guide: Add AG2 Memory with Hindsight](/)
 
 If you want **AG2 memory with Hindsight**, the cleanest setup is the `hindsight-ag2` package. It registers three Hindsight-backed tools — retain, recall, and reflect — directly on your AG2 agents with a single call. That gives your agents long-term memory across conversations instead of forgetting everything the moment a chat ends.
 

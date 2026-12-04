@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [mental-models, tags, control-plane, guide]
 description: "Use Hindsight mental model tags with the new List view, server-side tag suggestions, and safer filtering for refresh and reflect workflows today."
-image: /img/guides/guide-use-mental-model-tags-in-hindsight-list-view.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Use Mental Model Tags in Hindsight's New List View](/img/guides/guide-use-mental-model-tags-in-hindsight-list-view.png)
+![Use Mental Model Tags in Hindsight's New List View](/)
 
 If you want to **use mental model tags in Hindsight's new List view**, the important change is that the control plane now treats mental models more like real working documents. The page defaults to a split pane list, and tag suggestions now come from the actual mental model tag source instead of leaving you to remember tags by hand. Keep [the mental models API docs](https://hindsight.vectorize.io/sdks/developer/api/mental-models), [the reflect docs](https://hindsight.vectorize.io/sdks/developer/api/reflect), [the observations docs](https://hindsight.vectorize.io/sdks/developer/observations), and [the docs home](https://hindsight.vectorize.io) nearby while you tune the workflow.
 

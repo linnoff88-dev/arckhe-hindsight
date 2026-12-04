@@ -8,7 +8,7 @@ Changelog for [`hindsight-pipecat`](https://pypi.org/project/hindsight-pipecat/)
 
 For the source code, see [`hindsight-integrations/pipecat`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/pipecat).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.2](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/pipecat/v0.1.2)
 

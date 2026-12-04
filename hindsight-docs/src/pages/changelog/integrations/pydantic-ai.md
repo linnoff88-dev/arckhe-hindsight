@@ -6,7 +6,7 @@ import PageHero from '@site/src/components/PageHero';
 
 <PageHero title="Pydantic AI Changelog" subtitle="hindsight-pydantic-ai — persistent memory tools for Pydantic AI agents." />
 
-[← Pydantic AI integration](/sdks/integrations/pydantic-ai)
+[← Pydantic AI integration](/)
 
 ## [0.4.20](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/pydantic-ai/v0.4.20)
 

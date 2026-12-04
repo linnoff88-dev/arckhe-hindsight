@@ -8,7 +8,7 @@ description: "Add long-term memory to Pydantic AI agents with Hindsight. Async-n
 
 Persistent memory tools for [Pydantic AI](https://ai.pydantic.dev/) agents via Hindsight. Give your agents long-term memory with retain, recall, and reflect — all async-native with no thread-pool hacks.
 
-[View Changelog →](/changelog/integrations/pydantic-ai)
+[View Changelog →](/)
 
 ## Features
 
@@ -63,7 +63,7 @@ If you're running Hindsight locally with `./scripts/dev/start-api.sh`, swap the 
 client = Hindsight(base_url="http://localhost:8888")
 ```
 
-See the [installation guide](/developer/installation) for self-hosting setup.
+See the [installation guide](/) for self-hosting setup.
 
 ## Tools Only (No Auto-Injection)
 

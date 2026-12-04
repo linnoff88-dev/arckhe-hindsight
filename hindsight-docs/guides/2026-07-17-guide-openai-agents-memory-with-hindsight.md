@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, openai-agents, agents, memory]
 description: "Add OpenAI Agents SDK memory with Hindsight using the hindsight-openai-agents package, so your agents can retain, recall, and reflect on long-term memory as native FunctionTool instances."
-image: /img/guides/guide-openai-agents-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add OpenAI Agents SDK Memory with Hindsight](/img/guides/guide-openai-agents-memory-with-hindsight.svg)
+![Guide: Add OpenAI Agents SDK Memory with Hindsight](/)
 
 If you want **OpenAI Agents SDK memory with Hindsight**, the cleanest setup is the `hindsight-openai-agents` package. It provides `FunctionTool` instances for retain, recall, and reflect that plug straight into `Agent(tools=[...])`. That gives your agents long-term memory across conversations instead of forcing every new run to start from a blank slate.
 

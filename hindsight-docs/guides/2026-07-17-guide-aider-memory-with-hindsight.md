@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, aider, coding-agents, memory]
 description: "Add Aider memory with Hindsight using the hindsight-aider wrapper, so each Aider session recalls relevant project context before it starts and retains the transcript after."
-image: /img/guides/guide-aider-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Aider Memory with Hindsight](/img/guides/guide-aider-memory-with-hindsight.svg)
+![Guide: Add Aider Memory with Hindsight](/)
 
 If you want **Aider memory with Hindsight**, the cleanest setup is the `hindsight-aider` wrapper. It runs in place of the `aider` command, recalls relevant project memory before each session, and retains the session transcript after Aider exits. That gives Aider long-term memory across coding sessions instead of forcing every new session to rediscover the same repo context.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, pydantic-ai, memory]
 description: "Add async-native, type-safe long-term memory to Pydantic AI agents with Hindsight — retain, recall, and reflect tools that fit the event loop with no thread-pool hacks."
-image: /img/guides/guide-pydantic-ai-type-safe-agent-memory.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Type-Safe, Async Agent Memory with Pydantic AI](/img/guides/guide-pydantic-ai-type-safe-agent-memory.svg)
+![Guide: Type-Safe, Async Agent Memory with Pydantic AI](/)
 
 Pydantic AI is built around **async-native**, strongly typed agents, and memory should follow the same contract. Hindsight's Pydantic AI integration exposes retain, recall, and reflect as async tools that run on the event loop directly — no synchronous client wrapped in a thread pool, no bridging between an async agent and a blocking memory call. The agent stays typed and the flow stays predictable.
 

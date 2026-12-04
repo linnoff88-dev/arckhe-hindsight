@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-04T15:00:00Z
 tags: [how-to, claude-code, coding-agents, memory]
 description: "Add Claude Code persistent memory with Hindsight using the memory plugin, automatic recall hooks, and project aware bank IDs across sessions."
-image: /img/guides/guide-claude-code-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Claude Code Persistent Memory with Hindsight](/img/guides/guide-claude-code-memory-with-hindsight.png)
+![Guide: Add Claude Code Persistent Memory with Hindsight](/)
 
 If you want **Claude Code persistent memory with Hindsight**, the cleanest setup is to install the Hindsight memory plugin, connect it to Hindsight Cloud or a local daemon, and let the built in hooks handle recall and retain automatically. That gives Claude Code continuity across sessions instead of forcing every new run to rediscover your project conventions, preferences, or earlier decisions.
 

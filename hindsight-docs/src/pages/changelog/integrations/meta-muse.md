@@ -8,7 +8,7 @@ Changelog for [`hindsight-meta-muse`](https://pypi.org/project/hindsight-meta-mu
 
 For the source code, see [`hindsight-integrations/meta-muse`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/meta-muse).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/meta-muse/v0.1.1)
 

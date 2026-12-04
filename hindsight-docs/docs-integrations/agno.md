@@ -8,7 +8,7 @@ description: "Add persistent memory to Agno agents using Hindsight's retain, rec
 
 Persistent memory tools for [Agno](https://github.com/agno-agi/agno) agents via Hindsight. Give your agents long-term memory with retain, recall, and reflect — using Agno's native Toolkit pattern.
 
-[View Changelog →](/changelog/integrations/agno)
+[View Changelog →](/)
 
 ## Features
 
@@ -50,7 +50,7 @@ agent.print_response("What are my preferences?")
 
 ### Self-hosting (local development)
 
-If you're running Hindsight locally with `./scripts/dev/start-api.sh`, swap the URL to `http://localhost:8888`. See the [installation guide](/developer/installation) for setup.
+If you're running Hindsight locally with `./scripts/dev/start-api.sh`, swap the URL to `http://localhost:8888`. See the [installation guide](/) for setup.
 
 The agent now has three tools it can call:
 

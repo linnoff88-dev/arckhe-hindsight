@@ -5,11 +5,11 @@ slug: "2026/07/22/context-window-is-not-memory"
 date: 2026-07-22T12:00
 tags: [agent-memory, context-window, long-context, rag, hindsight, deep-dive]
 description: "A context window is working memory: it forgets everything when the session ends and degrades long before it fills. Why a bigger window is still not agent memory."
-image: /img/blog/context-window-is-not-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![A context window is working memory, not long-term memory](/img/blog/context-window-is-not-memory.png)
+![A context window is working memory, not long-term memory](/)
 
 Every time a lab ships a bigger context window, the same take goes viral: memory systems are dead, just put everything in the prompt. Inkling and Gemini reason over a million tokens. Claude Sonnet does a million. Llama 4 Scout advertised ten million. Surely, the argument goes, you can now paste your entire history into the window and skip the whole idea of a memory layer.
 
@@ -68,7 +68,7 @@ None of this means big context windows are bad. They are great. They are where r
 
 The clean architecture is boring and correct: memory is the durable, consolidated, cross-session store, and on each turn it recalls a small, relevant, high-signal slice and hands that to the context window to reason over. The window stays lean, so it does not rot. The knowledge survives the session, because it never lived in the window to begin with. You get the best of both: a model thinking over exactly what it needs, backed by everything it has ever learned.
 
-This is what a system like [Hindsight](https://vectorize.io/hindsight) is for. It [retains](/blog/2026/07/13/inside-retain-agent-memory) facts from every exchange, consolidates them into observations, resolves entities and dates, and on recall returns the tight set that matters for the current query, not the whole history. You can run it yourself or start free on [Hindsight Cloud](https://ui.hindsight.vectorize.io) in a couple of minutes. Either way, the context window does the thinking, and memory decides what is worth thinking about.
+This is what a system like [Hindsight](https://vectorize.io/hindsight) is for. It [retains](/) facts from every exchange, consolidates them into observations, resolves entities and dates, and on recall returns the tight set that matters for the current query, not the whole history. You can run it yourself or start free on [Hindsight Cloud](https://ui.hindsight.vectorize.io) in a couple of minutes. Either way, the context window does the thinking, and memory decides what is worth thinking about.
 
 ## The test that settles it
 
@@ -80,6 +80,6 @@ A 1M-token context window is a phenomenal place to think. It is a terrible place
 
 ## Further reading
 
-- [One bank or many?](/blog/2026/07/16/bank-strategy-agent-memory): how to structure that memory once you have it.
-- [One memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): why the store lives outside any one model or session.
-- [We made Inkling an agent memory engine](/blog/2026/07/21/inkling-agent-memory-hindsight): plugging an open model into the memory pipeline.
+- [One bank or many?](/): how to structure that memory once you have it.
+- [One memory for every AI tool](/): why the store lives outside any one model or session.
+- [We made Inkling an agent memory engine](/): plugging an open model into the memory pipeline.

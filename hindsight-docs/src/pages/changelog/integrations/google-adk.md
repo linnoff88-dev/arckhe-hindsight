@@ -8,7 +8,7 @@ Changelog for [`hindsight-google-adk`](https://pypi.org/project/hindsight-google
 
 For the source code, see [`hindsight-integrations/google-adk`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/google-adk).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/google-adk/v0.1.1)
 

@@ -5,11 +5,11 @@ slug: "2026/09/14/onboarding-engineer-vs-agent"
 date: 2026-09-14T12:00
 tags: [agent-memory, onboarding, coding-agents, engineering-culture, knowledge]
 description: "You already know how to get a new engineer productive: docs, pairing, and time. Agents need the same thing and get none of it, because every session is their first day."
-image: /img/blog/onboarding-engineer-vs-agent.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Onboarding an engineer vs onboarding an agent: one accumulates context, the other starts over every session](/img/blog/onboarding-engineer-vs-agent.png)
+![Onboarding an engineer vs onboarding an agent: one accumulates context, the other starts over every session](/)
 
 A new engineer joins on Monday. By Friday they can ship something small. Within a month they're arguing about architecture, and somewhere around month three they start saying "we tried that, it didn't work."
 
@@ -91,6 +91,6 @@ So the goal isn't a synthetic colleague. It's narrower and more achievable: stop
 
 ## Learn more
 
-- [One Bank or Many? A Field Guide to Structuring Agent Memory](/blog/2026/07/16/bank-strategy-agent-memory) — how a project's memory is scoped
-- [Four More Coding Agents That Remember Your Project](/blog/2026/09/02/coding-agents-050-four-new-harnesses) — the agents that share one project memory
-- [Knowledge Pages for Coding Agents](/blog/2026/08/13/knowledge-pages-coding-agents) — the curated layer an agent reads first
+- [One Bank or Many? A Field Guide to Structuring Agent Memory](/) — how a project's memory is scoped
+- [Four More Coding Agents That Remember Your Project](/) — the agents that share one project memory
+- [Knowledge Pages for Coding Agents](/) — the curated layer an agent reads first

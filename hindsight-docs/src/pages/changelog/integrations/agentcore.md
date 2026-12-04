@@ -8,7 +8,7 @@ Changelog for [`hindsight-agentcore`](https://pypi.org/project/hindsight-agentco
 
 For the source code, see [`hindsight-integrations/agentcore`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/agentcore).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.3](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/agentcore/v0.1.3)
 

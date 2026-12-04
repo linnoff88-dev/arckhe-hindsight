@@ -5,11 +5,11 @@ slug: "2026/07/23/roo-code-persistent-memory"
 date: 2026-07-23T12:00
 tags: [hindsight, roo-code, agent-memory, persistent-memory, coding-agent, mcp, tutorial]
 description: "Roo Code runs autonomous coding tasks but starts each one from zero. Add Hindsight agent memory: recall context before every task, retain a summary after."
-image: /img/blog/roo-code-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Roo Code with Hindsight: recall context before each task, retain a summary after](/img/blog/roo-code-persistent-memory.png)
+![Roo Code with Hindsight: recall context before each task, retain a summary after](/)
 
 [Roo Code](https://github.com/RooVetGit/Roo-Code) is one of the fastest-growing autonomous coding agents in VS Code. You hand it a task, it plans, edits, runs commands, and works through the steps on its own. It is very good at the task in front of it. It is also completely amnesiac between tasks: the conventions it learned yesterday, the architecture decision you explained last week, the bug pattern it already debugged once, all gone the next time you start a task.
 
@@ -89,7 +89,7 @@ hindsight-roo-code install --project-dir /path   # a specific project
 hindsight-roo-code install --global              # ~/.roo, applies everywhere
 ```
 
-Use the global install for cross-project habits and preferences, and project installs for the details that only make sense inside one repo. If you want the full picture on scoping memory, we wrote a [field guide on bank strategy](/blog/2026/07/16/bank-strategy-agent-memory).
+Use the global install for cross-project habits and preferences, and project installs for the details that only make sense inside one repo. If you want the full picture on scoping memory, we wrote a [field guide on bank strategy](/).
 
 ## Cloud or self-hosted
 
@@ -153,6 +153,6 @@ If you already use Roo Code, the fastest way to feel the difference is to instal
 
 ## Further reading
 
-- [Roo Code integration reference](/sdks/integrations/roo-code): every option in one place.
-- [Inside retain()](/blog/2026/07/13/inside-retain-agent-memory): what Hindsight stores each time Roo retains a summary.
-- [One memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): why the store lives outside any single agent.
+- [Roo Code integration reference](/): every option in one place.
+- [Inside retain()](/): what Hindsight stores each time Roo retains a summary.
+- [One memory for every AI tool](/): why the store lives outside any single agent.

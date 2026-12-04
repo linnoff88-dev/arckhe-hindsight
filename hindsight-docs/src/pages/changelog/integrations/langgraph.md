@@ -6,7 +6,7 @@ import PageHero from '@site/src/components/PageHero';
 
 <PageHero title="LangGraph Changelog" subtitle="hindsight-langgraph — LangGraph and LangChain memory integration." />
 
-[← LangGraph integration](/sdks/integrations/langgraph)
+[← LangGraph integration](/)
 
 ## [0.3.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/langgraph/v0.3.1)
 

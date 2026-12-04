@@ -8,7 +8,7 @@ description: "Add persistent long-term memory to any n8n workflow with Hindsight
 
 Persistent memory for [n8n](https://n8n.io) workflows via [Hindsight](https://hindsight.vectorize.io). The `@vectorize-io/n8n-nodes-hindsight` community node package adds three operations — **Retain**, **Recall**, **Reflect** — that work alongside any other n8n node.
 
-[View Changelog →](/changelog/integrations/n8n)
+[View Changelog →](/)
 
 ## Why this matters
 
@@ -41,7 +41,7 @@ Restart n8n; the **Hindsight** node appears in the node panel.
 [Sign up free](https://ui.hindsight.vectorize.io) and grab an API key — no self-hosting required.
 :::
 
-1. **Sign up** at [Hindsight Cloud](https://ui.hindsight.vectorize.io) (free tier) or [self-host](/developer/installation)
+1. **Sign up** at [Hindsight Cloud](https://ui.hindsight.vectorize.io) (free tier) or [self-host](/)
 2. **Get an API key** from the Hindsight dashboard
 3. **In n8n**, create a new **Hindsight API** credential with your API URL (defaults to Hindsight Cloud) and the `hsk_...` key
 

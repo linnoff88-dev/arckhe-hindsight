@@ -8,7 +8,7 @@ Changelog for [`hindsight-copilot-cli`](https://pypi.org/project/hindsight-copil
 
 For the source code, see [`hindsight-integrations/copilot-cli`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/copilot-cli).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.0](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/copilot-cli/v0.1.0)
 

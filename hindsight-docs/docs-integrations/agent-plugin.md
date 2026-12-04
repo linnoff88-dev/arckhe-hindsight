@@ -11,7 +11,7 @@ Portable long-term memory for any [Agent Plugins](https://agent-plugins.org) cli
 [Agent Plugins](https://agent-plugins.org) is the vendor-neutral open standard (developed with Amazon, Cursor, Microsoft, OpenAI, and Vercel) for packaging **Agent Skills + MCP servers** into a single distributable plugin. Instead of a separate integration per tool, Hindsight ships **one** plugin that every compatible client can load — at launch: **ChatGPT / Codex, Cursor, GitHub Copilot, Kiro, and VS Code**.
 
 :::warning Codex
-Codex's Agent Plugins loader drops this plugin's `Authorization` header, so the plugin cannot authenticate from Codex. Use the [Coding Agents](/sdks/integrations/coding-agents) integration instead — see [Codex](#codex) below.
+Codex's Agent Plugins loader drops this plugin's `Authorization` header, so the plugin cannot authenticate from Codex. Use the [Coding Agents](/) integration instead — see [Codex](#codex) below.
 :::
 
 ## Quick Start
@@ -45,7 +45,7 @@ agent-plugin/
         └── SKILL.md                  # teaches the agent when to recall / retain / reflect
 ```
 
-- **`mcp.json`** connects the client to Hindsight's built-in [MCP server](/developer/mcp-server) over Streamable HTTP.
+- **`mcp.json`** connects the client to Hindsight's built-in [MCP server](/) over Streamable HTTP.
 - **`skills/hindsight-memory/SKILL.md`** is loaded into the agent's context so it knows *when* to reach for memory, not just that the tools exist.
 
 ## Memory tools
@@ -58,7 +58,7 @@ Via the MCP server, the agent gets Hindsight's full memory surface. The three it
 | `retain` | After learning a durable, reusable fact | Stores the fact for future sessions |
 | `reflect` | When a lookup is too shallow and you need synthesized reasoning | Disposition-aware reasoning over everything remembered |
 
-Additional tools (knowledge pages, mental models, documents, tags) are exposed too — see the [MCP Server reference](/developer/mcp-server).
+Additional tools (knowledge pages, mental models, documents, tags) are exposed too — see the [MCP Server reference](/).
 
 ## Configuration
 
@@ -81,7 +81,7 @@ Most clients substitute `${VAR}`; some (VS Code, Cursor) use `${env:VAR}`. If yo
 
 Codex's Agent Plugins loader treats `Authorization` as a header only the client may set, so it removes the one in this plugin's `mcp.json`. It also copies the other headers verbatim, without expanding `${VAR}` placeholders. The portable plugin therefore cannot authenticate to Hindsight Cloud from Codex, and pasting a literal key does not help because the header is removed whatever its value.
 
-For Codex, use the [Coding Agents](/sdks/integrations/coding-agents) integration. It writes Codex's native MCP configuration and adds automatic recall/retain hooks:
+For Codex, use the [Coding Agents](/) integration. It writes Codex's native MCP configuration and adds automatic recall/retain hooks:
 
 ```bash
 npx @vectorize-io/hindsight-coding-agents install codex
@@ -91,11 +91,11 @@ npx @vectorize-io/hindsight-coding-agents install codex
 
 Agent Plugins `1.0.0` standardizes **Skills + MCP**, not session lifecycle hooks. This plugin therefore delivers **explicit, tool-driven** memory that works identically across every supported client.
 
-For the fully automatic experience — recall injected before every prompt and transcripts retained on session end — use the hook-based [Coding Agents](/sdks/integrations/coding-agents) integration, which covers Claude Code, Codex and many other coding agents. It shares the same Hindsight banks, so memory captured by the hook-based integration is recalled through the Agent Plugin, and vice versa.
+For the fully automatic experience — recall injected before every prompt and transcripts retained on session end — use the hook-based [Coding Agents](/) integration, which covers Claude Code, Codex and many other coding agents. It shares the same Hindsight banks, so memory captured by the hook-based integration is recalled through the Agent Plugin, and vice versa.
 
 ## Troubleshooting
 
-**No memories recalled**: `recall` returns results only after something has been retained. Retain a fact first, or seed the bank via the [API](/developer/api/quickstart).
+**No memories recalled**: `recall` returns results only after something has been retained. Retain a fact first, or seed the bank via the [API](/).
 
 **401 Unauthorized**: Check `HINDSIGHT_API_KEY` is set and your client is interpolating it into the `Authorization` header (see the env-var syntax note above). In Codex this is expected: the header is removed, so use the [Codex](#codex) path instead.
 
@@ -106,5 +106,5 @@ For the fully automatic experience — recall injected before every prompt and t
 ## Learn more
 
 - [Agent Plugins standard](https://agent-plugins.org)
-- [Hindsight MCP Server reference](/developer/mcp-server)
+- [Hindsight MCP Server reference](/)
 - [Hindsight Cloud sign-up](https://ui.hindsight.vectorize.io)

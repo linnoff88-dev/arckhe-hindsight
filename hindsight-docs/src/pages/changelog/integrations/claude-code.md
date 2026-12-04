@@ -6,7 +6,7 @@ import PageHero from '@site/src/components/PageHero';
 
 <PageHero title="Claude Code Changelog" subtitle="hindsight-memory — Hindsight memory plugin for Claude Code." />
 
-[← Claude Code integration](/sdks/integrations/claude-code)
+[← Claude Code integration](/)
 
 ## [0.7.6](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/claude-code/v0.7.6)
 

@@ -5,11 +5,11 @@ slug: "2026/09/24/adding-jev-reranker-what-we-learned"
 date: 2026-09-24T16:00
 tags: [hindsight, agent-memory, recall, reranking, jev, typesafe, retrieval, deep-dive]
 description: "Six things we learned adding Jev, a model that returns typed decisions instead of text, as a reranker in Hindsight 0.10.1. Including two designs that failed and the numbers that killed them."
-image: /img/blog/jev-reranking.png
+image: /
 hide_table_of_contents: true
 ---
 
-![What we learned adding Jev as a reranker in Hindsight 0.10.1](/img/blog/jev-reranking.png)
+![What we learned adding Jev as a reranker in Hindsight 0.10.1](/)
 
 Hindsight 0.10.1 adds [Jev](https://typesafe.ai) as a reranker provider. Jev is an unusual model: it produces no text at all. You send it a passage and a typed question, and you get back a typed answer with a calibrated probability. TypeSafe calls this class of thing a System One model, after Kahneman's fast, automatic kind of thinking.
 

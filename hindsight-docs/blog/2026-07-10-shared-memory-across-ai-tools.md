@@ -5,11 +5,11 @@ slug: "2026/07/10/shared-memory-across-ai-tools"
 date: 2026-07-10T12:00
 tags: [hindsight, agent-memory, cursor, openclaw, vapi, shared-memory, workflow, tutorial]
 description: "We pointed our code editor, our Slack agent, and our voice agent at one shared Hindsight memory. Here is a day in that workflow, and what actually changed."
-image: /img/blog/shared-memory-across-ai-tools.png
+image: /
 hide_table_of_contents: true
 ---
 
-![One Hindsight memory shared across Cursor, OpenClaw, and Vapi](/img/blog/shared-memory-across-ai-tools.png)
+![One Hindsight memory shared across Cursor, OpenClaw, and Vapi](/)
 
 At 9:14 this morning, one of us told Cursor we were dropping the ORM and standardizing on a thin repository layer for data access. At 2:30, a teammate who was not in that conversation asked our Slack bot why a query was hand-written, and it explained the repository decision without anyone re-typing it. On the drive home, another engineer asked our voice agent "what did we land on for data access?" and got the same answer out loud.
 
@@ -19,7 +19,7 @@ Three different tools. Three different surfaces. One memory. Nobody repeated the
 
 ## TL;DR
 
-- We run three AI tools on the same project: [Cursor](/blog/2026/06/12/cursor-persistent-memory) for building, [OpenClaw](/blog/2026/05/27/openclaw-codebase-memory) as our Slack/Discord agent, and [Vapi](/blog/2026/06/03/vapi-persistent-memory) for voice.
+- We run three AI tools on the same project: [Cursor](/) for building, [OpenClaw](/) as our Slack/Discord agent, and [Vapi](/) for voice.
 - Each one has a Hindsight integration that recalls relevant memory before it answers and retains durable facts as it works.
 - The trick is one line of config: **point all three at the same bank**. A fact retained by any tool is recalled by all of them.
 - The result is not "three AI tools." It is one assistant that happens to have three front doors.
@@ -39,7 +39,7 @@ Every Hindsight integration scopes its memory to a **bank**, a single isolated s
 #   HindsightVapiWebhook(bank_id="acme-web")
 ```
 
-The syntax differs per tool, but the move is identical: aim every surface at one bank. That is the whole idea. There is no bus to wire up, no sync job, no per-tool copy of the truth. Each tool reads and writes the one bank. When memories overlap, Hindsight consolidates them into durable [observations](/blog/2026/05/21/agent-memory-consolidation) rather than stacking three near-identical notes, so the shared store stays clean instead of turning into a pile. For the longer version of this argument, see [one memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool). This post is about what it feels like to actually live in it.
+The syntax differs per tool, but the move is identical: aim every surface at one bank. That is the whole idea. There is no bus to wire up, no sync job, no per-tool copy of the truth. Each tool reads and writes the one bank. When memories overlap, Hindsight consolidates them into durable [observations](/) rather than stacking three near-identical notes, so the shared store stays clean instead of turning into a pile. For the longer version of this argument, see [one memory for every AI tool](/). This post is about what it feels like to actually live in it.
 
 ## A day in the shared memory
 
@@ -64,7 +64,7 @@ None of this required a new workflow. It required deleting one: the workflow of 
 
 ## Why it holds up as it grows
 
-A shared memory is only useful if it stays fast and accurate as it fills with months of decisions across three noisy sources. Two things carry it. Consolidation keeps the store distilled, merging related facts about the same entity and resolving that "the data layer," "the repository change," and "the ORM removal" are the same decision rather than three. And retrieval has to stay sharp at volume, which is the regime [BEAM](/blog/2026/04/02/beam-sota) tests, at 10 million tokens where you cannot just stuff everything into context. Hindsight scores 64.1% there; the next-best published result is 40.6%. That headroom is what lets one bank back three tools without degrading into noise.
+A shared memory is only useful if it stays fast and accurate as it fills with months of decisions across three noisy sources. Two things carry it. Consolidation keeps the store distilled, merging related facts about the same entity and resolving that "the data layer," "the repository change," and "the ORM removal" are the same decision rather than three. And retrieval has to stay sharp at volume, which is the regime [BEAM](/) tests, at 10 million tokens where you cannot just stuff everything into context. Hindsight scores 64.1% there; the next-best published result is 40.6%. That headroom is what lets one bank back three tools without degrading into noise.
 
 ## Wire up your own
 
@@ -92,6 +92,6 @@ Use separate banks for what should stay separate. Sharing is a choice you make b
 
 ## Further reading
 
-- [One memory for every AI tool I use](/blog/2026/04/07/one-memory-for-every-ai-tool): the concept behind the shared bank.
-- [Cursor persistent memory](/blog/2026/06/12/cursor-persistent-memory), [OpenClaw codebase memory](/blog/2026/05/27/openclaw-codebase-memory), and [Vapi persistent memory](/blog/2026/06/03/vapi-persistent-memory): the three integrations from this post.
-- [The consolidation problem in agent memory](/blog/2026/05/21/agent-memory-consolidation): how overlapping facts become one clean observation.
+- [One memory for every AI tool I use](/): the concept behind the shared bank.
+- [Cursor persistent memory](/), [OpenClaw codebase memory](/), and [Vapi persistent memory](/): the three integrations from this post.
+- [The consolidation problem in agent memory](/): how overlapping facts become one clean observation.

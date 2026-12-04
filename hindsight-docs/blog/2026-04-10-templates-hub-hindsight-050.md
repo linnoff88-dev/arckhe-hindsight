@@ -4,13 +4,13 @@ authors: [benfrank241]
 date: 2026-04-10T09:00
 tags: [hindsight, templates, memory, release, agents]
 description: "Hindsight 0.5.0 adds a Bank Templates Hub. Browse starter templates, import a manifest to configure any bank, and export setups to reuse across environments."
-image: /img/blog/templates-hub-hindsight-050.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Your Agent Memory Setup Keeps Drifting. Hindsight 0.5.0 Adds a Templates Hub.](/img/blog/templates-hub-hindsight-050.png)
+![Your Agent Memory Setup Keeps Drifting. Hindsight 0.5.0 Adds a Templates Hub.](/)
 
-Every team that uses long-term memory eventually runs into the same problem: the first bank gets tuned carefully, then every new bank becomes a manual recreation job. [Hindsight 0.5.0](/blog/2026/04/07/version-0-5-0) adds a fix for that: the *Bank Templates Hub*.
+Every team that uses long-term memory eventually runs into the same problem: the first bank gets tuned carefully, then every new bank becomes a manual recreation job. [Hindsight 0.5.0](/) adds a fix for that: the *Bank Templates Hub*.
 
 <!-- truncate -->
 
@@ -115,7 +115,7 @@ curl -X POST "$HINDSIGHT_URL/v1/default/banks/project-memory/import" \
 
 This is the important shift in 0.5.0: configuring a bank no longer requires a sequence of separate setup steps. You can provision the setup as one manifest.
 
-Per the [bank templates API docs](/developer/api/bank-templates), import behavior works like this:
+Per the [bank templates API docs](/), import behavior works like this:
 
 - config fields in `bank` are applied as per-bank overrides
 - mental models are matched by `id`
@@ -195,7 +195,7 @@ It adds three things that ad hoc snippets usually lack:
 
 That last point is subtle and important.
 
-According to the [bank templates docs](/developer/api/bank-templates), export only includes config fields that were explicitly set as per-bank overrides. It does *not* export the fully resolved config that includes server or tenant defaults.
+According to the [bank templates docs](/), export only includes config fields that were explicitly set as per-bank overrides. It does *not* export the fully resolved config that includes server or tenant defaults.
 
 That makes templates more portable. It also means you should think of them as reusable overlays, not byte-for-byte environment snapshots.
 
@@ -301,6 +301,6 @@ For teams building agents seriously, that is the difference between "we have one
 
 - **Use Hindsight Cloud:** Skip self-hosting with a [free account](https://ui.hindsight.vectorize.io)
 - **Browse the starter gallery:** [hindsight.vectorize.io/templates](https://hindsight.vectorize.io/templates)
-- **Read the API docs:** [Bank templates reference](/developer/api/bank-templates)
-- **See what else is in 0.5.0:** [What's new in Hindsight 0.5.0](/blog/2026/04/07/version-0-5-0)
-- **Explore framework integrations:** [Agno](/sdks/integrations/agno), [AutoGen](/sdks/integrations/autogen), [LangGraph](/sdks/integrations/langgraph), [Pydantic AI](/sdks/integrations/pydantic-ai), [CrewAI](/sdks/integrations/crewai)
+- **Read the API docs:** [Bank templates reference](/)
+- **See what else is in 0.5.0:** [What's new in Hindsight 0.5.0](/)
+- **Explore framework integrations:** [Agno](/), [AutoGen](/), [LangGraph](/), [Pydantic AI](/), [CrewAI](/)

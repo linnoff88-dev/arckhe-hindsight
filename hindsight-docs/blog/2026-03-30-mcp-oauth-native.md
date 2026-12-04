@@ -4,11 +4,11 @@ authors: [hindsight]
 date: 2026-03-27T12:00
 tags: [hindsight-cloud, release, mcp, oauth, claude-code, cursor, windsurf]
 description: "Hindsight Cloud now supports native OAuth 2.1 for MCP clients. Connect Claude Code, Cursor, Windsurf, and ChatGPT directly with no API keys required."
-image: /img/blog/hindsight-cloud-mcp-oauth.png
+image: /
 hide_table_of_contents: true
 ---
 
-![What's New in Hindsight Cloud: Native OAuth for MCP Clients](/img/blog/hindsight-cloud-mcp-oauth.png)
+![What's New in Hindsight Cloud: Native OAuth for MCP Clients](/)
 
 [Hindsight Cloud](https://ui.hindsight.vectorize.io) now supports native OAuth 2.1 for MCP clients. Tools like Claude Code, Claude Desktop, ChatGPT, Cursor, and Windsurf can connect directly to Hindsight's memory API with no API keys to generate, copy, or paste.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, decision, guide]
 description: "When do AI agents need memory? Use this guide to tell whether your workflow needs durable recall, or whether a simpler approach is enough today."
-image: /img/guides/guide-when-do-ai-agents-need-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![When Do AI Agents Need Memory?](/img/guides/guide-when-do-ai-agents-need-memory.png)
+![When Do AI Agents Need Memory?](/)
 
 If you are trying to understand **when do AI agents need memory**, start with the workflow instead of the buzzwords. Not every agent needs memory. The useful question is whether the task gets better when the system can carry facts, preferences, and prior outcomes forward. If the answer is yes, memory usually deserves serious design attention. If the answer is no, a simpler stateless or retrieval-first architecture may be enough. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

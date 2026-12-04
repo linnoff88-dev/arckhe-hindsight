@@ -5,11 +5,11 @@ slug: "2026/07/06/eve-persistent-memory"
 date: 2026-07-06T12:00
 tags: [hindsight, eve, vercel, integration, memory, persistent-memory, tutorial]
 description: "Vercel Eve agents get automatic long-term memory with hindsight-eve v0.2.0: context injected before every turn, each exchange saved after, no model tool call."
-image: /img/blog/eve-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Eve Persistent Memory with Hindsight](/img/blog/eve-persistent-memory.png)
+![Eve Persistent Memory with Hindsight](/)
 
 [Vercel Eve](https://vercel.com/eve) is an open-source, filesystem-first framework for building AI agents: an agent is a directory of files, a tool is one TypeScript file, and a skill is one Markdown file. Vercel [announced it](https://vercel.com/blog/introducing-eve) in June 2026, and it ships production features like durable execution, sandboxed compute, and OpenTelemetry tracing by default. What it does not ship is long-term memory, and that is where [Hindsight](https://hindsight.vectorize.io) comes in.
 
@@ -43,7 +43,7 @@ Eve is filesystem-first: an agent gains behaviour by dropping a file into the pr
 
 Both files call Hindsight's REST API directly (recall via `POST /v1/default/banks/{bank}/memories/recall`, retain via `POST /v1/default/banks/{bank}/memories`). There is no MCP server and no tool for the model to call. Memory happens around the turn, not inside it.
 
-![A retained preference consolidated into an observation in the Hindsight bank, no tool call involved.](/img/blog/eve-bank-observation.png)
+![A retained preference consolidated into an observation in the Hindsight bank, no tool call involved.](/)
 
 ## Install and Quick Start
 
@@ -113,11 +113,11 @@ Both factories accept the same options, each falling back to its env var:
 
 Run your agent and tell it a durable preference in one chat, for example "when I ask for code, always write it in Rust."
 
-![Teaching the agent a durable preference in one chat.](/img/blog/eve-teach-preference.png)
+![Teaching the agent a durable preference in one chat.](/)
 
 Then start a **fresh** chat and ask for something. The agent applies the remembered preference, because the memory was injected as a system message before the model ran, with no tool call and no prompting from you.
 
-![A fresh chat writes the CSV parser in Rust, applying the remembered preference with no tool call.](/img/blog/eve-recall-rust.png)
+![A fresh chat writes the CSV parser in Rust, applying the remembered preference with no tool call.](/)
 
 ## Frequently Asked Questions
 
@@ -137,5 +137,5 @@ Retains run asynchronously and never block a turn; recall is a single call befor
 
 - [What is agent memory?](https://vectorize.io/what-is-agent-memory): the foundational concepts behind recall and retention.
 - [Best AI agent memory systems](https://vectorize.io/articles/best-ai-agent-memory-systems): how the major agent memory frameworks compare.
-- [Vercel AI SDK persistent memory](/blog/2026/06/23/vercel-ai-sdk-persistent-memory): memory for the other Vercel agent stack.
-- [One memory for every AI tool](/blog/2026/04/07/one-memory-for-every-ai-tool): point Eve and your other agents at the same bank.
+- [Vercel AI SDK persistent memory](/): memory for the other Vercel agent stack.
+- [One memory for every AI tool](/): point Eve and your other agents at the same bank.

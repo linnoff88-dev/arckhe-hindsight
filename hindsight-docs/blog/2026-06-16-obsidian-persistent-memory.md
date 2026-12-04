@@ -5,11 +5,11 @@ slug: "2026/06/16/obsidian-persistent-memory"
 date: 2026-06-16T12:00
 tags: [obsidian, memory, persistent-memory, hindsight, second-brain, knowledge-management, tutorial]
 description: "Give your Obsidian vault an AI agent that actually knows your notes. The Hindsight plugin syncs your vault into a memory bank and adds a chat panel whose answers are grounded on your notes and cite the source, with your vault staying the single source of truth."
-image: /img/blog/obsidian-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Obsidian Persistent Memory with Hindsight](/img/blog/obsidian-persistent-memory.png)
+![Obsidian Persistent Memory with Hindsight](/)
 
 [Obsidian](https://obsidian.md) is where a lot of people keep their thinking. Years of notes, meeting records, research, half-finished ideas. The problem is that a vault that big stops being searchable in any useful way. You know you wrote something about a decision six months ago; you just can't find the note. Full-text search finds the word, not the idea, and it certainly can't reason across five notes to answer a question.
 
@@ -165,7 +165,7 @@ And three commands from the command palette: **Sync vault now** (full reconcile)
 ## Next Steps
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
-- **Integration docs:** [Obsidian + Hindsight](/sdks/integrations/obsidian)
+- **Integration docs:** [Obsidian + Hindsight](/)
 - **Install (Obsidian store):** [community.obsidian.md/plugins/hindsight](https://community.obsidian.md/plugins/hindsight)
 - **Source:** [vectorize-io/arckhe-hindsight/hindsight-integrations/obsidian](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/obsidian)
 - **One memory for every tool:** [One Memory for Every AI Tool](https://hindsight.vectorize.io/blog/2026/04/07/one-memory-for-every-ai-tool)

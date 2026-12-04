@@ -8,7 +8,7 @@ Changelog for [`hindsight-strands`](https://pypi.org/project/hindsight-strands/)
 
 For the source code, see [`hindsight-integrations/strands`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/strands).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.3](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/strands/v0.1.3)
 

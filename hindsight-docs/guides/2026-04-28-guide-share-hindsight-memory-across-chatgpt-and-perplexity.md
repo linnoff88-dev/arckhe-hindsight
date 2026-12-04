@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [shared-memory, chatgpt, perplexity, guide]
 description: "Share Hindsight memory across ChatGPT and Perplexity by pointing both connectors at the same bank, then test cross-tool recall on real work."
-image: /img/guides/guide-share-hindsight-memory-across-chatgpt-and-perplexity.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Share Hindsight Memory Across ChatGPT and Perplexity](/img/guides/guide-share-hindsight-memory-across-chatgpt-and-perplexity.png)
+![Share Hindsight Memory Across ChatGPT and Perplexity](/)
 
 If you want to **share Hindsight memory across ChatGPT and Perplexity**, the key decision is not the connector itself. It is the bank boundary. Both tools can talk to Hindsight already, but they only feel like one workflow when they write to and read from the same memory bank on purpose. Use [the ChatGPT guide](https://hindsight.vectorize.io/sdks/integrations/chatgpt), [the Perplexity guide](https://hindsight.vectorize.io/sdks/integrations/perplexity), [the MCP server docs](https://hindsight.vectorize.io/sdks/developer/mcp-server), and [the quickstart guide](https://hindsight.vectorize.io/sdks/developer/quickstart) as the technical references while you set up the shared path.
 

@@ -4,10 +4,10 @@ description: "Hindsight's new community node adds persistent memory to any n8n w
 authors: [benfrank241]
 date: 2026-05-07
 tags: [hindsight, n8n, integration, memory, agents, workflows, no-code, tutorial]
-image: /img/blog/n8n-persistent-memory.png
+image: /
 ---
 
-![The Memory Layer Every n8n Workflow Was Missing](/img/blog/n8n-persistent-memory.png)
+![The Memory Layer Every n8n Workflow Was Missing](/)
 
 [n8n](https://n8n.io) is the connective tissue of modern automation. [Slack](https://api.slack.com), Gmail, Stripe, Notion, Sheets, [Zendesk](https://developer.zendesk.com), [Gong](https://gong.io), [OpenAI](https://platform.openai.com), Anthropic — 500+ integrations strung together by an open-source workflow engine you can self-host or run on n8n Cloud. If a thing has an API, the platform can probably wire it into a workflow.
 

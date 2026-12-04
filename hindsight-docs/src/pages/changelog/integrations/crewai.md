@@ -6,7 +6,7 @@ import PageHero from '@site/src/components/PageHero';
 
 <PageHero title="CrewAI Changelog" subtitle="hindsight-crewai — persistent memory for CrewAI agents." />
 
-[← CrewAI integration](/sdks/integrations/crewai)
+[← CrewAI integration](/)
 
 ## [0.4.20](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/crewai/v0.4.20)
 

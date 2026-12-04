@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-27T12:00
 tags: [openclaw, coding, memory, agents, tutorial, hindsight]
 description: "OpenClaw with Hindsight remembers your codebase across sessions — conventions, past bugs, architectural decisions. Setup in 2 minutes."
-image: /img/blog/openclaw-coding-agent-codebase-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Building an OpenClaw Coding Agent That Remembers Your Codebase](/img/blog/openclaw-coding-agent-codebase-memory.png)
+![Building an OpenClaw Coding Agent That Remembers Your Codebase](/)
 
 Every AI coding session starts from zero.
 
@@ -235,6 +235,6 @@ Set it up with `openclaw plugins install @vectorize-io/hindsight-openclaw`, or s
 
 **Further reading:**
 - [What Is Agent Memory?](https://vectorize.io/what-is-agent-memory/), foundational concepts behind how AI agents retain context
-- [Building a Hermes Coding Assistant That Remembers Your Codebase](/blog/2026/05/25/hermes-coding-assistant-codebase-memory), the same pattern applied to terminal-first coding with Hermes
-- [Adding Memory to OpenClaw with Hindsight](/blog/2026/03/06/adding-memory-to-openclaw-with-hindsight), the original integration announcement
+- [Building a Hermes Coding Assistant That Remembers Your Codebase](/), the same pattern applied to terminal-first coding with Hermes
+- [Adding Memory to OpenClaw with Hindsight](/), the original integration announcement
 - [Best AI Agent Memory Systems in 2026](https://vectorize.io/articles/best-ai-agent-memory-systems/), comparison of all major agent memory frameworks

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-06-02T15:00:00Z
 tags: [how-to, hermes, agents, memory]
 description: "Add persistent memory to Hermes so it can carry context, preferences, and project history across sessions instead of starting from zero each time."
-image: /img/guides/guide-turn-hermes-from-stateless-chat-into-a-stateful-agent.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Turn Hermes from Stateless Chat into a Stateful Agent](/img/guides/guide-turn-hermes-from-stateless-chat-into-a-stateful-agent.svg)
+![Guide: Turn Hermes from Stateless Chat into a Stateful Agent](/)
 
 Out of the box, a chat agent is usually **stateless**. It can reason well inside the current context window, but when the session ends, the working relationship resets. That is fine for one-off prompts. It is weak for real assistant workflows.
 
@@ -145,6 +145,6 @@ Yes, when the workflow benefits from a shared bank.
 
 ## Next Steps
 
-- Read [stateless agents vs memory-powered agents](/guides/2026/04/23/guide-stateless-agents-vs-memory-powered-agents)
-- Review [Hermes memory modes with Hindsight](/guides/2026/04/14/guide-hermes-memory-modes-with-hindsight-hybrid-context-tools)
+- Read [stateless agents vs memory-powered agents](/)
+- Review [Hermes memory modes with Hindsight](/)
 - Start with [the Hermes integration docs](https://hindsight.vectorize.io/sdks/integrations/hermes)

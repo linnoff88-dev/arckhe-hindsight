@@ -5,11 +5,11 @@ slug: "2026/09/28/hindsight-40k-stars"
 date: 2026-09-28T16:00
 tags: [hindsight, agent-memory, open-source, milestone, community]
 description: "Hindsight just crossed 40,000 GitHub stars in eleven months. The stats behind it, the 45 days it took to double, and the one number that tells us more than stars do."
-image: /img/blog/hindsight-40k-stars.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hindsight crosses 40,000 GitHub stars](/img/blog/hindsight-40k-stars.png)
+![Hindsight crosses 40,000 GitHub stars](/)
 
 Hindsight just crossed **40,000 stars on GitHub**.
 
@@ -56,7 +56,7 @@ The number we pay attention to is **forks: 5,280, or about 13% of stars.** For a
 
 263 people have had a commit merged. That is the number behind the release cadence, and it is not a number you can buy attention for.
 
-![The 263 people who have had a commit merged into Hindsight](/img/blog/hindsight-40k-contributors.jpg)
+![The 263 people who have had a commit merged into Hindsight](/)
 
 ## What landed in those 45 days
 

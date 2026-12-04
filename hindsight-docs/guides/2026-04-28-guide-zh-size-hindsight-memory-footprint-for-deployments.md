@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [deployment, hardware, memory, guide]
 description: "使用完整和精简映像、workers、控制平面和 PostgreSQL 容量规划的新内存占用空间指导来调整 Hindsight 部署。"
-image: /img/guides/guide-size-hindsight-memory-footprint-for-deployments.png
+image: /
 hide_table_of_contents: true
 ---
 
-![为实际部署调整 Hindsight 内存占用空间](/img/guides/guide-size-hindsight-memory-footprint-for-deployments.png)
+![为实际部署调整 Hindsight 内存占用空间](/)
 
 如果您正在尝试**为部署调整 Hindsight 的内存占用空间**，文档现在好得多，因为安装指南最终按组件列出了现实的 RAM 范围。这很有用，因为合适的盒子大小取决于一个简单的问题：您运行带有本地模型的完整映像，还是带有外部提供者的精简映像？在规划时，请保持打开 [安装指南](https://hindsight.vectorize.io/sdks/developer/installation)、[配置指南](https://hindsight.vectorize.io/sdks/developer/configuration)、[服务指南](https://hindsight.vectorize.io/sdks/developer/services) 和 [快速入门指南](https://hindsight.vectorize.io/sdks/developer/quickstart)。
 

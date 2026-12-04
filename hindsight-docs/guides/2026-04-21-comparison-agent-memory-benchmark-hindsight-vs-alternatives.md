@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-21T12:00:00Z
 tags: [benchmark, comparison, agents, memory]
 description: "The agent memory benchmark story is now clearer: Hindsight leads BEAM at 10M tokens, while common alternatives break down or rely on weaker retrieval patterns."
-image: /img/guides/comparison-agent-memory-benchmark-hindsight-vs-alternatives.png
+image: /
 hide_table_of_contents: true
 ---
 
-![The Agent Memory Benchmark: Hindsight vs Alternatives](/img/guides/comparison-agent-memory-benchmark-hindsight-vs-alternatives.png)
+![The Agent Memory Benchmark: Hindsight vs Alternatives](/)
 
 If you are searching for an **agent memory benchmark**, the most useful question is not which tool sounds smartest in a demo. It is which memory architecture still works when the easy shortcut disappears. Once your agent history grows large enough, context stuffing stops being a strategy and turns into a physical limit.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, codex, bank-strategy, memory]
 description: "A per-repo memory bank strategy for Codex CLI with Hindsight, so repo conventions, bug history, and engineering decisions stay retrievable without unrelated projects bleeding together."
-image: /img/guides/guide-codex-memory-bank-strategy-across-repos.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: A Codex CLI Memory Bank Strategy Across Repos, Bugs, and Decisions](/img/guides/guide-codex-memory-bank-strategy-across-repos.svg)
+![Guide: A Codex CLI Memory Bank Strategy Across Repos, Bugs, and Decisions](/)
 
 A good **Codex memory bank strategy** is not one giant coding bank that every project writes into. Once you use Codex CLI across several repos, a single shared bank starts recalling the frontend app's styling rules while you debug a database migration, and the signal you actually want gets buried. The highest-leverage setup is per-repo banks: each repository keeps its own conventions, recurring bug history, and engineering decisions retrievable, without unrelated projects bleeding together.
 

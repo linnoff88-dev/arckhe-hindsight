@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-06-02T15:00:00Z
 tags: [how-to, hermes, coding-agents, memory]
 description: "Use Hermes with Hindsight to keep repo-specific context, recurring bug history, and engineering decisions available across coding sessions."
-image: /img/guides/guide-hermes-coding-memory-across-repos-bugs-and-decisions.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Hermes Coding Memory Across Repos, Bugs, and Decisions](/img/guides/guide-hermes-coding-memory-across-repos-bugs-and-decisions.svg)
+![Guide: Hermes Coding Memory Across Repos, Bugs, and Decisions](/)
 
 If you use Hermes for coding work across more than one repository, the highest leverage memory setup is not “one giant coding bank.” It is a bank strategy that keeps **repo context**, **recurring bug history**, and **engineering decisions** retrievable without letting unrelated projects bleed together.
 
@@ -131,6 +131,6 @@ Yes. It captures the working knowledge that rarely makes it into docs.
 
 ## Next Steps
 
-- Read [Building a Hermes Coding Assistant That Remembers Your Codebase](/blog/2026/05/25/hermes-coding-assistant-codebase-memory)
-- Review [Hermes memory bank strategy for production](/guides/2026/04/20/guide-hermes-memory-bank-strategy-for-production)
+- Read [Building a Hermes Coding Assistant That Remembers Your Codebase](/)
+- Review [Hermes memory bank strategy for production](/)
 - Start with [the Hermes integration docs](https://hindsight.vectorize.io/sdks/integrations/hermes)

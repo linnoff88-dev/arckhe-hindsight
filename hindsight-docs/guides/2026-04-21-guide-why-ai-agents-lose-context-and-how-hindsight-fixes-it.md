@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-21T12:00:00Z
 tags: [agents, memory, context, architecture]
 description: "AI agent context window limits cause dropped preferences, broken continuity, and weak recall. Hindsight fixes that with persistent memory built for agents."
-image: /img/guides/guide-why-ai-agents-lose-context-and-how-hindsight-fixes-it.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Why AI Agents Lose Context, and How Hindsight Fixes It](/img/guides/guide-why-ai-agents-lose-context-and-how-hindsight-fixes-it.png)
+![Why AI Agents Lose Context, and How Hindsight Fixes It](/)
 
 **AI agent context window** problems show up long before the window is technically full. An agent forgets a preference from last week, loses the thread halfway through a project, repeats a mistake you already corrected, or asks you to restate something it clearly should know by now. From the outside that feels like bad memory. Under the hood, it usually means the system never had real memory in the first place.
 

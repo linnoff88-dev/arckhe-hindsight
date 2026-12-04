@@ -371,7 +371,7 @@ even read still answers `404`). An untagged item belongs to everyone, so a
 restricted writer cannot produce or change one. That covers:
 
 - **retain** (text and files): each item's tags and the batch's `document_tags`,
-  plus every tag the retain strategy's [entity labels](./api/memory-banks#entity-labels)
+  plus every tag the retain strategy's [entity labels](https://linnoff88-dev.github.io/arckhe-hindsight/)
   with `tag: true` could add (`key:value` for each allowed value, `key:*` for an
   open vocabulary), and explicit `observation_scopes` (`"shared"` writes untagged
   observations). They are checked before extraction, so a refused retain costs

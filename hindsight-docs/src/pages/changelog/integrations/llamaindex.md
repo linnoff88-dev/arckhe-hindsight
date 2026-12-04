@@ -8,7 +8,7 @@ Changelog for [`hindsight-llamaindex`](https://pypi.org/project/hindsight-llamai
 
 For the source code, see [`hindsight-integrations/llamaindex`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/llamaindex).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.5](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/llamaindex/v0.1.5)
 

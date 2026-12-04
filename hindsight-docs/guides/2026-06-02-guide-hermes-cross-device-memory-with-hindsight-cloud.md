@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-06-02T15:00:00Z
 tags: [how-to, hermes, cloud, memory]
 description: "Set up Hermes with Hindsight Cloud so the same memory follows you across laptop, desktop, and server sessions."
-image: /img/guides/guide-hermes-cross-device-memory-with-hindsight-cloud.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Give Hermes Cross-Device Memory with Hindsight Cloud](/img/guides/guide-hermes-cross-device-memory-with-hindsight-cloud.svg)
+![Guide: Give Hermes Cross-Device Memory with Hindsight Cloud](/)
 
 If you run Hermes on more than one machine, **cross-device memory** is the difference between one assistant and three disconnected ones. Without a shared memory backend, your laptop Hermes, desktop Hermes, and server Hermes each build their own partial history. You end up re-explaining the same context everywhere.
 
@@ -123,6 +123,6 @@ Only when the workflow itself should share memory. Otherwise, keep banks separat
 
 ## Next Steps
 
-- Read [move Hermes memory from local files to Hindsight Cloud](/guides/2026/04/20/guide-move-hermes-memory-from-local-files-to-hindsight-cloud)
-- Review [single bank vs multi-bank with Hindsight](/guides/2026/04/16/comparison-single-bank-vs-multi-bank-hindsight)
+- Read [move Hermes memory from local files to Hindsight Cloud](/)
+- Review [single bank vs multi-bank with Hindsight](/)
 - Start with [Hindsight Cloud](https://hindsight.vectorize.io)

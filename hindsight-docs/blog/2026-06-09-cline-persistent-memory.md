@@ -5,11 +5,11 @@ slug: "2026/06/09/cline-persistent-memory"
 date: 2026-06-09T12:00
 tags: [cline, memory, persistent-memory, hindsight, coding-agents, tutorial]
 description: "Add persistent memory to Cline with Hindsight using lifecycle hooks. No MCP server, no model tool-calling required. Hooks deterministically recall context before each task and retain what happened after."
-image: /img/blog/cline-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Cline Persistent Memory with Hindsight](/img/blog/cline-persistent-memory.png)
+![Cline Persistent Memory with Hindsight](/)
 
 [Cline](https://github.com/cline/cline) is one of the most-used AI coding agents in VS Code. It reads files, runs commands, writes code, and iterates on a task until it's done. What it doesn't do is remember anything once a task ends. The next task opens cold, with no recollection of decisions you made, conventions you've established, or fragile areas of the codebase you've found the hard way.
 
@@ -229,7 +229,7 @@ echo '{"hookName":"UserPromptSubmit","prompt":"how do we authenticate?","taskId"
 ## Next Steps
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
-- **Integration docs:** [Cline + Hindsight](/sdks/integrations/cline)
+- **Integration docs:** [Cline + Hindsight](/)
 - **Source:** [vectorize-io/arckhe-hindsight/hindsight-integrations/cline](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/cline)
 - **Team memory:** [Shared Memory for AI Coding Agents](https://hindsight.vectorize.io/blog/2026/03/31/team-shared-memory-ai-coding-agents)
 - **Windows alternative:** [Hermes Agent with Hindsight](https://hindsight.vectorize.io/blog/2026/06/01/hermes-hindsight-windows-setup)

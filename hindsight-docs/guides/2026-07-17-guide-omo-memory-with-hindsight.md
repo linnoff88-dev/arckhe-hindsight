@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, omo, agents, memory]
 description: "Add OMO (oh-my-openagent) memory with Hindsight using five lifecycle hooks that recall context before each prompt and retain conversations after each turn."
-image: /img/guides/guide-omo-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add OMO (oh-my-openagent) Memory with Hindsight](/img/guides/guide-omo-memory-with-hindsight.svg)
+![Guide: Add OMO (oh-my-openagent) Memory with Hindsight](/)
 
 If you want **OMO (oh-my-openagent) memory with Hindsight**, the cleanest setup is the five-hook plugin. It installs into OMO's hook system, recalls relevant memories before each prompt, and retains the conversation transcript after each turn. That gives OMO long-term memory across sessions instead of starting every new session from scratch.
 

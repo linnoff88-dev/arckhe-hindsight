@@ -8,7 +8,7 @@ Changelog for [`hindsight-aider`](https://pypi.org/project/hindsight-aider/).
 
 For the source code, see [`hindsight-integrations/aider`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/aider).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/aider/v0.1.1)
 

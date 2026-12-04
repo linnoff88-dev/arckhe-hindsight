@@ -5,11 +5,11 @@ slug: "2026/07/13/inside-retain-agent-memory"
 date: 2026-07-13T12:00
 tags: [hindsight, agent-memory, retain, observations, knowledge-graph, how-it-works, deep-dive]
 description: "Calling retain() is one line of code. Underneath, a sentence becomes extracted facts, resolved entities, a knowledge graph, and consolidated observations. Here is the whole write path."
-image: /img/blog/inside-retain-agent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![What happens when your agent calls retain: extract, resolve, connect, consolidate](/img/blog/inside-retain-agent-memory.png)
+![What happens when your agent calls retain: extract, resolve, connect, consolidate](/)
 
 You give your agent a memory by calling one function: `retain()`. You hand it a sentence, and from then on the agent seems to just know the thing. That simplicity hides the interesting part. `retain()` does not just save a string. It keeps the original text and, on top of it, turns what you said into structured, connected, evidence-grounded knowledge that keeps getting refined as more comes in.
 
@@ -53,7 +53,7 @@ As it extracts, Hindsight identifies the **entities** that matter: people, organ
 
 The important part is **resolution**. "Alice," "Alice Chen," and "Alice C." collapse into one person through fuzzy name matching. When a common name is ambiguous, Hindsight leans on co-occurrence to disambiguate: a new "Alice" who shows up alongside "Google" and "Stanford" is probably the Alice you already know.
 
-The payoff is that "What do I know about Alice?" returns *everything*, no matter which spelling each fact used. (We went deep on this in [entity resolution](/blog/2026/06/29/entity-resolution-agent-memory).)
+The payoff is that "What do I know about Alice?" returns *everything*, no matter which spelling each fact used. (We went deep on this in [entity resolution](/).)
 
 ## Stage 3: building the knowledge graph
 
@@ -87,7 +87,7 @@ Three raw facts:
 
 These consolidate into one durable observation: *"Alice is a Python-focused developer who values readability and simplicity."*
 
-Crucially, that observation is **not** a summary the model invented. Each one references the specific memories that support it, with quotes, and carries a proof count. New evidence **refines** it rather than overwriting it, and its history is preserved. When two observations drift into saying the same thing, Hindsight reconciles the near-duplicates so recall stays clean instead of returning three versions of one belief. ([The consolidation problem](/blog/2026/05/21/agent-memory-consolidation) covers this in depth.)
+Crucially, that observation is **not** a summary the model invented. Each one references the specific memories that support it, with quotes, and carries a proof count. New evidence **refines** it rather than overwriting it, and its history is preserved. When two observations drift into saying the same thing, Hindsight reconciles the near-duplicates so recall stays clean instead of returning three versions of one belief. ([The consolidation problem](/) covers this in depth.)
 
 Because consolidation runs in the background rather than inline, the facts land first and the observations catch up a moment later, which is why a fact you retain now is folded into the bank's observations shortly after.
 
@@ -117,7 +117,7 @@ No. You pass natural conversation or documents. The structure (facts, entities, 
 
 ## Further reading
 
-- [Retain: how Hindsight stores memories](/developer/retain): the reference for the write path.
-- [Observations](/developer/observations): how consolidation builds evidence-grounded beliefs.
-- [The consolidation problem in agent memory](/blog/2026/05/21/agent-memory-consolidation): why deduplication into observations matters.
-- [Entity resolution in agent memory](/blog/2026/06/29/entity-resolution-agent-memory): how one person stays one person.
+- [Retain: how Hindsight stores memories](/): the reference for the write path.
+- [Observations](/): how consolidation builds evidence-grounded beliefs.
+- [The consolidation problem in agent memory](/): why deduplication into observations matters.
+- [Entity resolution in agent memory](/): how one person stays one person.

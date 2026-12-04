@@ -8,7 +8,7 @@ Changelog for [`hindsight-vapi`](https://pypi.org/project/hindsight-vapi/).
 
 For the source code, see [`hindsight-integrations/vapi`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/vapi).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/vapi/v0.1.1)
 

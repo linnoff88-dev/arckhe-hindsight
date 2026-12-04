@@ -45,7 +45,7 @@ This update also follows two other recent additions:
 
 **Bank-scoped API keys** (March 3) let you restrict API keys to specific memory banks. This is useful for multi-tenant setups where each customer or agent should only access its own memories. Unauthorized access attempts return a 403 error.
 
-**MCP support** (February 13) added [Model Context Protocol integration](/blog/2026/03/04/mcp-agent-memory) for AI clients like Claude, Cursor, and VS Code. You can connect in single-bank mode for a dedicated agent memory or multi-bank mode for cross-bank operations, with 30 tools available out of the box.
+**MCP support** (February 13) added [Model Context Protocol integration](/) for AI clients like Claude, Cursor, and VS Code. You can connect in single-bank mode for a dedicated agent memory or multi-bank mode for cross-bank operations, with 30 tools available out of the box.
 
 ## Get Started
 

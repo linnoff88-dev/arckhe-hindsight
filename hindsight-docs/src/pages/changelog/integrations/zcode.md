@@ -8,7 +8,7 @@ Changelog for [`hindsight-zcode`](https://pypi.org/project/hindsight-zcode/).
 
 For the source code, see [`hindsight-integrations/zcode`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/zcode).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.0](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/zcode/v0.1.0)
 

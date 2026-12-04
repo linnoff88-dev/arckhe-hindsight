@@ -8,7 +8,7 @@ Changelog for [`@vectorize-io/opencode-hindsight`](https://www.npmjs.com/package
 
 For the source code, see [`hindsight-integrations/opencode`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/opencode).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.2.9](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/opencode/v0.2.9)
 

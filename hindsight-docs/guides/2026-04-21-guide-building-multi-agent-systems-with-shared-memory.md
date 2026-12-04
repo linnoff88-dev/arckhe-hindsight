@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-21T12:00:00Z
 tags: [multi-agent, shared-memory, architecture, guide]
 description: "Multi-agent memory works when agents share the right bank boundaries. This guide covers shared agent context, isolation patterns, and when Hindsight fits best."
-image: /img/guides/guide-building-multi-agent-systems-with-shared-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Building Multi-Agent Systems with Shared Memory Guide](/img/guides/guide-building-multi-agent-systems-with-shared-memory.png)
+![Building Multi-Agent Systems with Shared Memory Guide](/)
 
 **Multi-agent memory** sounds simple until you try to build it. One agent learns something useful. Another agent should benefit from it. A third agent should probably not see it. By the time you add users, teams, tools, and environments, “shared memory” stops being a feature checkbox and turns into an architecture problem.
 

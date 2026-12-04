@@ -8,7 +8,7 @@ Changelog for [`@vectorize-io/flowise-nodes-hindsight`](https://www.npmjs.com/pa
 
 For the source code, see [`hindsight-integrations/flowise`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/flowise).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.1.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/flowise/v0.1.1)
 

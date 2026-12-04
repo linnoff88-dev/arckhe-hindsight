@@ -5,11 +5,11 @@ slug: "2026/06/25/zapier-persistent-memory"
 date: 2026-06-25T13:00
 tags: [hindsight, zapier, integration, memory, agents, workflows, no-code, tutorial]
 description: "The Hindsight app for Zapier adds persistent memory to any Zap: Retain, Recall, and Reflect actions, plus triggers that start Zaps from memory events."
-image: /img/blog/zapier-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Zapier Persistent Memory with Hindsight](/img/blog/zapier-persistent-memory.png)
+![Zapier Persistent Memory with Hindsight](/)
 
 [Zapier](https://zapier.com) connects the thousands of apps most teams already run on (8,000+ by Zapier's count): Slack, Gmail, HubSpot, Notion, Sheets, Airtable, OpenAI. You wire them together into Zaps, and a trigger in one app sets off actions in others. What no Zap carries is memory. Every run starts from zero, so the workflow that triaged a support ticket this morning has no idea it ran yesterday, and the LLM step in the middle of your Zap only knows what you stuffed into that one prompt.
 
@@ -112,4 +112,4 @@ Recall returns the most relevant memories for a query; Reflect returns an LLM-sy
 
 - [What is agent memory?](https://vectorize.io/what-is-agent-memory): the foundational concepts behind recall, retention, and memory banks.
 - [Best AI agent memory systems](https://vectorize.io/articles/best-ai-agent-memory-systems): how the major agent memory frameworks compare.
-- [The memory layer every n8n workflow was missing](/blog/2026/05/07/n8n-persistent-memory): the same idea for n8n's workflow engine.
+- [The memory layer every n8n workflow was missing](/): the same idea for n8n's workflow engine.

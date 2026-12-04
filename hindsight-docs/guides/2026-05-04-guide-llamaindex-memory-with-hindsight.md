@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-04T15:00:00Z
 tags: [how-to, llamaindex, agent-frameworks, memory]
 description: "Add LlamaIndex persistent memory with Hindsight using HindsightMemory for auto recall and retain, or HindsightToolSpec when agents need explicit tools."
-image: /img/guides/guide-llamaindex-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add LlamaIndex Persistent Memory with Hindsight](/img/guides/guide-llamaindex-memory-with-hindsight.png)
+![Guide: Add LlamaIndex Persistent Memory with Hindsight](/)
 
 If you want **LlamaIndex persistent memory with Hindsight**, the smoothest setup is to use `HindsightMemory` for automatic recall and retain, then switch to `HindsightToolSpec` only when you want the agent to decide explicitly when memory tools should run. That gives LlamaIndex agents continuity across sessions without turning every workflow into manual memory plumbing.
 

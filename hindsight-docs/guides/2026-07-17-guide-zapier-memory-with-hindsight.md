@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, zapier, automation, memory]
 description: "Add Zapier memory with Hindsight using the Hindsight Zapier app, so your Zaps can retain, recall, and reflect on long-term memory across 7,000+ apps."
-image: /img/guides/guide-zapier-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Zapier Memory with Hindsight](/img/guides/guide-zapier-memory-with-hindsight.svg)
+![Guide: Add Zapier Memory with Hindsight](/)
 
 If you want **Zapier memory with Hindsight**, the setup is the Hindsight Zapier app. It adds three actions — Retain, Recall, and Reflect — plus instant triggers that start a Zap when a memory event fires. That gives your Zaps long-term memory instead of leaving every automation stateless, so context can flow between Hindsight and the thousands of apps Zapier connects.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, vapi, voice, memory]
 description: "Add Vapi memory with Hindsight using the hindsight-vapi webhook handler, so voice AI calls recall caller context at call start and retain the transcript when the call ends."
-image: /img/guides/guide-vapi-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Vapi Memory with Hindsight](/img/guides/guide-vapi-memory-with-hindsight.svg)
+![Guide: Add Vapi Memory with Hindsight](/)
 
 If you want **Vapi memory with Hindsight**, the cleanest setup is the `hindsight-vapi` webhook handler. A single handler recalls relevant memories at call start and injects them as `assistantOverrides`, then retains the full transcript when the call ends. That gives your Vapi voice assistant long-term memory across calls instead of forcing every call to start from scratch.
 

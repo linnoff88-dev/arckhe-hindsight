@@ -18,7 +18,7 @@ Each integration lives in its own subdirectory with its own README, configuratio
 | [**Devin Desktop**](./devin-desktop) | Native MCP server config + always-on recall/retain rule for Devin Desktop (formerly Windsurf). | `pip install hindsight-devin-desktop` |
 | [**Roo Code**](./roo-code) | Persistent memory for Roo Code VS Code extension. | See README |
 | [**Hermes (OpenAI Agents SDK)**](./hermes) | Memory layer for OpenAI Agents SDK. | See README |
-| [**Grok Build**](./grok-build) | Hooks for Grok Build (xAI). | See README |
+| [**Grok Build**](https://linnoff88-dev.github.io/arckhe-hindsight/) | Hooks for Grok Build (xAI). | See README |
 | [**Claude Code Skills**](./chat) | Skills integration for Claude Code agents. | See README |
 
 ## Agent frameworks
@@ -40,7 +40,7 @@ Each integration lives in its own subdirectory with its own README, configuratio
 | [**OpenAI Agents SDK**](./openai-agents) | `FunctionTool`-based memory. |
 | [**OpenHands**](./openhands) | Native MCP server config + recall/retain rule for OpenHands (formerly OpenDevin). |
 | [**NemoClaw**](./nemoclaw) | One-command setup for NemoClaw sandboxes. |
-| [**Right Agent**](./right-agent) | Native memory provider for Right Agent sandboxes. |
+| [**Right Agent**](https://linnoff88-dev.github.io/arckhe-hindsight/) | Native memory provider for Right Agent sandboxes. |
 | [**Pipecat**](./pipecat) | Memory nodes for Pipecat voice pipelines. |
 | [**AgentCore**](./agentcore) | Memory tools for AgentCore agents. |
 | [**Smolagents**](./smolagents) | Retain/recall/reflect tools for HuggingFace Smolagents. |

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, haystack, agents, memory]
 description: "Add Haystack memory with Hindsight using the hindsight-haystack package, so your agent can recall relevant memories and retain new facts across turns."
-image: /img/guides/guide-haystack-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Haystack Memory with Hindsight](/img/guides/guide-haystack-memory-with-hindsight.svg)
+![Guide: Add Haystack Memory with Hindsight](/)
 
 If you want **Haystack memory with Hindsight**, the cleanest setup is the `hindsight-haystack` package. It gives any Haystack `Agent` persistent long-term memory backed by Hindsight's retain, recall, and reflect APIs. That means your agent can remember facts across turns and sessions instead of starting cold every time.
 

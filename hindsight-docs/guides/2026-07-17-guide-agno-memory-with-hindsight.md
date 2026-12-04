@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, agno, agents, memory]
 description: "Add Agno memory with Hindsight using the hindsight-agno toolkit, so your agents recall relevant facts and retain what they learn across sessions."
-image: /img/guides/guide-agno-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Agno Memory with Hindsight](/img/guides/guide-agno-memory-with-hindsight.svg)
+![Guide: Add Agno Memory with Hindsight](/)
 
 If you want **Agno memory with Hindsight**, the cleanest setup is the `hindsight-agno` toolkit. It extends Agno's native `Toolkit` base class and gives your agent three memory tools — retain, recall, and reflect — so the agent can store what it learns, search for relevant facts, and reason over its own memory across sessions.
 

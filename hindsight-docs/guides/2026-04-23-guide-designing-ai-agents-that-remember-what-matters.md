@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, design, guide]
 description: "A practical guide to designing AI agents that remember what matters without storing everything, polluting recall, or overwhelming the active prompt."
-image: /img/guides/guide-designing-ai-agents-that-remember-what-matters.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Designing AI Agents That Remember What Matters](/img/guides/guide-designing-ai-agents-that-remember-what-matters.png)
+![Designing AI Agents That Remember What Matters](/)
 
 If you are trying to understand **designing AI agents that remember what matters**, start with the workflow instead of the buzzwords. The goal is not to make an agent remember everything. The goal is to make it remember the things that change future outcomes. That sounds obvious, but it is a design discipline. You need rules for what counts as durable, what stays local to the task, and what should never persist at all. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

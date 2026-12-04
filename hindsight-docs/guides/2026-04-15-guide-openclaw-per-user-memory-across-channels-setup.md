@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-15
 tags: [how-to, openclaw, memory, configuration]
 description: "Set up OpenClaw per-user memory across channels with Hindsight, choose the right bank granularity, and keep one user's context consistent everywhere."
-image: /img/blog/guide-openclaw-per-user-memory-across-channels-setup.png
+image: /
 hide_table_of_contents: true
 ---
 
-![OpenClaw Per-User Memory Across Channels Setup Guide](/img/blog/guide-openclaw-per-user-memory-across-channels-setup.png)
+![OpenClaw Per-User Memory Across Channels Setup Guide](/)
 
 If you want **OpenClaw per-user memory across channels**, the key is changing how the Hindsight plugin derives bank IDs. By default, `hindsight-openclaw` isolates memory by `agent`, `channel`, and `user`, which is a safe default but also means the same person can feel like a stranger in every new DM, thread, or room. That is great for strict isolation. It is not great if you want a user's preferences and ongoing context to follow them from one conversation to another.
 

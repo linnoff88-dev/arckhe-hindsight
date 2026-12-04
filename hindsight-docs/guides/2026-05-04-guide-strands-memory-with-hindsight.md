@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-04T15:00:00Z
 tags: [how-to, strands, agent-frameworks, memory]
 description: "Add Strands persistent memory with Hindsight using native tools, optional memory instructions, and stable per user banks across agent sessions."
-image: /img/guides/guide-strands-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Strands Persistent Memory with Hindsight](/img/guides/guide-strands-memory-with-hindsight.png)
+![Guide: Add Strands Persistent Memory with Hindsight](/)
 
 If you want **Strands persistent memory with Hindsight**, the simplest pattern is to create Hindsight tools for retain, recall, and reflect, then optionally add recalled memory to the system prompt with `memory_instructions()`. That gives a Strands agent durable continuity across sessions while keeping the rest of the SDK usage familiar.
 

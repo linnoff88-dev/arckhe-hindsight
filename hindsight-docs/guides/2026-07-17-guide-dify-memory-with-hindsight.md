@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, dify, agents, memory]
 description: "Add Dify memory with Hindsight using a plugin that adds Retain, Recall, and Reflect tools you can drop into any Dify workflow, chatflow, or agent app."
-image: /img/guides/guide-dify-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Dify Memory with Hindsight](/img/guides/guide-dify-memory-with-hindsight.svg)
+![Guide: Add Dify Memory with Hindsight](/)
 
 If you want **Dify memory with Hindsight**, the cleanest setup is the Hindsight Dify plugin. It adds three tools — Retain, Recall, and Reflect — that drop into any Dify workflow alongside your other LLM, search, and tool nodes. That gives Dify long-term memory across runs instead of forcing every workflow execution to start stateless.
 

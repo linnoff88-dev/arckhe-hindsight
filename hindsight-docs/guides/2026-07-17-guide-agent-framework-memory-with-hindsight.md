@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, agent-framework, agents, memory]
 description: "Add Microsoft Agent Framework memory with Hindsight using the hindsight-agent-framework context provider, so every agent run recalls relevant context before it runs and retains the conversation after."
-image: /img/guides/guide-agent-framework-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Microsoft Agent Framework Memory with Hindsight](/img/guides/guide-agent-framework-memory-with-hindsight.svg)
+![Guide: Add Microsoft Agent Framework Memory with Hindsight](/)
 
 If you want **Microsoft Agent Framework memory with Hindsight**, the cleanest setup is the `hindsight-agent-framework` context provider. You pass a `HindsightProvider` to your agent's `context_providers`, and from then on every agent run recalls relevant memories into the agent's context before it runs and retains the conversation afterward. That gives your agent long-term memory across runs and processes instead of forgetting everything between sessions.
 

@@ -8,7 +8,7 @@ description: "Add long-term memory to your CrewAI agent crews. Hindsight provide
 
 Persistent memory for AI agent crews via [CrewAI](https://github.com/crewAIInc/crewAI). Give your crews long-term memory with fact extraction, entity tracking, and temporal awareness.
 
-[View Changelog →](/changelog/integrations/crewai)
+[View Changelog →](/)
 
 ## Features
 
@@ -65,7 +65,7 @@ If you're running Hindsight locally with `./scripts/dev/start-api.sh`, swap the 
 configure(hindsight_api_url="http://localhost:8888")
 ```
 
-See the [installation guide](/developer/installation) for self-hosting setup.
+See the [installation guide](/) for self-hosting setup.
 
 ## How It Works
 

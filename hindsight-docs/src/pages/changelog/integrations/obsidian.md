@@ -8,7 +8,7 @@ Changelog for [`@vectorize-io/hindsight-obsidian`](https://www.npmjs.com/package
 
 For the source code, see [`hindsight-integrations/obsidian`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/obsidian).
 
-← [Back to main changelog](/changelog)
+← [Back to main changelog](/)
 
 ## [0.3.1](https://github.com/vectorize-io/arckhe-hindsight/tree/integrations/obsidian/v0.3.1)
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, eliza, agents, memory]
 description: "Add elizaOS memory with Hindsight using the @vectorize-io/hindsight-eliza plugin, so your agent recalls relevant memories before each model call and retains conversations after each turn."
-image: /img/guides/guide-eliza-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add elizaOS Memory with Hindsight](/img/guides/guide-eliza-memory-with-hindsight.svg)
+![Guide: Add elizaOS Memory with Hindsight](/)
 
 If you want **elizaOS memory with Hindsight**, the cleanest setup is the `@vectorize-io/hindsight-eliza` plugin. You add it to your character's plugin list, and it registers two components on the agent: a provider that recalls relevant memories into the prompt before each model call, and an evaluator that retains conversation messages after each turn. That gives your elizaOS agent long-term memory across conversations instead of forgetting everything between turns.
 

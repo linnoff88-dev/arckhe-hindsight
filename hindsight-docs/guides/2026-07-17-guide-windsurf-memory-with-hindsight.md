@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, windsurf, coding-agents, memory]
 description: "Add Windsurf memory with Hindsight using the hindsight-windsurf CLI, which wires the Hindsight MCP server into Windsurf plus an always-on recall/retain rule so Cascade remembers across tasks."
-image: /img/guides/guide-windsurf-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Windsurf Memory with Hindsight](/img/guides/guide-windsurf-memory-with-hindsight.svg)
+![Guide: Add Windsurf Memory with Hindsight](/)
 
 If you want **Windsurf memory with Hindsight**, the cleanest setup is the `hindsight-windsurf` CLI. One `init` command connects Windsurf's Cascade agent to the Hindsight MCP server and adds an always-on rule telling the agent to recall relevant memory before a task and retain durable facts as it works. That gives Windsurf long-term memory across tasks instead of forcing every new conversation to rediscover the same project context.
 

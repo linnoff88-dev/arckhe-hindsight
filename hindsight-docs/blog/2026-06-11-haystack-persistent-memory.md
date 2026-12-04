@@ -5,11 +5,11 @@ slug: "2026/06/11/haystack-persistent-memory"
 date: 2026-06-11T13:00
 tags: [haystack, memory, persistent-memory, hindsight, agents, tutorial]
 description: "Add persistent long-term memory to any Haystack agent with Hindsight. Three Haystack Tools (retain, recall, reflect) plus an optional HindsightMemoryWrapper that injects memories before each turn and stores the transcript after."
-image: /img/blog/haystack-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Haystack Persistent Memory with Hindsight](/img/blog/haystack-persistent-memory.png)
+![Haystack Persistent Memory with Hindsight](/)
 
 [Haystack](https://haystack.deepset.ai/) is deepset's open-source framework for building production LLM applications: pipelines, agents, RAG, the whole stack. The `Agent` component handles tool use and conversation control well, but it's stateless across runs. The next session starts cold.
 
@@ -188,6 +188,6 @@ Self-hosting works the same way once you point `base_url` at your local instance
 ## Next Steps
 
 - **Hindsight Cloud:** [ui.hindsight.vectorize.io](https://ui.hindsight.vectorize.io)
-- **Integration docs:** [Haystack + Hindsight](/sdks/integrations/haystack)
+- **Integration docs:** [Haystack + Hindsight](/)
 - **Source:** [`vectorize-io/arckhe-hindsight/hindsight-integrations/haystack`](https://github.com/vectorize-io/arckhe-hindsight/tree/main/hindsight-integrations/haystack)
-- **Hindsight API reference:** [API quickstart](/developer/api/quickstart)
+- **Hindsight API reference:** [API quickstart](/)

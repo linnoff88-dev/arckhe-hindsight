@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-15
 tags: [comparison, openclaw, memory, setup]
 description: "Compare OpenClaw local vs cloud memory setup with Hindsight, including setup, privacy, shared memory, maintenance, and when each option fits best."
-image: /img/blog/comparison-openclaw-local-vs-cloud-memory-setup-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![OpenClaw Local vs Cloud Memory Setup with Hindsight](/img/blog/comparison-openclaw-local-vs-cloud-memory-setup-with-hindsight.png)
+![OpenClaw Local vs Cloud Memory Setup with Hindsight](/)
 
 If you are deciding between **OpenClaw local vs cloud memory setup with Hindsight**, the real question is not just where memory runs. It is what kind of operational tradeoff you want. Local mode gives you a self-contained memory stack on the same machine as OpenClaw. Cloud mode gives you a managed Hindsight endpoint that OpenClaw talks to over the network. Both give you automatic retention and automatic recall. The difference is where the infrastructure lives, how credentials are managed, and how easy it is to share memory across machines.
 

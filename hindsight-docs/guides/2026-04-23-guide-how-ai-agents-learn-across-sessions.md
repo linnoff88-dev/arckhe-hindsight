@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-23T14:00:00Z
 tags: [agents, memory, sessions, guide]
 description: "How AI agents learn across sessions when memory captures durable preferences, facts, and outcomes instead of resetting from scratch every time."
-image: /img/guides/guide-how-ai-agents-learn-across-sessions.png
+image: /
 hide_table_of_contents: true
 ---
 
-![How AI Agents Learn Across Sessions](/img/guides/guide-how-ai-agents-learn-across-sessions.png)
+![How AI Agents Learn Across Sessions](/)
 
 If you are trying to understand **how AI agents learn across sessions**, start with the workflow instead of the buzzwords. When people say an agent learns across sessions, they usually do not mean model weights are changing on the fly. They mean the system is using memory to carry useful context from one interaction into the next. That distinction is helpful because it keeps the design practical. Cross-session learning is usually a memory problem, not a fine-tuning problem. If you want the implementation details behind the ideas here, keep [the docs home](https://hindsight.vectorize.io/docs), [the quickstart guide](https://hindsight.vectorize.io/docs/quickstart), [Hindsight's retain API](https://hindsight.vectorize.io/docs/api/retain), and [Hindsight's recall API](https://hindsight.vectorize.io/docs/api/recall) nearby while you read.
 

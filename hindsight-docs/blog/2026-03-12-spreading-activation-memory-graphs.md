@@ -4,10 +4,10 @@ description: "How Hindsight answers questions about a period of time by walking 
 authors: [chrislatimer]
 date: 2026-03-12T12:00
 tags: [retrieval, graph, temporal, spreading-activation, memory, deep-dive]
-image: /img/blog/spreading-activation-memory-graphs.png
+image: /
 ---
 
-![Hindsight — Stories, Not Rows](/img/blog/spreading-activation-memory-graphs.png)
+![Hindsight — Stories, Not Rows](/)
 
 Most retrieval systems treat time as a filter. We treat it as a dimension to traverse.
 

@@ -5,11 +5,11 @@ slug: "2026/09/22/move-a-memory-bank"
 date: 2026-09-22T15:00
 tags: [hindsight, agent-memory, banks, transfer, migration, release]
 description: "Clone a memory bank in one call, export and import it with an explicit scope, or rename it in place. What travels, what gets rebuilt, and where it will bite you."
-image: /img/blog/move-a-memory-bank.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Moving a memory bank: what travels, what gets rebuilt, and what stays behind](/img/blog/move-a-memory-bank.png)
+![Moving a memory bank: what travels, what gets rebuilt, and what stays behind](/)
 
 Picking a bank id used to be a one-way door. You chose `support` when you should have chosen `support-prod`, or you scoped one bank per customer when you wanted one per workspace, and the only fix was re-ingesting everything through a pipeline that costs real LLM money.
 

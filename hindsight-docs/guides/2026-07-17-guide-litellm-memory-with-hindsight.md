@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, litellm, agents, memory]
 description: "Add LiteLLM memory with Hindsight using the hindsight-litellm package, so every completion recalls relevant memories before the LLM call and stores the conversation after."
-image: /img/guides/guide-litellm-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add LiteLLM Memory with Hindsight](/img/guides/guide-litellm-memory-with-hindsight.svg)
+![Guide: Add LiteLLM Memory with Hindsight](/)
 
 If you want **LiteLLM memory with Hindsight**, the cleanest setup is the `hindsight-litellm` package. It sits in front of your LiteLLM completions, injects relevant memories into the prompt before each call, and stores the conversation afterward. That gives any LLM application long-term memory across sessions instead of forcing every new call to start from a blank slate.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, pipecat, voice, memory]
 description: "Give a Pipecat voice agent per-caller cross-call memory with Hindsight, so a returning caller never has to re-explain who they are."
-image: /img/guides/guide-pipecat-voice-memory-across-calls.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Voice Agents That Remember Callers Across Calls with Pipecat](/img/guides/guide-pipecat-voice-memory-across-calls.svg)
+![Guide: Voice Agents That Remember Callers Across Calls with Pipecat](/)
 
 If you want a Pipecat voice agent to **remember callers across calls**, the trick is not a bigger prompt — it is a memory bank scoped to the caller. When the same person calls back next week, the agent should already know who they are, what they asked for last time, and what they prefer, instead of making them re-explain everything from scratch.
 

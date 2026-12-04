@@ -5,11 +5,11 @@ slug: "2026/10/05/paperclip-agent-memory"
 date: 2026-10-05T12:00
 tags: [hindsight, paperclip, agent-memory, multi-agent, banks, integrations]
 description: "Paperclip gives agents an org chart. Hindsight's bankGranularity decides what each agent is allowed to remember about the others."
-image: /img/blog/paperclip-agent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Paperclip gives agents an org chart; bankGranularity decides where the memory lines are drawn](/img/blog/paperclip-agent-memory.png)
+![Paperclip gives agents an org chart; bankGranularity decides where the memory lines are drawn](/)
 
 You have two agents working for the same company.
 

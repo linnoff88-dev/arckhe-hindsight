@@ -5,11 +5,11 @@ slug: "2026/08/14/hindsight-20k-stars"
 date: 2026-08-14T12:00
 tags: [hindsight, agent-memory, open-source, milestone, changelog]
 description: "Hindsight just crossed 20,000 GitHub stars in under ten months and 67 releases. Here's the timeline: every major capability we shipped, version by version."
-image: /img/blog/hindsight-20k-stars.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hindsight at 20,000 stars: a release timeline from the first open-source commit in December 2025 to v0.9.1](/img/blog/hindsight-20k-stars.png)
+![Hindsight at 20,000 stars: a release timeline from the first open-source commit in December 2025 to v0.9.1](/)
 
 We open-sourced Hindsight in December 2025. Nine months and **67 releases** later, it just crossed **20,000 GitHub stars**. Across those releases we shipped **more than 900 tracked changes** — new capabilities, integrations, and hardening. The stars are the side effect. The releases are the story, so here is the real one: how an agent-memory engine went from a first public commit to what it is today, version by version.
 

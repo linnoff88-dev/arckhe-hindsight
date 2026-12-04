@@ -5,11 +5,11 @@ slug: "2026/09/30/per-scope-consolidation-strategies"
 date: 2026-09-30T14:00
 tags: [hindsight, agent-memory, consolidation, observations, multi-tenant, privacy, deep-dive]
 description: "Hindsight 0.10.2 lets each observation scope consolidate under its own mission. The company-wide view can record trends while a user's own scope keeps the detail, from the same facts."
-image: /img/blog/per-scope-consolidation.png
+image: /
 hide_table_of_contents: true
 ---
 
-![One fact, consolidated under a different mission for each scope: full detail for the user, trends only for the company](/img/blog/per-scope-consolidation.png)
+![One fact, consolidated under a different mission for each scope: full detail for the user, trends only for the company](/)
 
 In July we wrote a [field guide to structuring agent memory](https://hindsight.vectorize.io/blog/2026/07/16/bank-strategy-agent-memory), and framed the central decision as a trap with two jaws:
 

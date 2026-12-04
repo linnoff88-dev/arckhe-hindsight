@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [cli, linux, arm64, guide]
 description: "Run Hindsight CLI on Linux ARM64 using the new release asset, then configure profiles, API access, and daily memory commands on Pi or ARM hosts."
-image: /img/guides/guide-run-hindsight-cli-on-linux-arm64.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Run Hindsight CLI on Linux ARM64 Without Workarounds](/img/guides/guide-run-hindsight-cli-on-linux-arm64.png)
+![Run Hindsight CLI on Linux ARM64 Without Workarounds](/)
 
 If you want to **run Hindsight CLI on Linux ARM64**, the setup is finally straightforward. The latest release flow now ships a first class `hindsight-linux-arm64` asset, which means Raspberry Pi boxes, Graviton instances, and small ARM servers no longer need a local rebuild or an unofficial copy step just to get the CLI running. If you want the surrounding docs while you work, keep [the CLI reference](https://hindsight.vectorize.io/cli), [the installation guide](https://hindsight.vectorize.io/installation), [the quickstart guide](https://hindsight.vectorize.io/developer/api/quickstart), and [the docs home](https://hindsight.vectorize.io) nearby.
 

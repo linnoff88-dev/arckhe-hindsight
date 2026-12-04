@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-16
 tags: [how-to, mcp, multi-tool, memory]
 description: "Share one Hindsight memory bank across AI tools so Claude, ChatGPT, coding agents, and MCP clients can reliably build on the same long-term context."
-image: /img/blog/guide-share-one-hindsight-memory-across-ai-tools.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Share One Hindsight Memory Across AI Tools](/img/blog/guide-share-one-hindsight-memory-across-ai-tools.png)
+![Guide: Share One Hindsight Memory Across AI Tools](/)
 
 If you want to **share one Hindsight memory across AI tools**, the core pattern is to route several clients to the same bank on purpose. That lets one tool retain useful context and another tool pick it up later through recall or reflect. Instead of every assistant starting from zero, they build on a shared long-term memory layer.
 

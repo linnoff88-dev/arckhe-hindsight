@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-26T12:00
 tags: [integrations, paperclip, agents, memory, guide, tutorial]
 description: "Give every Paperclip agent long-term memory with one plugin install. Agents recall context before runs and retain learnings after, no code changes needed."
-image: /img/blog/paperclip-persistent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Adding Persistent Memory to Paperclip Agents with Hindsight](/img/blog/paperclip-persistent-memory.png)
+![Adding Persistent Memory to Paperclip Agents with Hindsight](/)
 
 [Paperclip](https://github.com/paperclipai/paperclip) treats AI agents like employees. You define an org chart, assign roles, set budgets, and let agents work autonomously within that structure. 67,000+ GitHub stars since March 2026. Five adapter types. A plugin system that extends every agent without touching their code.
 
@@ -171,5 +171,5 @@ One plugin install. Zero code changes. Memory that grows with every run your age
 
 - [What Is Agent Memory?](https://vectorize.io/what-is-agent-memory/), foundational concepts behind how AI agents retain context
 - [Best AI Agent Memory Systems in 2026](https://vectorize.io/articles/best-ai-agent-memory-systems/), comparison of all major agent memory frameworks
-- [Why Every Agent Harness Needs a Memory Layer](/blog/2026/05/04/agent-harness-needs-memory), the broader argument for persistent memory in agent runtimes
+- [Why Every Agent Harness Needs a Memory Layer](/), the broader argument for persistent memory in agent runtimes
 - [Paperclip integration docs](https://hindsight.vectorize.io/integrations/paperclip), full configuration reference and bank ID format details

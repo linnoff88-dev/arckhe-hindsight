@@ -5,11 +5,11 @@ slug: "2026/07/24/recall-vs-reflect"
 date: 2026-07-24T12:00
 tags: [hindsight, agent-memory, recall, reflect, how-it-works, deep-dive]
 description: "Hindsight gives your agent two ways to read its memory. recall retrieves the relevant facts (no LLM, instant). reflect reasons across them to synthesize an answer. When to use each."
-image: /img/blog/recall-vs-reflect.png
+image: /
 hide_table_of_contents: true
 ---
 
-![recall retrieves the relevant facts, reflect reasons across them to synthesize an answer](/img/blog/recall-vs-reflect.png)
+![recall retrieves the relevant facts, reflect reasons across them to synthesize an answer](/)
 
 Your agent writes to agent memory with `retain`. But there are two ways to read it back, and they are constantly confused because both take a query and return something useful. `recall` and `reflect` are not two names for the same thing. One is a search engine. The other is an analyst. Pick the wrong one and you either pay for an LLM call you did not need, or you get a pile of raw facts when you wanted an answer.
 
@@ -37,7 +37,7 @@ Two knobs shape it:
 - **`budget`** (`low`, `mid`, `high`) controls how deep the search goes, roughly 100, 300, or 1000 units of graph traversal by default. Higher budget finds more, at slightly more work.
 - **`max_tokens`** caps how much comes back. Hindsight returns facts until the budget is hit and stops before overflowing it.
 
-You also get query-time filters: `tags` and `tags_match` to scope by label, and a `query_timestamp` to anchor relative dates like "last week" and bias recency. The full parameter list lives in the [recall API reference](/developer/api/recall).
+You also get query-time filters: `tags` and `tags_match` to scope by label, and a `query_timestamp` to anchor relative dates like "last week" and bias recency. The full parameter list lives in the [recall API reference](/).
 
 Reach for `recall` when you want to load relevant context into a prompt before the model answers, or when you want to show a user the actual stored facts. It answers "what do I know about this?" and hands you the raw material.
 
@@ -61,7 +61,7 @@ Because there is an LLM in the loop, `reflect` can do things `recall` structural
 
 Its knobs mean something different too. `budget` here controls how many iterations the agent gets, so how thoroughly it explores before answering (`high` is deeper, and costs more). `max_tokens` limits only the length of the final written answer, not how much it retrieves along the way.
 
-The tradeoff is the point: `reflect` makes one or more model calls, so it is slower and costs real tokens. Hindsight caches the stable prompt prefix across the loop to soften that, but a reflection is fundamentally more expensive than a lookup. You do not run it on every keystroke. Every option is documented in the [reflect API reference](/developer/api/reflect).
+The tradeoff is the point: `reflect` makes one or more model calls, so it is slower and costs real tokens. Hindsight caches the stable prompt prefix across the loop to soften that, but a reflection is fundamentally more expensive than a lookup. You do not run it on every keystroke. Every option is documented in the [reflect API reference](/).
 
 ## The difference in one table
 
@@ -111,6 +111,6 @@ Yes. Set `include_based_on` and it returns the exact memories, mental models, an
 
 ## Further reading
 
-- [Inside retain()](/blog/2026/07/13/inside-retain-agent-memory): how those facts get written and consolidated in the first place.
-- [One bank or many?](/blog/2026/07/16/bank-strategy-agent-memory): the boundary that both recall and reflect operate within.
-- [Your 1M-token context window is not memory](/blog/2026/07/22/context-window-is-not-memory): why you retrieve a small slice instead of pasting everything.
+- [Inside retain()](/): how those facts get written and consolidated in the first place.
+- [One bank or many?](/): the boundary that both recall and reflect operate within.
+- [Your 1M-token context window is not memory](/): why you retrieve a small slice instead of pasting everything.

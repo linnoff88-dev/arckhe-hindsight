@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, opencode, multi-agent, memory]
 description: "Give a whole engineering team one shared OpenCode memory bank with Hindsight, so every developer's sessions draw from the same conventions, known bugs, and past decisions."
-image: /img/guides/guide-opencode-team-shared-memory.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Team Memory with OpenCode — Shared Banks for Engineering Conventions](/img/guides/guide-opencode-team-shared-memory.svg)
+![Guide: Team Memory with OpenCode — Shared Banks for Engineering Conventions](/)
 
 If you run OpenCode across an engineering team, the highest-leverage move is **team memory**: a single shared Hindsight bank that every developer's OpenCode sessions read from and write to. Instead of each person's setup relearning the same conventions, known bugs, and past decisions, the whole team draws from one institutional memory.
 

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-07-17
 tags: [how-to, gemini-spark, agents, memory]
 description: "Add Gemini Spark memory with Hindsight by registering Hindsight's MCP server, so Spark can recall relevant context and retain what it learns across sessions."
-image: /img/guides/guide-gemini-spark-memory-with-hindsight.svg
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add Gemini Spark Memory with Hindsight](/img/guides/guide-gemini-spark-memory-with-hindsight.svg)
+![Guide: Add Gemini Spark Memory with Hindsight](/)
 
 If you want **Gemini Spark memory with Hindsight**, the setup is to register Hindsight's MCP server in Spark's config. Spark runs on Google's cloud infrastructure, so there is no plugin host where Hindsight code runs alongside Spark's agent loop. The only third-party extension surface is MCP, and Spark has a built-in MCP client that can call Hindsight's `recall` and `retain` tools.
 

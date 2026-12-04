@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-21T12:00:00Z
 tags: [comparison, rag, agents, memory]
 description: "Agent memory vs RAG is not an either-or slogan. This guide explains when Hindsight fits better, when RAG is enough, and when a hybrid makes sense."
-image: /img/guides/comparison-hindsight-vs-rag-for-ai-agents.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Hindsight vs RAG for AI Agents, and When to Use Each](/img/guides/comparison-hindsight-vs-rag-for-ai-agents.png)
+![Hindsight vs RAG for AI Agents, and When to Use Each](/)
 
 If you are weighing **agent memory vs RAG**, the wrong move is to treat them as interchangeable. They solve related problems, but not the same one. RAG is about retrieving useful documents or chunks for a query. Hindsight is about giving agents persistent memory, meaning the system can accumulate facts, link entities, preserve time, and recall what matters across sessions.
 

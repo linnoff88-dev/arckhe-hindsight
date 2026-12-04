@@ -4,12 +4,12 @@ authors: [benfrank241]
 date: 2026-04-24
 tags: [hindsight-cloud, mcp, oauth, chatgpt, perplexity, memory, connectors]
 description: "Use Hindsight's MCP integration to add persistent memory to ChatGPT and Perplexity. Store conversations, knowledge, and insights, then recall them across future sessions with OAuth-secured connections."
-image: /img/blog/openai-perplexity-mcp-memory.png
+image: /
 ---
 
 # Connect ChatGPT and Perplexity to Hindsight for Long-Term Memory
 
-![Connect ChatGPT and Perplexity to Hindsight](/img/blog/openai-perplexity-mcp-memory.png)
+![Connect ChatGPT and Perplexity to Hindsight](/)
 
 [ChatGPT](https://chatgpt.com) and [Perplexity](https://www.perplexity.ai) are powerful AI tools, but conversation history doesn't persist across separate chats. ChatGPT has built-in memory for personal preferences, but knowledge from specific conversations (research, decisions, code) is lost when you start a new thread. [Hindsight](https://ui.hindsight.vectorize.io) adds persistent, searchable memory that carries context forward through the Model Context Protocol (MCP).
 

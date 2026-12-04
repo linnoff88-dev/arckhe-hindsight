@@ -5,11 +5,11 @@ slug: "2026/08/28/cross-encoder-reranking-agent-memory"
 date: 2026-08-28T12:00
 tags: [hindsight, agent-memory, recall, reranking, cross-encoder, retrieval, deep-dive]
 description: "Retrieval hands the reranker a few hundred plausible memories. What happens next decides what your agent actually sees. Inside Hindsight's cross-encoder stage: score normalization, multiplicative boosts, candidate budgets, and how to make recall fail open."
-image: /img/blog/cross-encoder-reranking-agent-memory.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Cross-encoder reranking in Hindsight: fused candidates scored jointly against the query, then adjusted by recency, temporal proximity, and evidence strength](/img/blog/cross-encoder-reranking-agent-memory.png)
+![Cross-encoder reranking in Hindsight: fused candidates scored jointly against the query, then adjusted by recency, temporal proximity, and evidence strength](/)
 
 Retrieval is the part everyone talks about. Embeddings, BM25, graph traversal, time windows: pick your arms, fuse the rankings, ship it.
 
@@ -225,7 +225,7 @@ That's a reasonable trade for a bank used as plain retrieval over uniform chunks
 A bi-encoder embeds the query and the document separately and compares the two vectors, which means documents can be embedded ahead of time and indexed. A cross-encoder feeds the query and document through the model together and outputs a relevance score directly. It's substantially more accurate and can't be precomputed, so it's used to rerank a shortlist rather than to search.
 
 **Does reranking replace hybrid search?**
-No. Reranking reorders candidates; it can't retrieve something the arms never returned. If a memory doesn't survive retrieval and fusion, no reranker will rescue it. The two solve different problems — see [Knowledge Graphs vs. Vector Search for Agent Memory](/blog/2026/08/24/knowledge-graphs-vs-vector-search-agent-memory).
+No. Reranking reorders candidates; it can't retrieve something the arms never returned. If a memory doesn't survive retrieval and fusion, no reranker will rescue it. The two solve different problems — see [Knowledge Graphs vs. Vector Search for Agent Memory](/).
 
 **How many candidates should I rerank?**
 The default of 300 is a reasonable balance. Raising it improves recall depth at a roughly linear cost in cross-encoder calls, which dominate a large recall's latency. If you need cheap low-budget recalls and thorough high-budget ones, use the per-budget overrides rather than moving the flat cap.
@@ -241,9 +241,9 @@ Only if you turn that on. `HINDSIGHT_API_RERANKER_SEND_BANK_AS_HEADER` adds an `
 
 ## Learn more
 
-- [Recall vs. Reflect: Two Ways to Query Agent Memory](/blog/2026/07/24/recall-vs-reflect) — where reranking sits in the wider query path
-- [Knowledge Graphs vs. Vector Search for Agent Memory](/blog/2026/08/24/knowledge-graphs-vs-vector-search-agent-memory) — why multiple retrieval arms exist in the first place
-- [Inside retain(): How One Sentence Becomes Memory](/blog/2026/07/13/inside-retain-agent-memory) — how the facts being reranked got there
-- [Mental Models: A Deep Dive](/blog/2026/06/05/mental-models-deep-dive) — what Hindsight builds on top of consolidated observations
+- [Recall vs. Reflect: Two Ways to Query Agent Memory](/) — where reranking sits in the wider query path
+- [Knowledge Graphs vs. Vector Search for Agent Memory](/) — why multiple retrieval arms exist in the first place
+- [Inside retain(): How One Sentence Becomes Memory](/) — how the facts being reranked got there
+- [Mental Models: A Deep Dive](/) — what Hindsight builds on top of consolidated observations
 
 Hindsight is open source. The reranking stage lives in `hindsight-api-slim/hindsight_api/engine/search/reranking.py`, and every setting above is documented in the [configuration reference](https://hindsight.vectorize.io/docs/developer/configuration).

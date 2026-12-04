@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-05-04T15:00:00Z
 tags: [how-to, crewai, multi-agent, memory]
 description: "Add CrewAI persistent memory with Hindsight using ExternalMemory, HindsightStorage, and optional per agent banks so repeated crew runs build on earlier work."
-image: /img/guides/guide-crewai-memory-with-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![Guide: Add CrewAI Persistent Memory with Hindsight](/img/guides/guide-crewai-memory-with-hindsight.png)
+![Guide: Add CrewAI Persistent Memory with Hindsight](/)
 
 If you want **CrewAI persistent memory with Hindsight**, the cleanest approach is to plug `HindsightStorage` into CrewAI's `ExternalMemory` interface and let CrewAI search memory before tasks while Hindsight stores task outputs after they complete. That gives recurring crews real continuity instead of treating every kickoff like a blank slate.
 

@@ -4,10 +4,10 @@ description: "Claude Code subagents (Plan, Explore, general-purpose, custom) eac
 authors: [benfrank241]
 date: 2026-05-06
 tags: [memory, agents, hindsight, claude-code, subagents, tutorial]
-image: /img/blog/claude-code-subagents-memory.png
+image: /
 ---
 
-![Your Claude Code Subagents Don't Share What They Learn](/img/blog/claude-code-subagents-memory.png)
+![Your Claude Code Subagents Don't Share What They Learn](/)
 
 [Claude Code's subagent system](https://docs.claude.com/en/docs/claude-code/sub-agents) is one of the best things to ship in the harness layer this year. You can delegate work to specialized agents — `Plan` to think through a strategy, `Explore` to crawl the codebase, `general-purpose` to handle a multi-step task, or any custom subagent you define under `.claude/agents/`. Each one runs in its own context, with its own system prompt and tools, and reports back when it's done.
 

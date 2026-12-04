@@ -5,11 +5,11 @@ slug: "2026/07/03/architxt-hindsight-temporal-mosaic"
 date: 2026-07-03T12:00
 tags: [hindsight, architxt, integration, memory, temporal, enterprise-architecture, community, tutorial]
 description: "How architxt uses Hindsight as a time-aware agent memory layer to turn fragmented enterprise architecture documents into a queryable, current-state Temporal Mosaic."
-image: /img/blog/architxt-hindsight.png
+image: /
 hide_table_of_contents: true
 ---
 
-![From documents to decisions: architxt and Hindsight](/img/blog/architxt-hindsight.png)
+![From documents to decisions: architxt and Hindsight](/)
 
 Every enterprise system is described somewhere. The problem is *where*.
 
@@ -28,7 +28,7 @@ architxt is a document processing pipeline and research framework, accessed via 
 - **Mental models**: reusable LLM prompts that analyse an entity from a specific angle (capabilities, interfaces, summaries). These allow for quick retrieval of common dimensions per entity.
 - **A temporal mosaic**: research and query extraction of the best-known state of each entity, regardless of when the source document was written.
 
-![architxt detects and normalises entities across a document, mapping aliases back to a single entity.](/img/blog/architxt-entity-detection.png)
+![architxt detects and normalises entities across a document, mapping aliases back to a single entity.](/)
 
 The key insight is that **knowledge freshness is not document freshness**. A 2020 component design is still valid if that component has not changed, even if the rest of the system was rewritten twice since. architxt tracks which document touched which entity, when, and lets you reason across the whole corpus without pretending there is a single "as-is" document.
 
@@ -56,7 +56,7 @@ In practice, the same entity is rarely called the same thing in every document. 
 
 To make this work across time, entities are embedded into documents with a stable ID, using a lightweight tagging convention such as `Billing Engine (SYS-001)`. The human name can change ("Billing Engine" might become "Billing Platform" in a later design) but the stable ID survives. architxt then resolves the current name against the stable ID, so references from older documents remain usable even after naming conventions shift.
 
-![The entity namespace in architxt: stable IDs, aliases, and the documents each entity appears in.](/img/blog/architxt-entities.png)
+![The entity namespace in architxt: stable IDs, aliases, and the documents each entity appears in.](/)
 
 This is why the minimum viable input matters. Good metadata and tags make recall precise. A stable, aliased entity namespace makes composition across documents and across years possible. The rest, mental models, reflections, and the temporal mosaic, builds on top of that foundation.
 
@@ -74,7 +74,7 @@ Two Hindsight primitives make this work:
 
 Together, retain and reflect mean the mosaic updates incrementally. New documents are ingested, facts are retained, and mental models are re-run. The "current state" is not rebuilt from scratch; it is the latest layer of a continuously updated knowledge stack.
 
-![Comparing architxt's mental models against a remote Hindsight bank: only on architxt, on both, or only on the bank.](/img/blog/architxt-hindsight-compare.png)
+![Comparing architxt's mental models against a remote Hindsight bank: only on architxt, on both, or only on the bank.](/)
 
 ## The Temporal Mosaic: current state without a single source of truth
 
@@ -97,7 +97,7 @@ For example:
 - "Which capabilities does the order processing system support, and which documents describe them?"
 - "Has the data model for customer records changed since the 2022 platform migration?"
 
-![A grounded capability summary for one entity, synthesised from the source documents and organised into facets such as capabilities and interfaces.](/img/blog/architxt-grounded-answer.png)
+![A grounded capability summary for one entity, synthesised from the source documents and organised into facets such as capabilities and interfaces.](/)
 
 Hindsight returns grounded answers. Each claim is tied back to the document and observation it came from, so you can verify it rather than trust a generated summary. If two documents disagree, that disagreement is surfaced rather than smoothed over. This turns document search from a guessing game into a structured query.
 

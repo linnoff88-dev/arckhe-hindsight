@@ -7,7 +7,7 @@ description: "Add long-term memory to Claude Code with Hindsight. Automatically 
 # Claude Code
 
 :::warning Superseded by the Coding Agents plugin
-**The Claude Code plugin** is superseded by the [Coding Agents plugin](/sdks/integrations/coding-agents) — one
+**The Claude Code plugin** is superseded by the [Coding Agents plugin](/) — one
 package covering Claude Code, Codex, opencode, Kilo, Cursor, Copilot, Grok, Antigravity, Devin and Cline and other CLI agents, with a per-repo memory bank they all share instead
 of one bank per agent.
 
@@ -32,16 +32,16 @@ belong to this repo means reading the local transcripts anyway.
 **Nothing else carries over.** The old `recall*` and `retain*` settings, missions and bank-naming
 options describe a pipeline this package replaced. Bank naming changes too — one bank per repo,
 shared by every agent. See
-[Migrating from the per-agent plugins](/sdks/integrations/coding-agents#migrating-from-the-per-agent-plugins).
+[Migrating from the per-agent plugins](/#migrating-from-the-per-agent-plugins).
 :::
 
 
 Biomimetic long-term memory for [Claude Code](https://docs.anthropic.com/en/docs/claude-code) using [Hindsight](https://vectorize.io/hindsight). Automatically captures conversations, recalls relevant context, and exposes knowledge tools and a subagent-creation skill so Claude can read and write its own memory.
 
-[View Changelog →](/changelog/integrations/claude-code)
+[View Changelog →](/)
 
 :::tip Works in Grok Build too
-Grok Build is installed by the [Coding Agents plugin](/sdks/integrations/coding-agents#-grok-build).
+Grok Build is installed by the [Coding Agents plugin](/#-grok-build).
 :::
 
 ## Quick Start

@@ -4,11 +4,11 @@ authors: [benfrank241]
 date: 2026-04-28T14:00:00Z
 tags: [mental-models, tags, control-plane, guide]
 description: "使用 Hindsight 心理模型标签与新列表视图、服务器端标签建议以及更安全的刷新和反射工作流过滤。"
-image: /img/guides/guide-use-mental-model-tags-in-hindsight-list-view.png
+image: /
 hide_table_of_contents: true
 ---
 
-![在 Hindsight 的新列表视图中使用心理模型标签](/img/guides/guide-use-mental-model-tags-in-hindsight-list-view.png)
+![在 Hindsight 的新列表视图中使用心理模型标签](/)
 
 如果您想**在 Hindsight 的新列表视图中使用心理模型标签**，重要的变化是控制平面现在将心理模型视为真正的工作文档。页面默认为分割窗格列表，标签建议现在来自实际的心理模型标签源，而不是让您手动记住标签。在调整工作流时，请保持打开 [心理模型 API 文档](https://hindsight.vectorize.io/sdks/api/mental-models)、[反射文档](https://hindsight.vectorize.io/sdks/api/reflect)、[观察文档](https://hindsight.vectorize.io/sdks/developer/observations) 和 [文档首页](https://hindsight.vectorize.io)。
 
