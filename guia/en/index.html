@@ -1,310 +1,194 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hindsight — memory for agents that learns</title>
-<meta name="description" content="Hindsight (Vectorize, MIT): long-term memory for AI agents. It stores, searches and reflects, consolidates what it learned and runs locally with your Claude or Codex subscription. ARCKHÉ guide in English.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-hindsight/" 
+<!DOCTYPE html><html lang="en"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hindsight — memory for agents that learns</title><meta name="description" content="Hindsight (Vectorize, MIT): long-term memory for AI agents. It stores, searches and reflects, consolidates what it learned and runs locally with your Claude or Codex subscription. ARCKHÉ guide in English."><link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-hindsight/" 
 <link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-hindsight/" 
 <link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-hindsight/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
-    color-scheme:dark;
-  }
-  body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
-    color-scheme:light;
-  }
-  body.light .hero .glow{opacity:.5}
-  body.light pre{background:#0e0e14;color:#d6d6e0}
-  body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#aa85b1}
-  body.light .btn{background:#6C67BD}
-  body.light .step .b{background:#6C67BD}
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
-  a{color:var(--amb);text-decoration:none}
-  code,pre{font-family:"JetBrains Mono",monospace}
-  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
-  .mut{color:var(--mut)} .amb{color:var(--amb)}
-  .chip{display:inline-block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
-  nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
-  body.light nav{background:rgba(246,247,249,.85)}
-  nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
-  nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
-  nav .brand .emoji{font-size:1.25rem}
-  nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
-  nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .pro:hover{filter:brightness(1.15)}
-  nav .clubpro{display:inline-flex;align-items:center;gap:6px}
-  nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
-  nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
-  .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
-  .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
-  .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
-  .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
-  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
-  @media(max-width:900px){nav .links a.sec{display:none}}
-  @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
-  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-  .hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(250,204,21,.18),transparent 70%);pointer-events:none}
-  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:74px 22px}
-  .hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}
-  .hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:34ch}
-  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
-  .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
-  .hero figure img{width:100%;display:block}
-  .resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
-  .resumo p{font-size:1.12rem;line-height:1.7;max-width:74ch;margin:.55em 0 0}
-  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:48px 22px}}
-  section{padding:62px 0;border-bottom:1px solid var(--line)}
-  section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
-  section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
-  .grid{display:grid;gap:16px}
-  .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
-  @media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
-  @media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-  .card h3{font-size:1.05rem;margin-bottom:.4em}
-  .card p{color:var(--mut);font-size:.92rem;margin:0}
-  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
-  .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
-  .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
-  pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
-  pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
-  .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
-  .step>div,.card{min-width:0}
-  p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
-  .step h3{font-size:1.12rem;margin-bottom:.3em}
-  .step p{color:var(--mut);margin:.2em 0 .7em}
-  .tbl{width:100%;border-collapse:collapse;font-size:.92rem}
-  .tbl th,.tbl td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
-  .tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:600}
-  .tbl td:first-child{font-weight:600}
-  .tbl td{color:var(--mut)} .tbl td:first-child,.tbl td:last-child{color:var(--txt)}
-  .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
-  .note{border-left:3px solid var(--amb);background:var(--bg2);border-radius:0 12px 12px 0;padding:14px 18px;color:var(--mut);font-size:.93rem;margin-top:22px}
-  .note strong{color:var(--txt)}
-  .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
-  .phase:last-child{border:none}
-  .phase .tag{flex:0 0 92px;font-family:Sora;font-weight:800;color:var(--amb)}
-  .phase .d strong{display:block;margin-bottom:.2em}
-  .phase .d span{color:var(--mut);font-size:.92rem}
-  footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
-  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
-</style>
-</head>
-<body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{
+--bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+--txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; 
+color-scheme:dark;
+}
+body.light{
+--bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+--txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; 
+color-scheme:light;
+}
+body.light .hero .glow{opacity:.5}
+body.light pre{background:#0e0e14;color:#d6d6e0}
+body.light pre .c{color:#8a8a98}
+body.light pre .k{color:#aa85b1}
+body.light .btn{background:#6C67BD}
+body.light .step .b{background:#6C67BD}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
+a{color:var(--amb);text-decoration:none}
+code,pre{font-family:"JetBrains Mono",monospace}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.mut{color:var(--mut)} .amb{color:var(--amb)}
+.chip{display:inline-block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
+nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
+body.light nav{background:rgba(246,247,249,.85)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
+nav .brand .emoji{font-size:1.25rem}
+nav .sep{color:var(--mut);opacity:.45}
+nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .ARCKHÉ:hover{filter:brightness(1.15)}
 
-<nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">🧠</span> Hindsight</a>
-  <span class="sep">|</span>
-  <span class="clubpro">
-    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
-    <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a>
-  </span>
-  <div class="links">
-    <a class="sec" href="#oque">What it is</a>
-    <a class="sec" href="#fluxo">How it works</a>
-    <a class="sec" href="#guia">Guide</a>
-    <a class="sec" href="#ARCKHÉ">At ARCKHÉ</a>
-    <a class="sec" href="#roadmap">Next steps</a>
-    <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-hindsight" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
 
-<header class="hero" id="top">
-  <div class="glow"></div>
-  <div class="wrap">
-    <div>
-      <span class="chip">Annotated mirror · Vectorize · MIT license</span>
-      <h1>Memory for agents that <span class="amb">learns</span></h1>
-      <p class="lead">The agent stores what it lived through, searches four ways and merges what it learned into beliefs with evidence. It runs on your machine.</p>
-      <div class="cta">
-        <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-hindsight" target="_blank" rel="noopener">View on GitHub</a>
-      </div>
-    </div>
-    <figure><img src="https://linnoff88-dev.github.io/arckhe-hindsight/guia/" alt="Banner: Hindsight, memory that learns"></figure>
-  </div>
-</header>
-
-<section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In short</span>
-  <p>Hindsight is a long-term memory system for AI agents, created by Vectorize and open source under the MIT license. It is for people who build agents, bots or assistants that need to remember conversations and decisions from one session to the next. Instead of only storing the history, it extracts facts, merges the repeated ones and forms beliefs with evidence, so the agent learns over time. To use it, you need Python 3.11 or Docker and a language model, which can be your Claude or Codex subscription or a local model.</p>
-</div></section>
-
-<section id="oque"><div class="wrap">
-  <span class="chip">What it is</span>
-  <h2>Three operations and a memory that organizes itself</h2>
-  <p class="sub">You only call three things: retain, recall and reflect. The rest (facts, entities, dates, consolidation) happens underneath.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-hindsight/guia/" alt="Banner: the six pieces of Hindsight" loading="lazy" style="width:100%;display:block"></figure>
-  <div class="grid g3">
-    <div class="card"><h3>📥 Retain, recall, reflect</h3><p><code>retain</code> extracts facts with a language model; <code>recall</code> searches by meaning, exact word, entity graph and time period; <code>reflect</code> analyzes what is stored and answers questions that need reasoning.</p></div>
-    <div class="card"><h3>🔁 Observations and mental models</h3><p>Similar facts become observations, with a citation of the evidence and a count of confirmations. Mental models are fixed questions ("what are the user's preferences?") whose answers it rewrites on its own as it learns.</p></div>
-    <div class="card"><h3>🗂️ One bank per agent</h3><p>Each bank is an isolated memory: one per user, client, agent or project, with no leakage between them. Optionally it blocks keys and personal data before storing.</p></div>
-  </div>
-</div></section>
-
-<section id="fluxo"><div class="wrap">
-  <span class="chip">How it works</span>
-  <h2>From loose text to belief with evidence</h2>
-  <p class="sub">Every <code>retain</code> goes through a language model. Afterwards, in the background, the bank consolidates itself.</p>
-  <div class="flow">
-    <span>Conversation or document</span><span class="arr">→</span>
-    <span>retain: facts, entities, dates</span><span class="arr">→</span>
-    <span>World facts and experiences</span><span class="arr">→</span>
-    <span>Observations (consolidation)</span><span class="arr">→</span>
-    <span>Mental models</span>
-  </div>
-  <div class="grid g4" style="margin-top:26px">
-    <div class="card"><h3>World facts</h3><p>"The stove gets hot." What is true about the agent's world.</p></div>
-    <div class="card"><h3>Experiences</h3><p>"I touched the stove and got burned." What the agent itself lived through.</p></div>
-    <div class="card"><h3>Observations</h3><p>Beliefs consolidated from many facts, refined (not overwritten) when new evidence arrives.</p></div>
-    <div class="card"><h3>Mental models</h3><p>Knowledge pages the bank writes about itself and keeps up to date. Reading one is just a database query, with no model call.</p></div>
-  </div>
-  <p class="note"><strong>Four-way search.</strong> <code>recall</code> runs semantic search (vectors), exact-word search (BM25), graph search (entities, time, cause) and time-period search at the same time, merges the results and reranks them with a reranking model before fitting the token limit.</p>
-</div></section>
-
-<section id="pre"><div class="wrap">
-  <span class="chip">Prerequisites</span>
-  <h2>What must be on the machine</h2>
-  <p class="sub">The database is built in (PostgreSQL pg0) and the vectors are computed locally. The only external resource is the language model.</p>
-  <div class="grid g3">
-    <div class="card"><h3>Python 3.11+ or Docker</h3><p>Embedded mode installs with pip or runs without installing through <code>uvx</code>.</p><pre><span class="k">python3</span> --version
-<span class="k">uvx</span> hindsight-embed --help</pre></div>
-    <div class="card"><h3>A language model</h3><p>No API key needed: <code>claude-code</code> (Claude Pro/Max subscription), <code>openai-codex</code> (ChatGPT Plus/Pro) or local <code>ollama</code>. It also accepts more than 25 providers by key.</p><pre><span class="k">claude</span> auth status   <span class="c"># already logged in?</span></pre></div>
-    <div class="card"><h3>Memory and disk</h3><p>On the first run it downloads the vector and reranking models (1 to 3 minutes). On a shared server, run it with a memory cap.</p><pre><span class="k">systemd-run</span> --user --scope -p MemoryMax=8G \
-  hindsight-embed daemon start</pre></div>
-  </div>
-</div></section>
-
-<section id="guia"><div class="wrap">
-  <span class="chip">User guide · step by step</span>
-  <h2>From zero to the first memory</h2>
-  <p class="sub">Local path, no server and no API key, using the Claude subscription. Commands taken from the <code>hindsight-embed</code> README and the models documentation.</p>
-
-  <div class="step"><div class="b">1</div><div>
-    <h3>Install embedded mode</h3>
-    <p>A background process starts on its own on port 8888 and shuts down after 5 idle minutes.</p>
-<pre><span class="k">pip install</span> hindsight-embed   <span class="c"># or: uvx hindsight-embed ...</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">2</div><div>
-    <h3>Set the model and the multilingual vectors</h3>
-    <p>The default vector model (<code>bge-small-en</code>) is English only. For Portuguese, Spanish and other languages, the documentation itself recommends <code>BAAI/bge-m3</code>.</p>
-<pre><span class="k">hindsight-embed configure</span> \
-  --env HINDSIGHT_API_LLM_PROVIDER=<span class="s">claude-code</span> \
-  --env HINDSIGHT_API_EMBEDDINGS_LOCAL_MODEL=<span class="s">BAAI/bge-m3</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">3</div><div>
-    <h3>Retain and recall</h3>
-    <p>The first argument is the bank. Use one bank per project, client or agent.</p>
-<pre><span class="k">hindsight-embed memory retain</span> default <span class="s">"The user prefers short answers"</span>
-<span class="k">hindsight-embed memory recall</span> default <span class="s">"How does the user like answers?"</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">4</div><div>
-    <h3>Ask for a reflection</h3>
-    <p>For questions that need analysis, not just search.</p>
-<pre><span class="k">hindsight-embed memory reflect</span> default <span class="s">"What patterns show up in the user's preferences?"</span>
-<span class="k">hindsight-embed bank list</span>          <span class="c"># existing banks</span>
-<span class="k">hindsight-embed daemon logs</span> -n 100   <span class="c"># what the process did</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">5</div><div>
-    <h3>Connect it to Claude Code (optional)</h3>
-    <p>The plugin searches memories on every prompt and stores the conversation after each reply, through hooks. It also brings MCP tools for knowledge pages.</p>
-<pre><span class="k">claude plugin marketplace add</span> vectorize-io/hindsight
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
+nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
+nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
+.lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
+.lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
+.tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
+.tgl:hover{border-color:var(--amb)}
+.btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+@media(max-width:900px){nav .links a.sec{display:none}}
+@media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(250,204,21,.18),transparent 70%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:74px 22px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}
+.hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:34ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+.hero figure img{width:100%;display:block}
+.resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
+.resumo p{font-size:1.12rem;line-height:1.7;max-width:74ch;margin:.55em 0 0}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:48px 22px}}
+section{padding:62px 0;border-bottom:1px solid var(--line)}
+section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
+section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{font-size:1.05rem;margin-bottom:.4em}
+.card p{color:var(--mut);font-size:.92rem;margin:0}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
+.flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
+pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
+pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
+.step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
+.step>div,.card{min-width:0}
+p code,li code,td code{overflow-wrap:anywhere}
+.step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:1.12rem;margin-bottom:.3em}
+.step p{color:var(--mut);margin:.2em 0 .7em}
+.tbl{width:100%;border-collapse:collapse;font-size:.92rem}
+.tbl th,.tbl td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:600}
+.tbl td:first-child{font-weight:600}
+.tbl td{color:var(--mut)} .tbl td:first-child,.tbl td:last-child{color:var(--txt)}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.note{border-left:3px solid var(--amb);background:var(--bg2);border-radius:0 12px 12px 0;padding:14px 18px;color:var(--mut);font-size:.93rem;margin-top:22px}
+.note strong{color:var(--txt)}
+.phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.phase:last-child{border:none}
+.phase .tag{flex:0 0 92px;font-family:Sora;font-weight:800;color:var(--amb)}
+.phase .d strong{display:block;margin-bottom:.2em}
+.phase .d span{color:var(--mut);font-size:.92rem}
+footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="#top"><span class="emoji">🧠</span> Hindsight</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="#oque">What it is</a><a class="sec" href="#fluxo">How it works</a><a class="sec" href="#guia">Guide</a><a class="sec" href="#ARCKHÉ">At ARCKHÉ</a><a class="sec" href="#roadmap">Next steps</a><span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-hindsight" target="_blank" rel="noopener">GitHub</a></div></div></nav><header class="hero" id="top"><div class="glow"></div><div class="wrap"><div><span class="chip">Annotated mirror · Vectorize · MIT license</span><h1>Memory for agents that <span class="amb">learns</span></h1><p class="lead">The agent stores what it lived through, searches four ways and merges what it learned into beliefs with evidence. It runs on your machine.</p><div class="cta"><a class="btn" href="#guia">Start the guide</a><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-hindsight" target="_blank" rel="noopener">View on GitHub</a></div></div><figure><img src="https://linnoff88-dev.github.io/arckhe-hindsight/guia/" alt="Banner: Hindsight, memory that learns"></figure></div></header><section id="resumo" class="resumo"><div class="wrap"><span class="chip">In short</span><p>Hindsight is a long-term memory system for AI agents, created by Vectorize and open source under the MIT license. It is for people who build agents, bots or assistants that need to remember conversations and decisions from one session to the next. Instead of only storing the history, it extracts facts, merges the repeated ones and forms beliefs with evidence, so the agent learns over time. To use it, you need Python 3.11 or Docker and a language model, which can be your Claude or Codex subscription or a local model.</p></div></section><section id="oque"><div class="wrap"><span class="chip">What it is</span><h2>Three operations and a memory that organizes itself</h2><p class="sub">You only call three things: retain, recall and reflect. The rest (facts, entities, dates, consolidation) happens underneath.</p><figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-hindsight/guia/" alt="Banner: the six pieces of Hindsight" loading="lazy" style="width:100%;display:block"></figure><div class="grid g3"><div class="card"><h3>📥 Retain, recall, reflect</h3><p><code>retain</code> extracts facts with a language model; <code>recall</code> searches by meaning, exact word, entity graph and time period; <code>reflect</code> analyzes what is stored and answers questions that need reasoning.</p></div><div class="card"><h3>🔁 Observations and mental models</h3><p>Similar facts become observations, with a citation of the evidence and a count of confirmations. Mental models are fixed questions ("what are the user's preferences?") whose answers it rewrites on its own as it learns.</p></div><div class="card"><h3>🗂️ One bank per agent</h3><p>Each bank is an isolated memory: one per user, client, agent or project, with no leakage between them. Optionally it blocks keys and personal data before storing.</p></div></div></div></section><section id="fluxo"><div class="wrap"><span class="chip">How it works</span><h2>From loose text to belief with evidence</h2><p class="sub">Every <code>retain</code> goes through a language model. Afterwards, in the background, the bank consolidates itself.</p><div class="flow"><span>Conversation or document</span><span class="arr">→</span><span>retain: facts, entities, dates</span><span class="arr">→</span><span>World facts and experiences</span><span class="arr">→</span><span>Observations (consolidation)</span><span class="arr">→</span><span>Mental models</span></div><div class="grid g4" style="margin-top:26px"><div class="card"><h3>World facts</h3><p>"The stove gets hot." What is true about the agent's world.</p></div><div class="card"><h3>Experiences</h3><p>"I touched the stove and got burned." What the agent itself lived through.</p></div><div class="card"><h3>Observations</h3><p>Beliefs consolidated from many facts, refined (not overwritten) when new evidence arrives.</p></div><div class="card"><h3>Mental models</h3><p>Knowledge pages the bank writes about itself and keeps up to date. Reading one is just a database query, with no model call.</p></div></div><p class="note"><strong>Four-way search.</strong><code>recall</code> runs semantic search (vectors), exact-word search (BM25), graph search (entities, time, cause) and time-period search at the same time, merges the results and reranks them with a reranking model before fitting the token limit.</p></div></section><section id="pre"><div class="wrap"><span class="chip">Prerequisites</span><h2>What must be on the machine</h2><p class="sub">The database is built in (PostgreSQL pg0) and the vectors are computed locally. The only external resource is the language model.</p><div class="grid g3"><div class="card"><h3>Python 3.11+ or Docker</h3><p>Embedded mode installs with pip or runs without installing through <code>uvx</code>.</p><pre><span class="k">python3</span> --version
+<span class="k">uvx</span> hindsight-embed --help</pre></div><div class="card"><h3>A language model</h3><p>No API key needed: <code>claude-code</code> (Claude Pro/Max subscription), <code>openai-codex</code> (ChatGPT Plus/Pro) or local <code>ollama</code>. It also accepts more than 25 providers by key.</p><pre><span class="k">claude</span> auth status   <span class="c"># already logged in?</span></pre></div><div class="card"><h3>Memory and disk</h3><p>On the first run it downloads the vector and reranking models (1 to 3 minutes). On a shared server, run it with a memory cap.</p><pre><span class="k">systemd-run</span> --user --scope -p MemoryMax=8G \
+hindsight-embed daemon start</pre></div></div></div></section><section id="guia"><div class="wrap"><span class="chip">User guide · step by step</span><h2>From zero to the first memory</h2><p class="sub">Local path, no server and no API key, using the Claude subscription. Commands taken from the <code>hindsight-embed</code> README and the models documentation.</p><div class="step"><div class="b">1</div><div><h3>Install embedded mode</h3><p>A background process starts on its own on port 8888 and shuts down after 5 idle minutes.</p><pre><span class="k">pip install</span> hindsight-embed   <span class="c"># or: uvx hindsight-embed ...</span></pre></div></div><div class="step"><div class="b">2</div><div><h3>Set the model and the multilingual vectors</h3><p>The default vector model (<code>bge-small-en</code>) is English only. For Portuguese, Spanish and other languages, the documentation itself recommends <code>BAAI/bge-m3</code>.</p><pre><span class="k">hindsight-embed configure</span> \
+--env HINDSIGHT_API_LLM_PROVIDER=<span class="s">claude-code</span> \
+--env HINDSIGHT_API_EMBEDDINGS_LOCAL_MODEL=<span class="s">BAAI/bge-m3</span></pre></div></div><div class="step"><div class="b">3</div><div><h3>Retain and recall</h3><p>The first argument is the bank. Use one bank per project, client or agent.</p><pre><span class="k">hindsight-embed memory retain</span> default <span class="s">"The user prefers short answers"</span><span class="k">hindsight-embed memory recall</span> default <span class="s">"How does the user like answers?"</span></pre></div></div><div class="step"><div class="b">4</div><div><h3>Ask for a reflection</h3><p>For questions that need analysis, not just search.</p><pre><span class="k">hindsight-embed memory reflect</span> default <span class="s">"What patterns show up in the user's preferences?"</span><span class="k">hindsight-embed bank list</span><span class="c"># existing banks</span><span class="k">hindsight-embed daemon logs</span> -n 100   <span class="c"># what the process did</span></pre></div></div><div class="step"><div class="b">5</div><div><h3>Connect it to Claude Code (optional)</h3><p>The plugin searches memories on every prompt and stores the conversation after each reply, through hooks. It also brings MCP tools for knowledge pages.</p><pre><span class="k">claude plugin marketplace add</span> vectorize-io/hindsight
 <span class="k">claude plugin install</span> hindsight-memory
-<span class="k">export</span> HINDSIGHT_LLM_PROVIDER=<span class="s">claude-code</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">6</div><div>
-    <h3>Or in the Codex CLI (optional)</h3>
-    <p>Three hooks: it warms up the server on open, searches memories on every request and stores when it finishes. Requires Codex 0.116 or newer. Read the script before running it.</p>
-<pre><span class="k">curl</span> -fsSL <span class="s">https://hindsight.vectorize.io/get-codex</span> -o get-codex.sh
-<span class="k">less</span> get-codex.sh &amp;&amp; <span class="k">bash</span> get-codex.sh</pre>
-  </div></div>
-
-  <div class="step"><div class="b">7</div><div>
-    <h3>Use it in your code</h3>
-    <p>Python client (there are also Node.js, Go and a CLI) pointing at the local server.</p>
-<pre><span class="k">from</span> hindsight_client <span class="k">import</span> Hindsight
+<span class="k">export</span> HINDSIGHT_LLM_PROVIDER=<span class="s">claude-code</span></pre></div></div><div class="step"><div class="b">6</div><div><h3>Or in the Codex CLI (optional)</h3><p>Three hooks: it warms up the server on open, searches memories on every request and stores when it finishes. Requires Codex 0.116 or newer. Read the script before running it.</p><pre><span class="k">curl</span> -fsSL <span class="s">https://hindsight.vectorize.io/get-codex</span> -o get-codex.sh
+<span class="k">less</span> get-codex.sh &amp;&amp; <span class="k">bash</span> get-codex.sh</pre></div></div><div class="step"><div class="b">7</div><div><h3>Use it in your code</h3><p>Python client (there are also Node.js, Go and a CLI) pointing at the local server.</p><pre><span class="k">from</span> hindsight_client <span class="k">import</span> Hindsight
 client = Hindsight(base_url=<span class="s">"http://localhost:8888"</span>)
 client.retain(bank_id=<span class="s">"cliente-42"</span>, content=<span class="s">"Asked for a quote for 3 rooms"</span>)
 client.recall(bank_id=<span class="s">"cliente-42"</span>, query=<span class="s">"What did the client ask for?"</span>)
-client.reflect(bank_id=<span class="s">"cliente-42"</span>, query=<span class="s">"What is the next step with them?"</span>)</pre>
-  </div></div>
-
-  <p class="note"><strong>Before turning it on everywhere.</strong> Every <code>retain</code> is a model call: storing every reply of every session uses up your subscription quota. The documentation warns that the <code>claude-code</code> provider is for personal, local use (it uses the official Claude Agent SDK with your login); for a team or production, they recommend an API key.</p>
-</div></section>
-
-<section id="ARCKHÉ"><div class="wrap">
-  <span class="chip">In the ARCKHÉ ecosystem</span>
-  <h2>What it adds to what we already have</h2>
-  <p class="sub">Analysis done on 10/15/2026 by reading the code. None of this has been installed yet: it is the map of the adaptation.</p>
-  <div class="tblwrap"><table class="tbl">
-    <thead><tr><th>Today</th><th>Current limit</th><th>What Hindsight adds</th></tr></thead>
-    <tbody>
-      <tr><td>Memory in files (MEMORY.md + one file per fact)</td><td>Manual; the index grows, repeated and stale facts pile up</td><td>Consolidates on its own, refines beliefs with new evidence, understands dates</td></tr>
-      <tr><td>Lessons, FALHAS.md and LIMITES.md</td><td>They only grow; nobody extracts the pattern</td><td><code>reflect</code> extracts the pattern from repeated errors</td></tr>
-      <tr><td>Search in session history</td><td>Exact word only</td><td>Search by meaning, entity and time period</td></tr>
-      <tr><td>Current Claude Code memory plugin</td><td>Sometimes fails to connect</td><td>Ready-made plugin for Claude Code and for Codex</td></tr>
-      <tr><td>Support bots and kits</td><td>No per-client memory</td><td>One isolated bank per client, with sensitive-data blocking</td></tr>
-      <tr><td>The "second brain" topic</td><td>Conceptual</td><td>Real foundation for a guide, course and demo</td></tr>
-    </tbody>
-  </table></div>
-</div></section>
-
-<section id="roadmap"><div class="wrap">
-  <span class="chip">Next steps</span>
-  <h2>Adaptation plan</h2>
-  <p class="sub">In order; each stage only starts if the previous one proves its value.</p>
-  <div class="phase"><div class="tag">Pilot</div><div class="d"><strong>One bank with what we already wrote</strong><span>Bring up local embedded mode (Claude subscription, bge-m3 vectors, memory cap) and feed it lessons, failures, limits and session handoffs.</span></div></div>
-  <div class="phase"><div class="tag">Measure</div><div class="d"><strong>Real questions</strong><span>Compare <code>recall</code>/<code>reflect</code> with the current search on questions like "which video mistakes do I repeat?". Measure quota use per retain.</span></div></div>
-  <div class="phase"><div class="tag">Sessions</div><div class="d"><strong>Plugin in Claude Code and Codex</strong><span>If the pilot goes well, test the plugin in place of the current one, with retain every N turns to save quota.</span></div></div>
-  <div class="phase"><div class="tag">Clients</div><div class="d"><strong>Per-client memory in the bots</strong><span>One bank per client in the support kits, with sensitive-data protection turned on.</span></div></div>
-</div></section>
-
-<footer>
-  <div class="wrap">
-    <div class="pill">Python</div><div class="pill">Embedded PostgreSQL</div><div class="pill">MCP</div><div class="pill">Claude Code · Codex</div>
-    <p style="margin-top:18px">Hindsight · created by <a href="https://github.com/vectorize-io/hindsight">Vectorize</a> (MIT) · mirror and guide by
-      <a href="https://github.com/linnoff88-dev/arckhe-hindsight">linnoff88-dev/hindsight</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-  </div>
-</footer>
-
-<script>
-  (function(){
-    var KEY='hindsight-theme';
-    var b=document.body, t=document.getElementById('themeToggle');
-    try{ if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; } }catch(e){}
-    t.addEventListener('click',function(){
-      var light=b.classList.toggle('light');
-      t.textContent=light?'☀️':'🌙';
-      try{ localStorage.setItem(KEY, light?'light':'dark'); }catch(e){}
+client.reflect(bank_id=<span class="s">"cliente-42"</span>, query=<span class="s">"What is the next step with them?"</span>)</pre></div></div><p class="note"><strong>Before turning it on everywhere.</strong> Every <code>retain</code> is a model call: storing every reply of every session uses up your subscription quota. The documentation warns that the <code>claude-code</code> provider is for personal, local use (it uses the official Claude Agent SDK with your login); for a team or production, they recommend an API key.</p></div></section><section id="ARCKHÉ"><div class="wrap"><span class="chip">In the ARCKHÉ ecosystem</span><h2>What it adds to what we already have</h2><p class="sub">Analysis done on 10/15/2026 by reading the code. None of this has been installed yet: it is the map of the adaptation.</p><div class="tblwrap"><table class="tbl"><thead><tr><th>Today</th><th>Current limit</th><th>What Hindsight adds</th></tr></thead><tbody><tr><td>Memory in files (MEMORY.md + one file per fact)</td><td>Manual; the index grows, repeated and stale facts pile up</td><td>Consolidates on its own, refines beliefs with new evidence, understands dates</td></tr><tr><td>Lessons, FALHAS.md and LIMITES.md</td><td>They only grow; nobody extracts the pattern</td><td><code>reflect</code> extracts the pattern from repeated errors</td></tr><tr><td>Search in session history</td><td>Exact word only</td><td>Search by meaning, entity and time period</td></tr><tr><td>Current Claude Code memory plugin</td><td>Sometimes fails to connect</td><td>Ready-made plugin for Claude Code and for Codex</td></tr><tr><td>Support bots and kits</td><td>No per-client memory</td><td>One isolated bank per client, with sensitive-data blocking</td></tr><tr><td>The "second brain" topic</td><td>Conceptual</td><td>Real foundation for a guide, course and demo</td></tr></tbody></table></div></div></section><section id="roadmap"><div class="wrap"><span class="chip">Next steps</span><h2>Adaptation plan</h2><p class="sub">In order; each stage only starts if the previous one proves its value.</p><div class="phase"><div class="tag">Pilot</div><div class="d"><strong>One bank with what we already wrote</strong><span>Bring up local embedded mode (Claude subscription, bge-m3 vectors, memory cap) and feed it lessons, failures, limits and session handoffs.</span></div></div><div class="phase"><div class="tag">Measure</div><div class="d"><strong>Real questions</strong><span>Compare <code>recall</code>/<code>reflect</code> with the current search on questions like "which video mistakes do I repeat?". Measure quota use per retain.</span></div></div><div class="phase"><div class="tag">Sessions</div><div class="d"><strong>Plugin in Claude Code and Codex</strong><span>If the pilot goes well, test the plugin in place of the current one, with retain every N turns to save quota.</span></div></div><div class="phase"><div class="tag">Clients</div><div class="d"><strong>Per-client memory in the bots</strong><span>One bank per client in the support kits, with sensitive-data protection turned on.</span></div></div></div></section><footer><div class="wrap"><div class="pill">Python</div><div class="pill">Embedded PostgreSQL</div><div class="pill">MCP</div><div class="pill">Claude Code · Codex</div><p style="margin-top:18px">Hindsight · created by <a href="https://github.com/vectorize-io/hindsight">Vectorize</a> (MIT) · mirror and guide by
+<a href="https://github.com/linnoff88-dev/arckhe-hindsight">linnoff88-dev/hindsight</a> ·
+<a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
+(function(){
+var KEY='hindsight-theme';
+var b=document.body, t=document.getElementById('themeToggle');
+try{ if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; } }catch(e){}
+t.addEventListener('click',function(){
+var light=b.classList.toggle('light');
+t.textContent=light?'☀️':'🌙';
+try{ localStorage.setItem(KEY, light?'light':'dark'); }catch(e){}
+});
+})();
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
     });
-  })();
-</script>
-</body>
-</html>
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
